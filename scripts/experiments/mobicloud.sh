@@ -14,7 +14,7 @@
 #   ./mobicloud.sh stop SERIE                     arrete une campagne en cours
 #   ./mobicloud.sh gossip SECONDES                trafic et convergence du gossip (tous)
 #   ./mobicloud.sh force SERIE VALEUR|clear       disponibilite imposee (paliers de parite)
-#   ./mobicloud.sh faults HORS_LIGNE_S EN_LIGNE_S CYCLES VICTIME1,VICTIME2,...
+#   ./mobicloud.sh faults HORS_LIGNE_S EN_LIGNE_S CYCLES VICTIME1,VICTIME2,...  (coupe WiFi + donnees mobiles)
 # ============================================================================
 set -u
 
@@ -202,13 +202,32 @@ set_network() { # serie enable|disable
     adb -s "$1" shell cmd wifi set-wifi-enabled "$state" >/dev/null 2>&1 || adb -s "$1" shell svc wifi "$2" >/dev/null
 }
 
-FAULT_DIR=""; FAULT_VICTIMS=(); FAULT_ALL=(); INJECTIONS=""; SUPER_PEERS=""; FAULT_CLEANED=false
+# Une victime doit perdre TOUT acces reseau : avec le WiFi seul coupe, un telephone qui a des
+# donnees mobiles bascule en 4G et reste joignable par le relais (campagne du 18/12).
+# On coupe donc WiFi + donnees mobiles, puis on remet les donnees dans leur etat d'origine.
+DATA_STATES=""
+cut_victim() { # serie
+    local st; st=$(adb -s "$1" shell settings get global mobile_data 2>/dev/null | tr -d '\r ')
+    case "$DATA_STATES" in *" $1="*) ;; *) DATA_STATES="$DATA_STATES $1=${st:-0}" ;; esac
+    set_network "$1" disable
+    adb -s "$1" shell svc data disable >/dev/null 2>&1
+}
+restore_victim() { # serie
+    set_network "$1" enable
+    case "$DATA_STATES" in *" $1=1"*) adb -s "$1" shell svc data enable >/dev/null 2>&1 ;; esac
+}
+still_online() { # serie -> 0 si la victime joint encore Internet
+    adb -s "$1" shell ping -c 1 -W 3 1.1.1.1 >/dev/null 2>&1
+}
+
+FAULT_DIR=""; FAULT_VICTIMS=(); FAULT_ALL=(); INJECTIONS=""; SUPER_PEERS=""; NET_CHECKS=""; FAULT_CLEANED=false
 fault_cleanup() {
     [ "$FAULT_CLEANED" = true ] && return
     FAULT_CLEANED=true
     local v s
-    for v in "${FAULT_VICTIMS[@]}"; do set_network "$v" enable; done
+    for v in "${FAULT_VICTIMS[@]}"; do restore_victim "$v"; done
     printf 'cycle,serial,action,host_epoch_ms\n%s' "$INJECTIONS" > "$FAULT_DIR/injections.csv"
+    printf 'cycle,serial,online_after_cut\n%s' "$NET_CHECKS" > "$FAULT_DIR/net_checks.csv"
     printf 'cycle,host_epoch_ms,super_peers\n%s' "$SUPER_PEERS" > "$FAULT_DIR/super_peers.csv"
     for s in "${FAULT_ALL[@]}"; do bcast "$s" -a com.mobicloud.action.SET_ROTATION --ez enabled true >/dev/null; done
     echo "Reseau des victimes et rotation du mandat retablis"
@@ -248,10 +267,19 @@ cmd_faults() {
         for v in "${FAULT_VICTIMS[@]}"; do
             case " $sp " in *" $v "*) die "la victime $v est super-peer : scenario arrete (choisir d'autres victimes)." ;; esac
         done
-        for v in "${FAULT_VICTIMS[@]}"; do set_network "$v" disable; INJECTIONS="$INJECTIONS$c,$v,cut,$(now_ms)"$'\n'; done
-        echo "[cycle $c] coupure ($(date +%H:%M:%S))"
-        sleep "$off"
-        for v in "${FAULT_VICTIMS[@]}"; do set_network "$v" enable; INJECTIONS="$INJECTIONS$c,$v,restore,$(now_ms)"$'\n'; done
+        for v in "${FAULT_VICTIMS[@]}"; do cut_victim "$v"; INJECTIONS="$INJECTIONS$c,$v,cut,$(now_ms)"$'\n'; done
+        echo "[cycle $c] coupure WiFi + donnees mobiles ($(date +%H:%M:%S))"
+        sleep 8
+        for v in "${FAULT_VICTIMS[@]}"; do
+            if still_online "$v"; then
+                NET_CHECKS="$NET_CHECKS$c,$v,1"$'\n'
+                echo "  ATTENTION : $v joint encore Internet apres la coupure : mettez-le en mode avion a la main."
+            else
+                NET_CHECKS="$NET_CHECKS$c,$v,0"$'\n'
+            fi
+        done
+        sleep $(( off > 8 ? off - 8 : 0 ))
+        for v in "${FAULT_VICTIMS[@]}"; do restore_victim "$v"; INJECTIONS="$INJECTIONS$c,$v,restore,$(now_ms)"$'\n'; done
         echo "[cycle $c] retablissement ($(date +%H:%M:%S))"
         sleep "$on"
     done
@@ -259,6 +287,7 @@ cmd_faults() {
     for s in "${FAULT_ALL[@]}"; do
         adb -s "$s" pull "$REMOTE_DIR/events.csv" "$FAULT_DIR/events_$(safe "$s").csv" >/dev/null 2>&1 \
             || echo "Pas de journal sur $s"
+        adb -s "$s" pull "$REMOTE_DIR/events.1.csv" "$FAULT_DIR/events_$(safe "$s")__1.csv" >/dev/null 2>&1
     done
     echo "Resultats : $FAULT_DIR"
 }

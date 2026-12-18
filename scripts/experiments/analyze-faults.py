@@ -45,9 +45,12 @@ def load(run_dir):
         path = os.path.join(run_dir, f"events_{safe(serial)}.csv")
         if not os.path.exists(path):
             continue
+        # events_X__1.csv : partie tournée du journal (le super-peer la remplit en quelques minutes).
+        paths = [p for p in (os.path.join(run_dir, f"events_{safe(serial)}__1.csv"), path) if os.path.exists(p)]
+        rows = {(r["timestamp_ms"], r["type"], r.get("detail", "")): r for p in paths for r in read_csv(p)}
         events[serial] = sorted(
             ({"t": int(r["timestamp_ms"]) - offset, "type": r["type"], "value": float(r["value"] or 0)}
-             for r in read_csv(path)),
+             for r in rows.values()),
             key=lambda e: e["t"],
         )
     return victims, [{**cycles[k], "cycle": k} for k in sorted(cycles)], events
