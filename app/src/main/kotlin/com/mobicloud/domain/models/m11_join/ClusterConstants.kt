@@ -1,10 +1,10 @@
 package com.mobicloud.domain.models.m11_join
 
 // Plafond batterie côté SP + critère unique d'admission (Story 12.1)
-// Le SP se compte lui-même (il s'ajoute à son registre) → 10 = 1 SP + 9 membres max par cluster.
-// Était 3 pour la démo de soutenance à plusieurs clusters ; 10 couvre le banc de 7 téléphones et
-// correspond à l'une des tailles simulées (3, 5, 10).
-const val MAX_CLUSTER_SIZE = 10
+// Le SP se compte lui-même (il s'ajoute à son registre) → 7 = 1 SP + 6 membres max par cluster.
+// Était 3 pour la démo de soutenance à plusieurs clusters, puis 10 ; 7 correspond au banc de
+// 7 téléphones décrit dans l'article (un 8e téléphone ouvre un second cluster).
+const val MAX_CLUSTER_SIZE = 7
 
 // Bump de version protocole JOIN suite au retrait GPS du payload signé (Story 12.1).
 const val JOIN_PROTOCOL_VERSION = 2
