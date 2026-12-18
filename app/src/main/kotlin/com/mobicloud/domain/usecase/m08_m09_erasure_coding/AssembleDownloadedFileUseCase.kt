@@ -19,6 +19,7 @@ import com.mobicloud.domain.models.ErasureParameters
 import com.mobicloud.domain.repository.CatalogRepository
 import com.mobicloud.domain.repository.SecurityRepository
 import dagger.hilt.android.qualifiers.ApplicationContext
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
@@ -134,8 +135,12 @@ class AssembleDownloadedFileUseCase @Inject constructor(
         val tempFile = File(context.cacheDir, "download_${fileHash.take(32)}.tmp")
         runCatching { tempFile.delete() }
 
-        try {
-            val processedCounter = AtomicInteger(0)
+        // Les emit() restent HORS du try : un collecteur qui s'arrête au premier Finalized
+        // (ex. `.first { it is Finalized }` dans RunExperimentUseCase) annule le producteur
+        // avec une AbortFlowException ; si un catch l'attrapait et ré-émettait, Flow lèverait
+        // « exception transparency is violated » et un téléchargement réussi passerait pour un échec.
+        val processedCounter = AtomicInteger(0)
+        val outcome: AssembleResult = try {
             val digest = MessageDigest.getInstance("SHA-256")
             val originalFileSize = catalog.originalFileSize
             val totalWritten: Long
@@ -289,22 +294,21 @@ class AssembleDownloadedFileUseCase @Inject constructor(
                     finalLocation = finalFile.absolutePath
                 }
             }
-            emit(AssembleProgress.Decrypting(processedCounter.get(), k))
-            emit(AssembleProgress.Finalized(AssembleResult.Success(finalLocation)))
+            AssembleResult.Success(finalLocation)
+        } catch (e: CancellationException) {
+            throw e
         } catch (e: DownloadException) {
             runCatching { tempFile.delete() }
-            emit(AssembleProgress.Finalized(AssembleResult.Failure(e)))
+            AssembleResult.Failure(e)
         } catch (e: Exception) {
             runCatching { tempFile.delete() }
-            emit(AssembleProgress.Finalized(
-                AssembleResult.Failure(
-                    DownloadException.CorruptBlock("pipeline inattendu: ${e.message}")
-                )
-            ))
+            AssembleResult.Failure(DownloadException.CorruptBlock("pipeline inattendu: ${e.message}"))
         } finally {
             fileMasterKey.fill(0)
             runCatching { tempFile.delete() }
         }
+        if (outcome is AssembleResult.Success) emit(AssembleProgress.Decrypting(processedCounter.get(), k))
+        emit(AssembleProgress.Finalized(outcome))
     }.flowOn(Dispatchers.Default)
 
     /** Déduit le type MIME depuis l'extension du nom de fichier ; octet-stream si inconnu. */

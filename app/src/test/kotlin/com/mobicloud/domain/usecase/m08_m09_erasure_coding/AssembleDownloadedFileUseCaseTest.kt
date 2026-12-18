@@ -15,6 +15,7 @@ import io.mockk.every
 import io.mockk.mockk
 import io.mockk.mockkStatic
 import io.mockk.unmockkAll
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.toList
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertArrayEquals
@@ -200,6 +201,30 @@ class AssembleDownloadedFileUseCaseTest {
         // Aucun .tmp résiduel dans cacheDir
         val leftovers = cacheDir.listFiles { f -> f.name.endsWith(".tmp") } ?: emptyArray()
         assertEquals("aucun .tmp ne doit subsister", 0, leftovers.size)
+    }
+
+    // --- Régression campagne 18/12 : collecteur qui s'arrête au premier Finalized ---
+    // RunExperimentUseCase fait `.first { it is Finalized }` sur Dispatchers.Default : flowOn
+    // n'ajoute alors pas de canal, l'emit(Success) reçoit l'AbortFlowException du `first`, et
+    // l'ancien catch(Exception) ré-émettait → « exception transparency is violated ».
+    @Test
+    fun `collecteur first Finalized sur Default recoit Success sans violation de transparence`() = runTest {
+        val content = "MobiCloud regression first-Finalized 2026-12-18".toByteArray()
+        val fileHash = sha256Hex(content)
+        val fileMasterKey = ByteArray(32).also { secureRandom.nextBytes(it) }
+        val wrapped = wrapMasterKey(fileMasterKey, keyPair.public.encoded)
+        val blocks = buildEncryptedDataBlocks(content, k = 4, fileMasterKey = fileMasterKey)
+
+        coEvery { catalogRepository.getEntry(fileHash) } returns Result.success(buildCatalog(content, wrapped))
+        stubEncryptionIdentity()
+
+        val final = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) {
+            newUseCase().invoke(fileHash, blocks, isPreview = true)
+                .first { it is AssembleDownloadedFileUseCase.AssembleProgress.Finalized }
+        } as AssembleDownloadedFileUseCase.AssembleProgress.Finalized
+
+        val success = final.result as AssembleDownloadedFileUseCase.AssembleResult.Success
+        assertArrayEquals(content, File(success.filePath).readBytes())
     }
 
     // --- Test 3 (Subtask 11.5) : IV taille invalide → MasterKeyTransportGap ---
