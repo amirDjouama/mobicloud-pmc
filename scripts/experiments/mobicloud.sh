@@ -25,6 +25,27 @@ OUT="measurements"
 
 die() { echo "ERREUR : $*" >&2; exit 1; }
 devices() { adb devices | awk 'NR>1 && $2=="device" {print $1}'; }
+is_network() { case "$1" in *:*|*_adb-tls-connect*) return 0 ;; *) return 1 ;; esac; }
+
+# Un telephone branche en USB ET connecte en sans fil apparait deux fois dans adb devices.
+# On garde une seule entree par telephone (numero de serie materiel), l'USB en priorite :
+# couper le WiFi d'une victime fait disparaitre ses entrees sans fil.
+unique_devices() {
+    local seen=" " s ser
+    for s in $(devices); do
+        is_network "$s" && continue
+        ser=$(adb -s "$s" shell getprop ro.serialno 2>/dev/null | tr -d '\r ')
+        seen="$seen${ser:-$s} "
+        echo "$s"
+    done
+    for s in $(devices); do
+        is_network "$s" || continue
+        ser=$(adb -s "$s" shell getprop ro.serialno 2>/dev/null | tr -d '\r ')
+        case "$seen" in *" ${ser:-$s} "*) continue ;; esac
+        seen="$seen${ser:-$s} "
+        echo "$s"
+    done
+}
 now_ms() { echo $(( $(date +%s) * 1000 )); }
 safe() { printf '%s' "$1" | tr -c 'A-Za-z0-9' '_'; }
 bcast() { local s="$1"; shift; adb -s "$s" shell am broadcast -n "$R" "$@"; }
@@ -61,7 +82,7 @@ offsets_csv() { # fichier serie...
 cmd_install() {
     local apk="${1:-}" s
     [ -f "$apk" ] || die "fichier APK introuvable : $apk"
-    for s in $(devices); do
+    for s in $(unique_devices); do
         echo "== $s"
         adb -s "$s" uninstall "$PKG" >/dev/null 2>&1
         adb -s "$s" install "$apk"
@@ -71,7 +92,7 @@ cmd_install() {
 cmd_rotation() {
     local flag s
     case "${1:-}" in off) flag=false ;; on) flag=true ;; *) die "rotation off|on" ;; esac
-    for s in $(devices); do
+    for s in $(unique_devices); do
         bcast "$s" -a com.mobicloud.action.SET_ROTATION --ez enabled "$flag" >/dev/null
         echo "$s : rotation $1"
     done
@@ -144,7 +165,7 @@ cmd_stop() {
 cmd_gossip() {
     local dur="${1:-}"
     [ -n "$dur" ] || die "gossip SECONDES"
-    local devs; devs=$(devices)
+    local devs; devs=$(unique_devices)
     [ "$(printf '%s\n' "$devs" | grep -c .)" -ge 2 ] || die "il faut au moins 2 telephones connectes."
     local dir="$OUT/gossip/$(date +%Y%m%d-%H%M%S)"
     mkdir -p "$dir"
@@ -197,10 +218,11 @@ cmd_faults() {
     local off="${1:-}" on="${2:-}" cycles="${3:-}" victims="${4:-}"
     [ -n "$victims" ] || die "faults HORS_LIGNE_S EN_LIGNE_S CYCLES VICTIME1,VICTIME2,..."
     local devs v s c
-    devs=$(devices)
+    devs=$(unique_devices)
     IFS=',' read -r -a FAULT_VICTIMS <<< "$victims"
     for v in "${FAULT_VICTIMS[@]}"; do
-        printf '%s\n' "$devs" | grep -qx "$v" || die "victime $v non connectee (adb devices)."
+        is_network "$v" && die "victime $v connectee en sans fil : la brancher en USB et donner son numero de serie."
+        printf '%s\n' "$devs" | grep -qx "$v" || die "victime $v non connectee en USB (adb devices)."
     done
     FAULT_ALL=()
     for s in $devs; do FAULT_ALL+=("$s"); done
