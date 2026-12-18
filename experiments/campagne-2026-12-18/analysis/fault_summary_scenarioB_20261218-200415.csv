@@ -1,0 +1,9 @@
+cycle,observer,detect_s,open_s,close_after_restore_s,emitted,buffered,dropped,drained,regenerated,regen_failed
+1,10ADBG1K6X000QD,,,,0,0,0,0,0,0
+1,5b2be201,,,,0,0,0,0,0,0
+1,5d82270c,,,,0,0,0,0,0,0
+1,R5CY82XSS4B,,,,0,0,0,0,0,0
+2,10ADBG1K6X000QD,,,,0,0,0,0,0,0
+2,5b2be201,,,,0,0,0,0,0,0
+2,5d82270c,,,,0,0,0,0,0,0
+2,R5CY82XSS4B,,,,0,0,0,0,0,0

@@ -1,0 +1,28 @@
+=== window1_20261218-175907
+Téléphones : 5  |  fenêtre : 16.1 min
+
+== Trafic gossip ==
+fenêtres d'une minute : 67  {'10ADBG1K6X000QD': 16, '5b2be201': 16, '5d82270c': 15, 'C6WWCM8DGYK7YXFY': 5, 'R5CY82XSS4B': 15}
+octets émis par nœud : médiane 1184 B/s  (IQR 978–1563)
+tours initiés : 2077  |  octets émis par tour : 3022 B
+répartition des octets émis : bloom 12 %, req 85 %, resp 3 %
+Bloom reçus déjà en phase (aucun delta) : 83 %  |  tours d'anti-entropie : 540
+
+== Convergence ==
+entrées créées dans la fenêtre : 101  |  connues de tous les 5 téléphones : 101  |  incomplètes : 0
+délai jusqu'au dernier téléphone : médiane 562.6 s  (IQR 411.2–594.0),  p95 613.9 s,  max 620.5 s
+(précision des délais ~1 s : horloges ramenées au PC à la seconde près)
+=== window2_20261218-181539
+Téléphones : 4  |  fenêtre : 16.1 min
+
+== Trafic gossip ==
+fenêtres d'une minute : 63  {'10ADBG1K6X000QD': 16, '5d82270c': 16, 'C6WWCM8DGYK7YXFY': 16, 'R5CY82XSS4B': 15}
+octets émis par nœud : médiane 2843 B/s  (IQR 2440–3891)
+tours initiés : 1952  |  octets émis par tour : 7039 B
+répartition des octets émis : bloom 9 %, req 88 %, resp 3 %
+Bloom reçus déjà en phase (aucun delta) : 77 %  |  tours d'anti-entropie : 583
+
+== Convergence ==
+entrées créées dans la fenêtre : 97  |  connues de tous les 4 téléphones : 97  |  incomplètes : 0
+délai jusqu'au dernier téléphone : médiane 1.9 s  (IQR 1.7–2.5),  p95 3.1 s,  max 3.1 s
+(précision des délais ~1 s : horloges ramenées au PC à la seconde près)

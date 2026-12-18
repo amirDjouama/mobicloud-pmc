@@ -1,0 +1,352 @@
+################ S1_cellular_5b2be201_Xiaomi-M2007J20CG.csv
+Médiane [Q1–Q3] (moyenne ± IC 95 %, n)
+
+## lte_10mb · DOWNLOAD · CELLULAR · 10.49 Mo · RS(4,0)
+   réussites : 0/2
+   transfert (ms)         -
+   débit utile (Mbit/s)   -
+   énergie (mJ/Mo)        -
+
+## lte_10mb · UPLOAD · CELLULAR · 10.49 Mo · RS(4,2)
+   réussites : 10/10 · 10 exclue(s) de l'énergie (en charge)
+   transfert (ms)         3793.50 [3536.25–5063.50] (moy. 7454.00 ± 5639.19, n=10)
+   débit utile (Mbit/s)   22.12 [16.76–23.72] (moy. 18.79 ± 6.03, n=10)
+   énergie (mJ/Mo)        -
+
+## lte_10mb-uplink-apres · UPLINK · CELLULAR · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         1468.00 [1325.50–1645.50] (moy. 1491.33 ± 796.57, n=3)
+   débit utile (Mbit/s)   28.57 [25.79–32.01] (moy. 29.01 ± 15.49, n=3)
+   énergie (mJ/Mo)        -
+
+## lte_10mb-uplink-avant · UPLINK · CELLULAR · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         1534.00 [1354.50–1894.00] (moy. 1654.33 ± 1365.08, n=3)
+   débit utile (Mbit/s)   27.34 [22.98–31.52] (moy. 27.22 ± 21.23, n=3)
+   énergie (mJ/Mo)        -
+
+## lte_1mb · UPLOAD · CELLULAR · 1.05 Mo · RS(4,2)
+   réussites : 10/10 · 10 exclue(s) de l'énergie (en charge)
+   transfert (ms)         630.50 [597.75–660.25] (moy. 629.50 ± 35.63, n=10)
+   débit utile (Mbit/s)   13.31 [12.71–14.04] (moy. 13.40 ± 0.76, n=10)
+   énergie (mJ/Mo)        -
+
+## lte_1mb-uplink-apres · UPLINK · CELLULAR · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         1174.00 [1162.00–1304.50] (moy. 1253.00 ± 392.71, n=3)
+   débit utile (Mbit/s)   35.73 [32.48–36.10] (moy. 33.81 ± 9.90, n=3)
+   énergie (mJ/Mo)        -
+
+## lte_1mb-uplink-avant · UPLINK · CELLULAR · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         1544.00 [1496.50–1790.50] (moy. 1676.67 ± 784.19, n=3)
+   débit utile (Mbit/s)   27.16 [23.88–28.06] (moy. 25.57 ± 10.93, n=3)
+   énergie (mJ/Mo)        -
+
+## lte_50mb · DOWNLOAD · CELLULAR · 52.43 Mo · RS(4,0)
+   réussites : 0/10
+   transfert (ms)         -
+   débit utile (Mbit/s)   -
+   énergie (mJ/Mo)        -
+
+## lte_50mb · UPLOAD · CELLULAR · 52.43 Mo · RS(4,0)
+   réussites : 0/10
+   transfert (ms)         -
+   débit utile (Mbit/s)   -
+   énergie (mJ/Mo)        -
+
+## lte_50mb-uplink-apres · UPLINK · CELLULAR · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         1732.00 [1705.50–1857.50] (moy. 1798.00 ± 403.44, n=3)
+   débit utile (Mbit/s)   24.22 [22.68–24.60] (moy. 23.45 ± 5.04, n=3)
+   énergie (mJ/Mo)        -
+
+## lte_50mb-uplink-avant · UPLINK · CELLULAR · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         1557.00 [1430.00–1679.00] (moy. 1553.67 ± 618.64, n=3)
+   débit utile (Mbit/s)   26.94 [25.11–29.56] (moy. 27.47 ± 11.12, n=3)
+   énergie (mJ/Mo)        -
+
+
+################ S1_wifi_5d82270c_realme-RMX3840.csv
+Médiane [Q1–Q3] (moyenne ± IC 95 %, n)
+
+## wifi_10mb · DOWNLOAD · WIFI · 10.49 Mo · RS(4,0)
+   réussites : 0/6
+   transfert (ms)         -
+   débit utile (Mbit/s)   -
+   énergie (mJ/Mo)        -
+
+## wifi_10mb · UPLOAD · WIFI · 10.49 Mo · RS(4,0)
+   réussites : 0/6
+   transfert (ms)         -
+   débit utile (Mbit/s)   -
+   énergie (mJ/Mo)        -
+
+## wifi_10mb · UPLOAD · WIFI · 10.49 Mo · RS(4,1)
+   réussites : 10/10
+   transfert (ms)         2655.50 [2448.25–2863.50] (moy. 2627.70 ± 307.87, n=10)
+   débit utile (Mbit/s)   31.60 [29.31–34.26] (moy. 32.76 ± 4.11, n=10)
+   énergie (mJ/Mo)        614.80 [599.12–733.15] (moy. 657.86 ± 72.83, n=10)
+
+## wifi_10mb · UPLOAD · WIFI · 10.49 Mo · RS(4,3)
+   réussites : 4/4
+   transfert (ms)         32424.00 [30690.25–34500.00] (moy. 32766.25 ± 3990.65, n=4)
+   débit utile (Mbit/s)   2.59 [2.43–2.73] (moy. 2.57 ± 0.31, n=4)
+   énergie (mJ/Mo)        3727.30 [3526.93–3841.47] (moy. 3641.10 ± 433.16, n=4)
+
+## wifi_10mb-uplink-apres · UPLINK · WIFI · 5.24 Mo · RS(0,0)
+   réussites : 6/6
+   transfert (ms)         340.00 [319.25–360.00] (moy. 353.17 ± 67.21, n=6)
+   débit utile (Mbit/s)   123.37 [116.61–131.53] (moy. 121.64 ± 20.24, n=6)
+   énergie (mJ/Mo)        -
+
+## wifi_10mb-uplink-avant · UPLINK · WIFI · 5.24 Mo · RS(0,0)
+   réussites : 6/6
+   transfert (ms)         309.50 [290.25–339.25] (moy. 326.50 ± 65.62, n=6)
+   débit utile (Mbit/s)   135.86 [123.71–144.51] (moy. 131.93 ± 23.08, n=6)
+   énergie (mJ/Mo)        -
+
+## wifi_1mb · UPLOAD · WIFI · 1.05 Mo · RS(4,1)
+   réussites : 10/10
+   transfert (ms)         514.00 [424.50–543.25] (moy. 531.70 ± 119.34, n=10)
+   débit utile (Mbit/s)   16.32 [15.45–19.77] (moy. 16.97 ± 3.17, n=10)
+   énergie (mJ/Mo)        1367.40 [1034.70–1629.45] (moy. 1396.25 ± 397.32, n=10)
+
+## wifi_1mb · UPLOAD · WIFI · 1.05 Mo · RS(4,3)
+   réussites : 10/10
+   transfert (ms)         368.50 [314.50–380.75] (moy. 359.80 ± 47.36, n=10)
+   débit utile (Mbit/s)   22.77 [22.03–26.71] (moy. 23.98 ± 2.93, n=10)
+   énergie (mJ/Mo)        787.55 [580.55–957.70] (moy. 815.13 ± 207.68, n=10)
+
+## wifi_1mb-uplink-apres · UPLINK · WIFI · 5.24 Mo · RS(0,0)
+   réussites : 6/6
+   transfert (ms)         303.50 [290.00–337.25] (moy. 323.50 ± 67.07, n=6)
+   débit utile (Mbit/s)   138.20 [124.77–144.71] (moy. 133.37 ± 24.02, n=6)
+   énergie (mJ/Mo)        -
+
+## wifi_1mb-uplink-avant · UPLINK · WIFI · 5.24 Mo · RS(0,0)
+   réussites : 6/6
+   transfert (ms)         372.50 [307.00–426.00] (moy. 378.67 ± 113.74, n=6)
+   débit utile (Mbit/s)   113.81 [98.50–136.96] (moy. 118.51 ± 35.16, n=6)
+   énergie (mJ/Mo)        -
+
+
+################ S2_cellular_5b2be201_Xiaomi-M2007J20CG.csv
+Médiane [Q1–Q3] (moyenne ± IC 95 %, n)
+
+## lte_10mb · DOWNLOAD · CELLULAR · 10.49 Mo · RS(4,0)
+   réussites : 0/6
+   transfert (ms)         -
+   débit utile (Mbit/s)   -
+   énergie (mJ/Mo)        -
+
+## lte_10mb · DOWNLOAD · CELLULAR · 10.49 Mo · RS(4,2)
+   réussites : 4/4 · 4 exclue(s) de l'énergie (en charge)
+   transfert (ms)         8439.50 [7445.25–8983.25] (moy. 7989.00 ± 2404.13, n=4)
+   débit utile (Mbit/s)   9.97 [9.34–11.47] (moy. 10.84 ± 3.80, n=4)
+   énergie (mJ/Mo)        -
+
+## lte_10mb · UPLOAD · CELLULAR · 10.49 Mo · RS(4,2)
+   réussites : 10/10 · 10 exclue(s) de l'énergie (en charge)
+   transfert (ms)         7790.00 [7226.25–9866.50] (moy. 10545.20 ± 4551.57, n=10)
+   débit utile (Mbit/s)   10.77 [8.56–11.61] (moy. 9.53 ± 2.20, n=10)
+   énergie (mJ/Mo)        -
+
+## lte_10mb-uplink-apres · UPLINK · CELLULAR · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         7763.00 [7529.50–8412.00] (moy. 8040.00 ± 2271.99, n=3)
+   débit utile (Mbit/s)   5.40 [5.02–5.58] (moy. 5.26 ± 1.42, n=3)
+   énergie (mJ/Mo)        -
+
+## lte_10mb-uplink-avant · UPLINK · CELLULAR · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         2945.00 [2863.00–2982.00] (moy. 2915.00 ± 302.60, n=3)
+   débit utile (Mbit/s)   14.24 [14.07–14.66] (moy. 14.41 ± 1.52, n=3)
+   énergie (mJ/Mo)        -
+
+## lte_1mb · DOWNLOAD · CELLULAR · 1.05 Mo · RS(4,2)
+   réussites : 10/10 · 10 exclue(s) de l'énergie (en charge)
+   transfert (ms)         1059.00 [963.00–1148.50] (moy. 1071.40 ± 132.03, n=10)
+   débit utile (Mbit/s)   7.92 [7.32–8.71] (moy. 8.02 ± 0.92, n=10)
+   énergie (mJ/Mo)        -
+
+## lte_1mb · UPLOAD · CELLULAR · 1.05 Mo · RS(4,2)
+   réussites : 10/10 · 10 exclue(s) de l'énergie (en charge)
+   transfert (ms)         3019.00 [2393.00–3509.25] (moy. 3053.00 ± 518.05, n=10)
+   débit utile (Mbit/s)   2.78 [2.40–3.51] (moy. 2.89 ± 0.47, n=10)
+   énergie (mJ/Mo)        -
+
+## lte_1mb-uplink-apres · UPLINK · CELLULAR · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         9097.00 [8908.00–9200.00] (moy. 9039.67 ± 735.84, n=3)
+   débit utile (Mbit/s)   4.61 [4.56–4.71] (moy. 4.64 ± 0.38, n=3)
+   énergie (mJ/Mo)        -
+
+## lte_1mb-uplink-avant · UPLINK · CELLULAR · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         6840.00 [6669.50–7505.00] (moy. 7169.67 ± 2193.50, n=3)
+   débit utile (Mbit/s)   6.13 [5.63–6.29] (moy. 5.91 ± 1.71, n=3)
+   énergie (mJ/Mo)        -
+
+
+################ S2_wifi_C6WWCM8DGYK7YXFY_realme-RMX3740.csv
+Médiane [Q1–Q3] (moyenne ± IC 95 %, n)
+
+## wifi_10mb · DOWNLOAD · WIFI · 10.49 Mo · RS(4,2)
+   réussites : 10/10
+   transfert (ms)         1294.50 [1084.00–1506.25] (moy. 1335.40 ± 259.83, n=10)
+   débit utile (Mbit/s)   64.80 [55.87–77.39] (moy. 66.74 ± 11.81, n=10)
+   énergie (mJ/Mo)        0.10 [0.10–0.10] (moy. 0.12 ± 0.03, n=10)
+
+## wifi_10mb · UPLOAD · WIFI · 10.49 Mo · RS(4,2)
+   réussites : 10/10
+   transfert (ms)         909.00 [814.00–1017.00] (moy. 934.50 ± 103.57, n=10)
+   débit utile (Mbit/s)   92.74 [82.49–103.06] (moy. 91.65 ± 9.74, n=10)
+   énergie (mJ/Mo)        0.10 [0.10–0.10] (moy. 0.10 ± 0.00, n=10)
+
+## wifi_10mb-uplink-apres · UPLINK · WIFI · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         328.00 [327.50–448.50] (moy. 408.00 ± 346.39, n=3)
+   débit utile (Mbit/s)   127.88 [100.79–128.07] (moy. 109.95 ± 77.97, n=3)
+   énergie (mJ/Mo)        -
+
+## wifi_10mb-uplink-avant · UPLINK · WIFI · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         345.00 [316.50–388.00] (moy. 354.67 ± 178.84, n=3)
+   débit utile (Mbit/s)   121.57 [109.44–133.60] (moy. 121.51 ± 60.02, n=3)
+   énergie (mJ/Mo)        -
+
+## wifi_1mb · DOWNLOAD · WIFI · 1.05 Mo · RS(4,2)
+   réussites : 10/10
+   transfert (ms)         553.00 [515.50–562.75] (moy. 597.70 ± 125.56, n=10)
+   débit utile (Mbit/s)   15.17 [14.91–16.29] (moy. 14.85 ± 2.31, n=10)
+   énergie (mJ/Mo)        0.55 [0.40–0.85] (moy. 0.68 ± 0.28, n=10)
+
+## wifi_1mb · UPLOAD · WIFI · 1.05 Mo · RS(4,2)
+   réussites : 10/10
+   transfert (ms)         411.50 [368.00–436.25] (moy. 425.90 ± 70.93, n=10)
+   débit utile (Mbit/s)   20.39 [19.23–22.81] (moy. 20.51 ± 2.88, n=10)
+   énergie (mJ/Mo)        0.40 [0.23–0.47] (moy. 0.39 ± 0.13, n=10)
+
+## wifi_1mb-uplink-apres · UPLINK · WIFI · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         387.00 [327.00–421.50] (moy. 370.00 ± 237.60, n=3)
+   débit utile (Mbit/s)   108.38 [100.18–132.74] (moy. 119.15 ± 84.13, n=3)
+   énergie (mJ/Mo)        -
+
+## wifi_1mb-uplink-avant · UPLINK · WIFI · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         325.00 [312.00–454.00] (moy. 402.33 ± 390.04, n=3)
+   débit utile (Mbit/s)   129.06 [100.50–134.67] (moy. 113.76 ± 91.04, n=3)
+   énergie (mJ/Mo)        -
+
+
+################ parity_k2_cellular_5b2be201_Xiaomi-M2007J20CG.csv
+Médiane [Q1–Q3] (moyenne ± IC 95 %, n)
+
+## parite_080 · UPLOAD · CELLULAR · 1.05 Mo · RS(2,4)
+   réussites : 3/3 · 3 exclue(s) de l'énergie (en charge)
+   transfert (ms)         1075.00 [994.00–1220.50] (moy. 1118.00 ± 570.26, n=3)
+   débit utile (Mbit/s)   7.80 [6.97–8.50] (moy. 7.71 ± 3.79, n=3)
+   énergie (mJ/Mo)        -
+
+## parite_080-uplink-apres · UPLINK · CELLULAR · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         1277.00 [1219.00–1387.50] (moy. 1312.00 ± 425.33, n=3)
+   débit utile (Mbit/s)   32.84 [30.42–34.49] (moy. 32.32 ± 10.16, n=3)
+   énergie (mJ/Mo)        -
+
+## parite_080-uplink-avant · UPLINK · CELLULAR · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         2057.00 [1722.50–2067.50] (moy. 1841.00 ± 974.98, n=3)
+   débit utile (Mbit/s)   20.39 [20.29–25.30] (moy. 23.60 ± 14.25, n=3)
+   énergie (mJ/Mo)        -
+
+## parite_090 · UPLOAD · CELLULAR · 1.05 Mo · RS(2,3)
+   réussites : 3/3 · 3 exclue(s) de l'énergie (en charge)
+   transfert (ms)         1466.00 [1353.00–1972.00] (moy. 1728.00 ± 1637.86, n=3)
+   débit utile (Mbit/s)   5.72 [4.55–6.24] (moy. 5.29 ± 4.30, n=3)
+   énergie (mJ/Mo)        -
+
+## parite_090-uplink-apres · UPLINK · CELLULAR · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         1469.00 [1290.00–1489.50] (moy. 1363.33 ± 545.28, n=3)
+   débit utile (Mbit/s)   28.55 [28.16–33.15] (moy. 31.36 ± 13.79, n=3)
+   énergie (mJ/Mo)        -
+
+## parite_090-uplink-avant · UPLINK · CELLULAR · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         1400.00 [1249.00–1445.50] (moy. 1329.67 ± 511.09, n=3)
+   débit utile (Mbit/s)   29.96 [29.05–34.08] (moy. 32.10 ± 13.32, n=3)
+   énergie (mJ/Mo)        -
+
+## parite_095 · UPLOAD · CELLULAR · 1.05 Mo · RS(2,2)
+   réussites : 3/3 · 3 exclue(s) de l'énergie (en charge)
+   transfert (ms)         724.00 [710.50–781.50] (moy. 753.33 ± 187.34, n=3)
+   débit utile (Mbit/s)   11.59 [10.79–11.81] (moy. 11.21 ± 2.66, n=3)
+   énergie (mJ/Mo)        -
+
+## parite_095-uplink-apres · UPLINK · CELLULAR · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         1439.00 [1312.50–1449.50] (moy. 1361.67 ± 378.85, n=3)
+   débit utile (Mbit/s)   29.15 [28.94–32.26] (moy. 31.08 ± 9.23, n=3)
+   énergie (mJ/Mo)        -
+
+## parite_095-uplink-avant · UPLINK · CELLULAR · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         1538.00 [1423.50–1553.50] (moy. 1472.00 ± 352.80, n=3)
+   débit utile (Mbit/s)   27.27 [27.00–29.66] (moy. 28.68 ± 7.26, n=3)
+   énergie (mJ/Mo)        -
+
+## parite_099 · UPLOAD · CELLULAR · 1.05 Mo · RS(2,1)
+   réussites : 3/3 · 3 exclue(s) de l'énergie (en charge)
+   transfert (ms)         955.00 [941.50–1099.00] (moy. 1042.00 ± 433.75, n=3)
+   débit utile (Mbit/s)   8.78 [7.77–8.91] (moy. 8.19 ± 3.12, n=3)
+   énergie (mJ/Mo)        -
+
+## parite_099-uplink-apres · UPLINK · CELLULAR · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         1536.00 [1481.50–1543.50] (moy. 1504.67 ± 168.14, n=3)
+   débit utile (Mbit/s)   27.31 [27.17–28.35] (moy. 27.91 ± 3.20, n=3)
+   énergie (mJ/Mo)        -
+
+## parite_099-uplink-avant · UPLINK · CELLULAR · 5.24 Mo · RS(0,0)
+   réussites : 3/3
+   transfert (ms)         1524.00 [1339.50–1576.00] (moy. 1435.67 ± 617.52, n=3)
+   débit utile (Mbit/s)   27.52 [26.64–31.92] (moy. 29.87 ± 14.04, n=3)
+   énergie (mJ/Mo)        -
+
+
+################ idle_member_C6WWCM8DGYK7YXFY_realme-RMX3740.csv
+Médiane [Q1–Q3] (moyenne ± IC 95 %, n)
+
+## idle_app_off · IDLE · WIFI · 0.00 Mo · RS(0,0)
+   réussites : 1/1
+   transfert (ms)         -
+   débit utile (Mbit/s)   -
+   énergie (mJ/Mo)        -
+
+## idle_cluster · IDLE · WIFI · 0.00 Mo · RS(0,0)
+   réussites : 1/1
+   transfert (ms)         -
+   débit utile (Mbit/s)   -
+   énergie (mJ/Mo)        -
+
+
+################ idle_superpeer_R5CY82XSS4B_samsung-SM-S721B.csv
+Médiane [Q1–Q3] (moyenne ± IC 95 %, n)
+
+## idle_app_off · IDLE · WIFI · 0.00 Mo · RS(0,0)
+   réussites : 2/2
+   transfert (ms)         -
+   débit utile (Mbit/s)   -
+   énergie (mJ/Mo)        -
+
+## idle_cluster · IDLE · WIFI · 0.00 Mo · RS(0,0)
+   réussites : 2/2
+   transfert (ms)         -
+   débit utile (Mbit/s)   -
+   énergie (mJ/Mo)        -
+
+

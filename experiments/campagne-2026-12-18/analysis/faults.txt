@@ -1,0 +1,46 @@
+=== scenarioA_run1_20261218-194318
+cycle | observer | detect_s | open_s | close_after_restore_s | emitted | buffered | dropped | drained | regenerated | regen_failed
+1 | C6WWCM8DGYK7YXFY | 1.2 | 16.2 | 45.2 | 0 | 0 | 0 | 0 | 0 | 0
+1 | R5CY82XSS4B | 17.7 | - | - | 0 | 0 | 0 | 0 | 0 | 0
+2 | C6WWCM8DGYK7YXFY | - | - | - | 0 | 0 | 0 | 0 | 0 | 0
+2 | R5CY82XSS4B | - | - | - | 0 | 0 | 0 | 0 | 0 | 0
+3 | C6WWCM8DGYK7YXFY | - | - | - | 0 | 0 | 0 | 0 | 0 | 0
+3 | R5CY82XSS4B | - | - | - | 0 | 0 | 0 | 0 | 0 | 0
+
+Synthèse par observateur (médianes sur les cycles)
+  C6WWCM8DGYK7YXFY : circuit ouvert 1/3 cycles · détection 1.2 s · ouverture 16.2 s · fermeture après retour 45.2 s · réparations émises 0, retenues 0, abandonnées 0, régénérées sans clé 0 (échecs 0) · fausses alertes avant injection 0
+  R5CY82XSS4B : circuit ouvert 0/3 cycles · détection 17.7 s · ouverture - s · fermeture après retour - s · réparations émises 0, retenues 0, abandonnées 0, régénérées sans clé 0 (échecs 0) · fausses alertes avant injection 0
+
+Détail écrit dans C:/Users/naoui/Desktop/measurements_propre/faults/scenarioA_run1_20261218-194318/fault_summary.csv
+=== scenarioA_run2_20261218-201845
+cycle | observer | detect_s | open_s | close_after_restore_s | emitted | buffered | dropped | drained | regenerated | regen_failed
+1 | C6WWCM8DGYK7YXFY | - | - | - | 0 | 0 | 0 | 0 | 0 | 0
+1 | R5CY82XSS4B | - | - | - | 0 | 0 | 0 | 0 | 0 | 0
+2 | C6WWCM8DGYK7YXFY | - | - | - | 0 | 0 | 0 | 0 | 0 | 0
+2 | R5CY82XSS4B | - | - | - | 0 | 0 | 0 | 0 | 0 | 0
+3 | C6WWCM8DGYK7YXFY | - | - | - | 0 | 0 | 0 | 0 | 0 | 0
+3 | R5CY82XSS4B | - | - | - | 0 | 0 | 0 | 0 | 0 | 0
+
+Synthèse par observateur (médianes sur les cycles)
+  C6WWCM8DGYK7YXFY : circuit ouvert 0/3 cycles · détection - s · ouverture - s · fermeture après retour - s · réparations émises 0, retenues 0, abandonnées 0, régénérées sans clé 0 (échecs 0) · fausses alertes avant injection 4
+  R5CY82XSS4B : circuit ouvert 0/3 cycles · détection - s · ouverture - s · fermeture après retour - s · réparations émises 0, retenues 0, abandonnées 0, régénérées sans clé 0 (échecs 0) · fausses alertes avant injection 0
+
+Détail écrit dans C:/Users/naoui/Desktop/measurements_propre/faults/scenarioA_run2_20261218-201845/fault_summary.csv
+=== scenarioB_20261218-200415
+cycle | observer | detect_s | open_s | close_after_restore_s | emitted | buffered | dropped | drained | regenerated | regen_failed
+1 | 10ADBG1K6X000QD | - | - | - | 0 | 0 | 0 | 0 | 0 | 0
+1 | 5b2be201 | - | - | - | 0 | 0 | 0 | 0 | 0 | 0
+1 | 5d82270c | - | - | - | 0 | 0 | 0 | 0 | 0 | 0
+1 | R5CY82XSS4B | - | - | - | 0 | 0 | 0 | 0 | 0 | 0
+2 | 10ADBG1K6X000QD | - | - | - | 0 | 0 | 0 | 0 | 0 | 0
+2 | 5b2be201 | - | - | - | 0 | 0 | 0 | 0 | 0 | 0
+2 | 5d82270c | - | - | - | 0 | 0 | 0 | 0 | 0 | 0
+2 | R5CY82XSS4B | - | - | - | 0 | 0 | 0 | 0 | 0 | 0
+
+Synthèse par observateur (médianes sur les cycles)
+  10ADBG1K6X000QD : circuit ouvert 0/2 cycles · détection - s · ouverture - s · fermeture après retour - s · réparations émises 0, retenues 0, abandonnées 0, régénérées sans clé 0 (échecs 0) · fausses alertes avant injection 4
+  5b2be201 : circuit ouvert 0/2 cycles · détection - s · ouverture - s · fermeture après retour - s · réparations émises 0, retenues 0, abandonnées 0, régénérées sans clé 0 (échecs 0) · fausses alertes avant injection 0
+  5d82270c : circuit ouvert 0/2 cycles · détection - s · ouverture - s · fermeture après retour - s · réparations émises 0, retenues 0, abandonnées 0, régénérées sans clé 0 (échecs 0) · fausses alertes avant injection 0
+  R5CY82XSS4B : circuit ouvert 0/2 cycles · détection - s · ouverture - s · fermeture après retour - s · réparations émises 0, retenues 0, abandonnées 0, régénérées sans clé 0 (échecs 0) · fausses alertes avant injection 0
+
+Détail écrit dans C:/Users/naoui/Desktop/measurements_propre/faults/scenarioB_20261218-200415/fault_summary.csv

@@ -1,0 +1,8 @@
+serial,model,android_api,wifi_ip,role_in_campaign
+R5CY82XSS4B,samsung SM-S721B,37,192.168.100.214,super-peer (all steps); idle measurement
+5b2be201,Xiaomi M2007J20CG,31,192.168.100.203,cellular source (S1 and S2); parity source; victim in scenario A
+5d82270c,realme RMX3840,36,192.168.100.74,WiFi source (S1); victim in scenario A
+C6WWCM8DGYK7YXFY,realme RMX3740,35,192.168.100.168,WiFi source (S2); idle measurement as member; victim in scenario B
+10ADBG1K6X000QD,unknown,unknown,192.168.100.166,member; victim in scenario A
+(not on adb),unknown,unknown,other WiFi network,member (relay node id cc2cf6a2)
+(not on adb),unknown,unknown,cellular,member (relay node id 6fcf882c)

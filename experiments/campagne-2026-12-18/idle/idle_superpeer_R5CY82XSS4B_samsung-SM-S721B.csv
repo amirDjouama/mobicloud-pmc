@@ -1,0 +1,5 @@
+run_id,label,repetition,operation,timestamp_ms,device_model,android_api,network_type,file_bytes,k,n,wire_bytes,host_count,select_ms,encode_ms,encrypt_ms,transfer_ms,assemble_ms,total_ms,goodput_mbps,wire_mbps,energy_mj,energy_mj_per_mb,avg_current_ma,charge_delta_uah,energy_samples,current_unit,was_charging,battery_start_pct,battery_end_pct,success,error
+probe-1797609329794,idle_cluster,1,IDLE,1797609329794,samsung SM-S721B,37,WIFI,0,0,0,0,0,-1,-1,-1,-1,-1,120019,,,179503.0,,358.0,2375,565,uA,false,75,75,true,
+probe-1797609482522,idle_app_off,1,IDLE,1797609482523,samsung SM-S721B,37,WIFI,0,0,0,0,0,-1,-1,-1,-1,-1,120068,,,62969.7,,126.7,4750,576,uA,false,75,75,true,
+probe-1797611148338,idle_cluster,1,IDLE,1797611148338,samsung SM-S721B,37,WIFI,0,0,0,0,0,-1,-1,-1,-1,-1,120022,,,142880.7,,290.7,4750,577,uA,false,73,73,true,
+probe-1797611299727,idle_app_off,1,IDLE,1797611299727,samsung SM-S721B,37,WIFI,0,0,0,0,0,-1,-1,-1,-1,-1,120021,,,123360.5,,250.8,4750,580,uA,false,73,73,true,

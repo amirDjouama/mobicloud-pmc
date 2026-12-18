@@ -1,0 +1,434 @@
+timestamp_ms,type,value,detail
+1797608191557,DHT_ENTRY_LEARNED,1244303.0000,block=cae468d1a686197402df76d2a97ff69bed21f143dee12e32a2f4ada1fe259edf;ts=1797606947253;node=6fcf882c;from=6fcf882c
+1797608191568,DHT_ENTRY_LEARNED,1629791.0000,block=0d7db01e5833d37f82c72ec5dda58cbff6ffb377a46acfd897d874e6a7a12913;ts=1797606561776;node=67852319;from=6fcf882c
+1797608191574,DHT_ENTRY_LEARNED,1629802.0000,block=e362fc308733cb849649a904f787b1a75030cea340acfa501ecccf9732e427a5;ts=1797606561772;node=cc2cf6a2;from=6fcf882c
+1797608191583,DHT_ENTRY_LEARNED,1629820.0000,block=ed1b19e266cb7c0280e55de87e67c37e74779d7c46425fa11e2af991448888b0;ts=1797606561762;node=fcc4500a;from=6fcf882c
+1797608191587,DHT_ENTRY_LEARNED,1629829.0000,block=6c0a8ebc8e8e9adf375028108cde8ba90c947be95549ec08ef7b1619d41cd6fe;ts=1797606561758;node=609772a8;from=6fcf882c
+1797608191596,DHT_ENTRY_LEARNED,1629858.0000,block=599aee768d866054b98cfdbb43766e83f0b19a2a101841fe24c545a80298bd96;ts=1797606561738;node=14e164b9;from=6fcf882c
+1797608191602,DHT_ENTRY_LEARNED,1937216.0000,block=de4ced60a1586ff689ea48f9768f263f74be3b6ea7cf75a5a2767b5d6543e332;ts=1797606254386;node=cc2cf6a2;from=6fcf882c
+1797608191608,DHT_ENTRY_LEARNED,1937230.0000,block=6f941de56a9d13f8a94dad00f316604f1e4609b395882e3e9f9b78469abfdc9f;ts=1797606254378;node=fcc4500a;from=6fcf882c
+1797608191613,DHT_ENTRY_LEARNED,1937239.0000,block=03728eb4a77a913a81e714b96219b27fddd68d4397c1cdd8f952a1f9cfd16565;ts=1797606254374;node=14e164b9;from=6fcf882c
+1797608191617,DHT_ENTRY_LEARNED,1937247.0000,block=e06059352a009f50bd570d04c68d8fbdca9888cc22fc25bfc6f20e2f5bf7c2d0;ts=1797606254370;node=67852319;from=6fcf882c
+1797608191623,DHT_ENTRY_LEARNED,1937259.0000,block=e82b05619d412b8493e68bdf72b2dfb29b081a98be98593f73f29ed91f33045c;ts=1797606254364;node=609772a8;from=6fcf882c
+1797608191627,DHT_ENTRY_LEARNED,1937283.0000,block=36c25cabbf2f454b5270ed41e0ed130d6e722261e1c7f78f4b4c362711cb9882;ts=1797606254344;node=d2d58385;from=6fcf882c
+1797608252185,GOSSIP_TRAFFIC,17084.0000,window_ms=61412;rounds=30;tx_bloom_b=10222;tx_bloom_n=60;rx_bloom_b=2897;rx_bloom_n=17;tx_req_b=1365;tx_req_n=2;rx_req_b=1191;rx_req_n=1;tx_resp_b=25;tx_resp_n=1;rx_resp_b=1384;rx_resp_n=2;entries_tx=0;entries_rx=12;in_sync=15;anti_entropy=1;learned=12;dht=12;peers=6;fanout=2
+1797608278871,PEER_INACTIVE,1.0000,fcc4500a
+1797608279766,DHT_ENTRY_LEARNED,1718003.0000,block=ed1b19e266cb7c0280e55de87e67c37e74779d7c46425fa11e2af991448888b0;ts=1797606561762;node=fcc4500a;from=6fcf882c
+1797608279802,DHT_ENTRY_LEARNED,2025423.0000,block=6f941de56a9d13f8a94dad00f316604f1e4609b395882e3e9f9b78469abfdc9f;ts=1797606254378;node=fcc4500a;from=6fcf882c
+1797608290160,DHT_ENTRY_LEARNED,1728397.0000,block=ed1b19e266cb7c0280e55de87e67c37e74779d7c46425fa11e2af991448888b0;ts=1797606561762;node=fcc4500a;from=b4ace246
+1797608290191,DHT_ENTRY_LEARNED,2035813.0000,block=6f941de56a9d13f8a94dad00f316604f1e4609b395882e3e9f9b78469abfdc9f;ts=1797606254378;node=fcc4500a;from=b4ace246
+1797608299702,DHT_ENTRY_LEARNED,1737939.0000,block=ed1b19e266cb7c0280e55de87e67c37e74779d7c46425fa11e2af991448888b0;ts=1797606561762;node=fcc4500a;from=b4ace246
+1797608299732,DHT_ENTRY_LEARNED,2045353.0000,block=6f941de56a9d13f8a94dad00f316604f1e4609b395882e3e9f9b78469abfdc9f;ts=1797606254378;node=fcc4500a;from=b4ace246
+1797608308897,PEER_INACTIVE,1.0000,609772a8
+1797608309933,DHT_ENTRY_LEARNED,1748171.0000,block=ed1b19e266cb7c0280e55de87e67c37e74779d7c46425fa11e2af991448888b0;ts=1797606561762;node=fcc4500a;from=6fcf882c
+1797608309960,DHT_ENTRY_LEARNED,1748202.0000,block=6c0a8ebc8e8e9adf375028108cde8ba90c947be95549ec08ef7b1619d41cd6fe;ts=1797606561758;node=609772a8;from=6fcf882c
+1797608309987,DHT_ENTRY_LEARNED,2055609.0000,block=6f941de56a9d13f8a94dad00f316604f1e4609b395882e3e9f9b78469abfdc9f;ts=1797606254378;node=fcc4500a;from=6fcf882c
+1797608310020,DHT_ENTRY_LEARNED,2055656.0000,block=e82b05619d412b8493e68bdf72b2dfb29b081a98be98593f73f29ed91f33045c;ts=1797606254364;node=609772a8;from=6fcf882c
+1797608312737,GOSSIP_TRAFFIC,27608.0000,window_ms=60548;rounds=33;tx_bloom_b=11256;tx_bloom_n=66;rx_bloom_b=6823;rx_bloom_n=40;tx_req_b=4938;tx_req_n=5;rx_req_b=2783;rx_req_n=5;tx_resp_b=1459;tx_resp_n=5;rx_resp_b=349;rx_resp_n=5;entries_tx=12;entries_rx=10;in_sync=35;anti_entropy=4;learned=10;dht=12;peers=5;fanout=2
+1797608323933,PEER_INACTIVE,1.0000,14e164b9
+1797608323936,CIRCUIT_OPEN,0.3750,peers=8
+1797608335604,REPAIR_REGEN_FAILED,0.0000,ed1b19e266cb7c02 2/4 fragments joignables
+1797608365659,REPAIR_REGEN_FAILED,0.0000,6f941de56a9d13f8 0/4 fragments joignables
+1797608373448,GOSSIP_TRAFFIC,31765.0000,window_ms=60704;rounds=29;tx_bloom_b=9886;tx_bloom_n=58;rx_bloom_b=8186;rx_bloom_n=48;tx_req_b=5955;tx_req_n=5;rx_req_b=6129;rx_req_n=6;tx_resp_b=1484;tx_resp_n=6;rx_resp_b=125;rx_resp_n=5;entries_tx=12;entries_rx=0;in_sync=43;anti_entropy=5;learned=0;dht=12;peers=5;fanout=2
+1797608396067,REPAIR_REGEN_FAILED,0.0000,6c0a8ebc8e8e9adf 1/4 fragments joignables
+1797608426112,REPAIR_REGEN_FAILED,0.0000,e82b05619d412b84 0/4 fragments joignables
+1797608433991,GOSSIP_TRAFFIC,26441.0000,window_ms=60539;rounds=29;tx_bloom_b=9892;tx_bloom_n=58;rx_bloom_b=6821;rx_bloom_n=40;tx_req_b=4764;tx_req_n=4;rx_req_b=4764;rx_req_n=4;tx_resp_b=100;tx_resp_n=4;rx_resp_b=100;rx_resp_n=4;entries_tx=0;entries_rx=0;in_sync=36;anti_entropy=4;learned=0;dht=12;peers=5;fanout=2
+1797608436159,REPAIR_BUFFERED,0.0000,regen:ed1b19e266cb7c02
+1797608436166,REPAIR_BUFFERED,0.0000,regen:6f941de56a9d13f8
+1797608436179,REPAIR_BUFFERED,0.0000,regen:6c0a8ebc8e8e9adf
+1797608436186,REPAIR_BUFFERED,0.0000,regen:e82b05619d412b84
+1797608436197,REPAIR_BUFFERED,0.0000,regen:599aee768d866054
+1797608436204,REPAIR_BUFFERED,0.0000,regen:03728eb4a77a913a
+1797608443962,CIRCUIT_CLOSE,0.0000,activePeers=5
+1797608461685,REPAIR_REGEN_FAILED,0.0000,ed1b19e266cb7c02 1/4 fragments joignables
+1797608476734,REPAIR_REGEN_FAILED,0.0000,6f941de56a9d13f8 0/4 fragments joignables
+1797608492301,REPAIR_REGEN_FAILED,0.0000,6c0a8ebc8e8e9adf 1/4 fragments joignables
+1797608494529,GOSSIP_TRAFFIC,29697.0000,window_ms=60531;rounds=29;tx_bloom_b=9886;tx_bloom_n=58;rx_bloom_b=7334;rx_bloom_n=43;tx_req_b=4764;tx_req_n=4;rx_req_b=6129;rx_req_n=6;tx_resp_b=1484;tx_resp_n=6;rx_resp_b=100;rx_resp_n=4;entries_tx=12;entries_rx=0;in_sync=39;anti_entropy=4;learned=0;dht=12;peers=6;fanout=2
+1797608507343,REPAIR_REGEN_FAILED,0.0000,e82b05619d412b84 0/4 fragments joignables
+1797608522903,REPAIR_REGEN_FAILED,0.0000,599aee768d866054 1/4 fragments joignables
+1797608523282,REPAIR_REGEN_FAILED,0.0000,03728eb4a77a913a 1/4 fragments joignables
+1797608534096,REPAIR_REGEN_FAILED,0.0000,ed1b19e266cb7c02 2/4 fragments joignables
+1797608534290,REPAIR_REGEN_FAILED,0.0000,6f941de56a9d13f8 1/4 fragments joignables
+1797608545076,REPAIR_REGEN_FAILED,0.0000,6c0a8ebc8e8e9adf 2/4 fragments joignables
+1797608554584,GOSSIP_TRAFFIC,38333.0000,window_ms=60050;rounds=29;tx_bloom_b=9892;tx_bloom_n=58;rx_bloom_b=9884;rx_bloom_n=58;tx_req_b=8654;tx_req_n=7;rx_req_b=9528;rx_req_n=8;tx_resp_b=200;tx_resp_n=8;rx_resp_b=175;rx_resp_n=7;entries_tx=12;entries_rx=0;in_sync=50;anti_entropy=6;learned=0;dht=12;peers=7;fanout=2
+1797608555416,REPAIR_REGEN_FAILED,0.0000,e82b05619d412b84 1/4 fragments joignables
+1797608591074,REPAIR_REGEN_FAILED,0.0000,599aee768d866054 1/4 fragments joignables
+1797608606095,REPAIR_REGEN_FAILED,0.0000,03728eb4a77a913a 0/4 fragments joignables
+1797608616210,GOSSIP_TRAFFIC,34738.0000,window_ms=61621;rounds=30;tx_bloom_b=10230;tx_bloom_n=60;rx_bloom_b=8700;rx_bloom_n=51;tx_req_b=5955;tx_req_n=5;rx_req_b=9528;rx_req_n=8;tx_resp_b=200;tx_resp_n=8;rx_resp_b=125;rx_resp_n=5;entries_tx=0;entries_rx=0;in_sync=47;anti_entropy=5;learned=0;dht=12;peers=7;fanout=2
+1797608631427,REPAIR_REGEN_FAILED,0.0000,ed1b19e266cb7c02 1/4 fragments joignables
+1797608646450,REPAIR_REGEN_FAILED,0.0000,6f941de56a9d13f8 0/4 fragments joignables
+1797608661762,REPAIR_REGEN_FAILED,0.0000,6c0a8ebc8e8e9adf 1/4 fragments joignables
+1797608676797,REPAIR_REGEN_FAILED,0.0000,e82b05619d412b84 0/4 fragments joignables
+1797608677366,REPAIR_REGEN_FAILED,0.0000,599aee768d866054 2/4 fragments joignables
+1797608677522,REPAIR_REGEN_FAILED,0.0000,03728eb4a77a913a 1/4 fragments joignables
+1797608677708,GOSSIP_TRAFFIC,37991.0000,window_ms=61494;rounds=30;tx_bloom_b=10226;tx_bloom_n=60;rx_bloom_b=10741;rx_bloom_n=63;tx_req_b=8337;tx_req_n=7;rx_req_b=8337;rx_req_n=7;tx_resp_b=175;tx_resp_n=7;rx_resp_b=175;rx_resp_n=7;entries_tx=0;entries_rx=0;in_sync=56;anti_entropy=7;learned=0;dht=12;peers=7;fanout=2
+1797608690407,REPAIR_REGEN_FAILED,0.0000,ed1b19e266cb7c02 2/4 fragments joignables
+1797608700836,REPAIR_REGEN_FAILED,0.0000,6f941de56a9d13f8 1/4 fragments joignables
+1797608713724,REPAIR_REGEN_FAILED,0.0000,6c0a8ebc8e8e9adf 2/4 fragments joignables
+1797608724073,REPAIR_REGEN_FAILED,0.0000,e82b05619d412b84 1/4 fragments joignables
+1797608739208,GOSSIP_TRAFFIC,38638.0000,window_ms=61496;rounds=30;tx_bloom_b=10234;tx_bloom_n=60;rx_bloom_b=13812;rx_bloom_n=81;tx_req_b=9528;tx_req_n=8;rx_req_b=4764;rx_req_n=4;tx_resp_b=100;tx_resp_n=4;rx_resp_b=200;rx_resp_n=8;entries_tx=0;entries_rx=0;in_sync=73;anti_entropy=8;learned=0;dht=12;peers=7;fanout=2
+1797608747020,REPAIR_REGEN_FAILED,0.0000,599aee768d866054 2/4 fragments joignables
+1797608747391,REPAIR_REGEN_FAILED,0.0000,03728eb4a77a913a 1/4 fragments joignables
+1797608760486,REPAIR_REGEN_FAILED,0.0000,ed1b19e266cb7c02 2/4 fragments joignables
+1797608760847,REPAIR_REGEN_FAILED,0.0000,6f941de56a9d13f8 1/4 fragments joignables
+1797608773687,REPAIR_REGEN_FAILED,0.0000,6c0a8ebc8e8e9adf 2/4 fragments joignables
+1797608784197,REPAIR_REGEN_FAILED,0.0000,e82b05619d412b84 1/4 fragments joignables
+1797608801064,GOSSIP_TRAFFIC,38152.0000,window_ms=61852;rounds=30;tx_bloom_b=10234;tx_bloom_n=60;rx_bloom_b=12110;rx_bloom_n=71;tx_req_b=8337;tx_req_n=7;rx_req_b=7146;rx_req_n=6;tx_resp_b=150;tx_resp_n=6;rx_resp_b=175;rx_resp_n=7;entries_tx=0;entries_rx=0;in_sync=64;anti_entropy=7;learned=0;dht=12;peers=7;fanout=2
+1797608807371,REPAIR_REGEN_FAILED,0.0000,599aee768d866054 2/4 fragments joignables
+1797608807744,REPAIR_REGEN_FAILED,0.0000,03728eb4a77a913a 1/4 fragments joignables
+1797608820581,REPAIR_REGEN_FAILED,0.0000,ed1b19e266cb7c02 2/4 fragments joignables
+1797608820941,REPAIR_REGEN_FAILED,0.0000,6f941de56a9d13f8 1/4 fragments joignables
+1797608833844,REPAIR_REGEN_FAILED,0.0000,6c0a8ebc8e8e9adf 2/4 fragments joignables
+1797608844236,REPAIR_REGEN_FAILED,0.0000,e82b05619d412b84 1/4 fragments joignables
+1797608862404,GOSSIP_TRAFFIC,35734.0000,window_ms=61335;rounds=30;tx_bloom_b=10232;tx_bloom_n=60;rx_bloom_b=10910;rx_bloom_n=64;tx_req_b=7146;tx_req_n=6;rx_req_b=7146;rx_req_n=6;tx_resp_b=150;tx_resp_n=6;rx_resp_b=150;rx_resp_n=6;entries_tx=0;entries_rx=0;in_sync=58;anti_entropy=6;learned=0;dht=12;peers=7;fanout=2
+1797608877298,REPAIR_REGEN_FAILED,0.0000,599aee768d866054 2/4 fragments joignables
+1797608877662,REPAIR_REGEN_FAILED,0.0000,03728eb4a77a913a 1/4 fragments joignables
+1797608890580,REPAIR_REGEN_FAILED,0.0000,ed1b19e266cb7c02 2/4 fragments joignables
+1797608890917,REPAIR_REGEN_FAILED,0.0000,6f941de56a9d13f8 1/4 fragments joignables
+1797608903718,REPAIR_REGEN_FAILED,0.0000,6c0a8ebc8e8e9adf 2/4 fragments joignables
+1797608914159,REPAIR_REGEN_FAILED,0.0000,e82b05619d412b84 1/4 fragments joignables
+1797608923868,GOSSIP_TRAFFIC,36619.0000,window_ms=61462;rounds=30;tx_bloom_b=10234;tx_bloom_n=60;rx_bloom_b=10577;rx_bloom_n=62;tx_req_b=7146;tx_req_n=6;rx_req_b=8337;rx_req_n=7;tx_resp_b=175;tx_resp_n=7;rx_resp_b=150;rx_resp_n=6;entries_tx=0;entries_rx=0;in_sync=56;anti_entropy=6;learned=0;dht=12;peers=7;fanout=2
+1797608935460,REPAIR_REGEN_FAILED,0.0000,599aee768d866054 2/4 fragments joignables
+1797608945804,REPAIR_REGEN_FAILED,0.0000,03728eb4a77a913a 1/4 fragments joignables
+1797608956780,REPAIR_REGEN_FAILED,0.0000,ed1b19e266cb7c02 2/4 fragments joignables
+1797608957000,REPAIR_REGEN_FAILED,0.0000,6f941de56a9d13f8 1/4 fragments joignables
+1797608967714,REPAIR_REGEN_FAILED,0.0000,6c0a8ebc8e8e9adf 2/4 fragments joignables
+1797608978004,REPAIR_REGEN_FAILED,0.0000,e82b05619d412b84 1/4 fragments joignables
+1797608985273,GOSSIP_TRAFFIC,39716.0000,window_ms=61401;rounds=29;tx_bloom_b=9886;tx_bloom_n=58;rx_bloom_b=11590;rx_bloom_n=68;tx_req_b=8337;tx_req_n=7;rx_req_b=9528;rx_req_n=8;tx_resp_b=200;tx_resp_n=8;rx_resp_b=175;rx_resp_n=7;entries_tx=0;entries_rx=0;in_sync=61;anti_entropy=7;learned=0;dht=12;peers=7;fanout=2
+1797608998823,REPAIR_REGEN_FAILED,0.0000,599aee768d866054 2/4 fragments joignables
+1797609009171,REPAIR_REGEN_FAILED,0.0000,03728eb4a77a913a 1/4 fragments joignables
+1797609019881,REPAIR_REGEN_FAILED,0.0000,ed1b19e266cb7c02 2/4 fragments joignables
+1797609020064,REPAIR_REGEN_FAILED,0.0000,6f941de56a9d13f8 1/4 fragments joignables
+1797609033114,REPAIR_REGEN_FAILED,0.0000,6c0a8ebc8e8e9adf 2/4 fragments joignables
+1797609043662,REPAIR_REGEN_FAILED,0.0000,e82b05619d412b84 1/4 fragments joignables
+1797609047070,GOSSIP_TRAFFIC,40417.0000,window_ms=61793;rounds=30;tx_bloom_b=10238;tx_bloom_n=60;rx_bloom_b=11939;rx_bloom_n=70;tx_req_b=8337;tx_req_n=7;rx_req_b=9528;rx_req_n=8;tx_resp_b=200;tx_resp_n=8;rx_resp_b=175;rx_resp_n=7;entries_tx=0;entries_rx=0;in_sync=63;anti_entropy=7;learned=0;dht=12;peers=7;fanout=2
+1797609066607,REPAIR_REGEN_FAILED,0.0000,599aee768d866054 2/4 fragments joignables
+1797609077061,REPAIR_REGEN_FAILED,0.0000,03728eb4a77a913a 1/4 fragments joignables
+1797609090018,REPAIR_REGEN_FAILED,0.0000,ed1b19e266cb7c02 2/4 fragments joignables
+1797609090477,REPAIR_REGEN_FAILED,0.0000,6f941de56a9d13f8 1/4 fragments joignables
+1797609093365,REPAIR_REGEN_FAILED,0.0000,6c0a8ebc8e8e9adf 2/4 fragments joignables
+1797609103732,REPAIR_REGEN_FAILED,0.0000,e82b05619d412b84 1/4 fragments joignables
+1797609108788,GOSSIP_TRAFFIC,35024.0000,window_ms=61715;rounds=30;tx_bloom_b=10226;tx_bloom_n=60;rx_bloom_b=11422;rx_bloom_n=67;tx_req_b=8337;tx_req_n=7;rx_req_b=4764;rx_req_n=4;tx_resp_b=100;tx_resp_n=4;rx_resp_b=175;rx_resp_n=7;entries_tx=0;entries_rx=0;in_sync=60;anti_entropy=7;learned=0;dht=12;peers=7;fanout=2
+1797609126632,REPAIR_REGEN_FAILED,0.0000,599aee768d866054 2/4 fragments joignables
+1797609137168,REPAIR_REGEN_FAILED,0.0000,03728eb4a77a913a 1/4 fragments joignables
+1797609150023,REPAIR_REGEN_FAILED,0.0000,ed1b19e266cb7c02 2/4 fragments joignables
+1797609150356,REPAIR_REGEN_FAILED,0.0000,6f941de56a9d13f8 1/4 fragments joignables
+1797609163318,REPAIR_REGEN_FAILED,0.0000,6c0a8ebc8e8e9adf 2/4 fragments joignables
+1797609170626,GOSSIP_TRAFFIC,29519.0000,window_ms=61834;rounds=30;tx_bloom_b=10222;tx_bloom_n=60;rx_bloom_b=8353;rx_bloom_n=49;tx_req_b=5955;tx_req_n=5;rx_req_b=4764;rx_req_n=4;tx_resp_b=100;tx_resp_n=4;rx_resp_b=125;rx_resp_n=5;entries_tx=0;entries_rx=0;in_sync=44;anti_entropy=5;learned=0;dht=12;peers=7;fanout=2
+1797609173830,REPAIR_REGEN_FAILED,0.0000,e82b05619d412b84 1/4 fragments joignables
+1797609186678,REPAIR_REGEN_FAILED,0.0000,599aee768d866054 2/4 fragments joignables
+1797609197071,REPAIR_REGEN_FAILED,0.0000,03728eb4a77a913a 1/4 fragments joignables
+1797609220251,REPAIR_REGEN_FAILED,0.0000,ed1b19e266cb7c02 2/4 fragments joignables
+1797609220607,REPAIR_REGEN_FAILED,0.0000,6f941de56a9d13f8 1/4 fragments joignables
+1797609223332,REPAIR_REGEN_FAILED,0.0000,6c0a8ebc8e8e9adf 2/4 fragments joignables
+1797609230770,GOSSIP_TRAFFIC,23969.0000,window_ms=60138;rounds=29;tx_bloom_b=9878;tx_bloom_n=58;rx_bloom_b=8011;rx_bloom_n=47;tx_req_b=4764;tx_req_n=4;rx_req_b=1191;rx_req_n=1;tx_resp_b=25;tx_resp_n=1;rx_resp_b=100;rx_resp_n=4;entries_tx=0;entries_rx=0;in_sync=43;anti_entropy=4;learned=0;dht=12;peers=7;fanout=2
+1797609233745,REPAIR_REGEN_FAILED,0.0000,e82b05619d412b84 1/4 fragments joignables
+1797609256632,REPAIR_REGEN_FAILED,0.0000,599aee768d866054 2/4 fragments joignables
+1797609267075,REPAIR_REGEN_FAILED,0.0000,03728eb4a77a913a 1/4 fragments joignables
+1797609290011,REPAIR_REGEN_FAILED,0.0000,ed1b19e266cb7c02 2/4 fragments joignables
+1797609290413,REPAIR_REGEN_FAILED,0.0000,6f941de56a9d13f8 1/4 fragments joignables
+1797609292947,GOSSIP_TRAFFIC,38309.0000,window_ms=62173;rounds=30;tx_bloom_b=10232;tx_bloom_n=60;rx_bloom_b=12269;rx_bloom_n=72;tx_req_b=9528;tx_req_n=8;rx_req_b=5955;rx_req_n=5;tx_resp_b=125;tx_resp_n=5;rx_resp_b=200;rx_resp_n=8;entries_tx=0;entries_rx=0;in_sync=63;anti_entropy=8;learned=0;dht=12;peers=7;fanout=2
+1797609293147,REPAIR_REGEN_FAILED,0.0000,6c0a8ebc8e8e9adf 2/4 fragments joignables
+1797609303558,REPAIR_REGEN_FAILED,0.0000,e82b05619d412b84 1/4 fragments joignables
+1797609326058,REPAIR_REGEN_FAILED,0.0000,599aee768d866054 2/4 fragments joignables
+1797609336329,REPAIR_REGEN_FAILED,0.0000,03728eb4a77a913a 1/4 fragments joignables
+1797609484681,GOSSIP_TRAFFIC,43081.0000,window_ms=191731;rounds=22;tx_bloom_b=7490;tx_bloom_n=44;rx_bloom_b=19783;rx_bloom_n=116;tx_req_b=13101;tx_req_n=11;rx_req_b=2382;rx_req_n=2;tx_resp_b=50;tx_resp_n=2;rx_resp_b=275;rx_resp_n=11;entries_tx=0;entries_rx=0;in_sync=106;anti_entropy=11;learned=0;dht=12;peers=4;fanout=2
+1797609546660,GOSSIP_TRAFFIC,63920.0000,window_ms=61972;rounds=30;tx_bloom_b=10238;tx_bloom_n=60;rx_bloom_b=18418;rx_bloom_n=108;tx_req_b=13101;tx_req_n=11;rx_req_b=21438;rx_req_n=18;tx_resp_b=450;tx_resp_n=18;rx_resp_b=275;rx_resp_n=11;entries_tx=0;entries_rx=0;in_sync=97;anti_entropy=11;learned=0;dht=12;peers=5;fanout=2
+1797609606754,GOSSIP_TRAFFIC,57782.0000,window_ms=60088;rounds=29;tx_bloom_b=9886;tx_bloom_n=58;rx_bloom_b=21144;rx_bloom_n=124;tx_req_b=14292;tx_req_n=12;rx_req_b=11910;rx_req_n=10;tx_resp_b=250;tx_resp_n=10;rx_resp_b=300;rx_resp_n=12;entries_tx=0;entries_rx=0;in_sync=112;anti_entropy=12;learned=0;dht=12;peers=5;fanout=2
+1797609666759,GOSSIP_TRAFFIC,64008.0000,window_ms=60000;rounds=29;tx_bloom_b=9888;tx_bloom_n=58;rx_bloom_b=22504;rx_bloom_n=132;tx_req_b=16674;tx_req_n=14;rx_req_b=14292;rx_req_n=12;tx_resp_b=300;tx_resp_n=12;rx_resp_b=350;rx_resp_n=14;entries_tx=0;entries_rx=0;in_sync=118;anti_entropy=14;learned=0;dht=12;peers=5;fanout=2
+1797609728673,GOSSIP_TRAFFIC,78376.0000,window_ms=61907;rounds=30;tx_bloom_b=10228;tx_bloom_n=60;rx_bloom_b=25588;rx_bloom_n=150;tx_req_b=17865;tx_req_n=15;rx_req_b=23820;rx_req_n=20;tx_resp_b=500;tx_resp_n=20;rx_resp_b=375;rx_resp_n=15;entries_tx=0;entries_rx=0;in_sync=135;anti_entropy=15;learned=0;dht=12;peers=5;fanout=2
+1797609788684,GOSSIP_TRAFFIC,65908.0000,window_ms=60006;rounds=29;tx_bloom_b=9886;tx_bloom_n=58;rx_bloom_b=23190;rx_bloom_n=136;tx_req_b=15483;tx_req_n=13;rx_req_b=16674;rx_req_n=14;tx_resp_b=350;tx_resp_n=14;rx_resp_b=325;rx_resp_n=13;entries_tx=0;entries_rx=0;in_sync=123;anti_entropy=13;learned=0;dht=12;peers=5;fanout=2
+1797609850690,GOSSIP_TRAFFIC,64866.0000,window_ms=62000;rounds=30;tx_bloom_b=10222;tx_bloom_n=60;rx_bloom_b=21812;rx_bloom_n=128;tx_req_b=15483;tx_req_n=13;rx_req_b=16674;rx_req_n=14;tx_resp_b=350;tx_resp_n=14;rx_resp_b=325;rx_resp_n=13;entries_tx=0;entries_rx=0;in_sync=115;anti_entropy=13;learned=0;dht=12;peers=5;fanout=2
+1797609912656,GOSSIP_TRAFFIC,79356.0000,window_ms=61963;rounds=30;tx_bloom_b=10240;tx_bloom_n=60;rx_bloom_b=28988;rx_bloom_n=170;tx_req_b=20247;tx_req_n=17;rx_req_b=19056;rx_req_n=16;tx_resp_b=400;tx_resp_n=16;rx_resp_b=425;rx_resp_n=17;entries_tx=0;entries_rx=0;in_sync=153;anti_entropy=17;learned=0;dht=12;peers=5;fanout=2
+1797609974685,GOSSIP_TRAFFIC,73698.0000,window_ms=62024;rounds=30;tx_bloom_b=10230;tx_bloom_n=60;rx_bloom_b=24556;rx_bloom_n=144;tx_req_b=16674;tx_req_n=14;rx_req_b=21438;rx_req_n=18;tx_resp_b=450;tx_resp_n=18;rx_resp_b=350;rx_resp_n=14;entries_tx=0;entries_rx=0;in_sync=130;anti_entropy=14;learned=0;dht=12;peers=5;fanout=2
+1797610036646,GOSSIP_TRAFFIC,75114.0000,window_ms=61956;rounds=30;tx_bloom_b=10234;tx_bloom_n=60;rx_bloom_b=23536;rx_bloom_n=138;tx_req_b=16674;tx_req_n=14;rx_req_b=23820;rx_req_n=20;tx_resp_b=500;tx_resp_n=20;rx_resp_b=350;rx_resp_n=14;entries_tx=0;entries_rx=0;in_sync=124;anti_entropy=14;learned=0;dht=12;peers=5;fanout=2
+1797610098034,GOSSIP_TRAFFIC,61182.0000,window_ms=61386;rounds=30;tx_bloom_b=10226;tx_bloom_n=60;rx_bloom_b=24204;rx_bloom_n=142;tx_req_b=16674;tx_req_n=14;rx_req_b=9528;rx_req_n=8;tx_resp_b=200;tx_resp_n=8;rx_resp_b=350;rx_resp_n=14;entries_tx=0;entries_rx=0;in_sync=128;anti_entropy=14;learned=0;dht=12;peers=5;fanout=2
+1797610159688,GOSSIP_TRAFFIC,63150.0000,window_ms=61650;rounds=30;tx_bloom_b=10234;tx_bloom_n=60;rx_bloom_b=22516;rx_bloom_n=132;tx_req_b=15483;tx_req_n=13;rx_req_b=14292;rx_req_n=12;tx_resp_b=300;tx_resp_n=12;rx_resp_b=325;rx_resp_n=13;entries_tx=0;entries_rx=0;in_sync=118;anti_entropy=14;learned=0;dht=12;peers=5;fanout=2
+1797610221236,GOSSIP_TRAFFIC,75930.0000,window_ms=61544;rounds=30;tx_bloom_b=10230;tx_bloom_n=60;rx_bloom_b=25572;rx_bloom_n=150;tx_req_b=17865;tx_req_n=15;rx_req_b=21438;rx_req_n=18;tx_resp_b=450;tx_resp_n=18;rx_resp_b=375;rx_resp_n=15;entries_tx=0;entries_rx=0;in_sync=135;anti_entropy=15;learned=0;dht=12;peers=5;fanout=2
+1797610283092,GOSSIP_TRAFFIC,69930.0000,window_ms=61851;rounds=30;tx_bloom_b=10240;tx_bloom_n=60;rx_bloom_b=23210;rx_bloom_n=136;tx_req_b=16674;tx_req_n=14;rx_req_b=19056;rx_req_n=16;tx_resp_b=400;tx_resp_n=16;rx_resp_b=350;rx_resp_n=14;entries_tx=0;entries_rx=0;in_sync=123;anti_entropy=13;learned=0;dht=12;peers=6;fanout=2
+1797610344728,GOSSIP_TRAFFIC,60344.0000,window_ms=61620;rounds=30;tx_bloom_b=10222;tx_bloom_n=60;rx_bloom_b=22154;rx_bloom_n=130;tx_req_b=15483;tx_req_n=13;rx_req_b=11910;rx_req_n=10;tx_resp_b=250;tx_resp_n=10;rx_resp_b=325;rx_resp_n=13;entries_tx=0;entries_rx=0;in_sync=117;anti_entropy=13;learned=0;dht=12;peers=7;fanout=2
+1797610406578,GOSSIP_TRAFFIC,62596.0000,window_ms=61844;rounds=30;tx_bloom_b=10234;tx_bloom_n=60;rx_bloom_b=23178;rx_bloom_n=136;tx_req_b=16674;tx_req_n=14;rx_req_b=11910;rx_req_n=10;tx_resp_b=250;tx_resp_n=10;rx_resp_b=350;rx_resp_n=14;entries_tx=0;entries_rx=0;in_sync=122;anti_entropy=14;learned=0;dht=12;peers=7;fanout=2
+1797610468500,GOSSIP_TRAFFIC,61814.0000,window_ms=61917;rounds=30;tx_bloom_b=10228;tx_bloom_n=60;rx_bloom_b=18754;rx_bloom_n=110;tx_req_b=13101;tx_req_n=11;rx_req_b=19056;rx_req_n=16;tx_resp_b=400;tx_resp_n=16;rx_resp_b=275;rx_resp_n=11;entries_tx=0;entries_rx=0;in_sync=99;anti_entropy=11;learned=0;dht=12;peers=7;fanout=2
+1797610530199,GOSSIP_TRAFFIC,64606.0000,window_ms=61694;rounds=30;tx_bloom_b=10236;tx_bloom_n=60;rx_bloom_b=19106;rx_bloom_n=112;tx_req_b=13101;tx_req_n=11;rx_req_b=21438;rx_req_n=18;tx_resp_b=450;tx_resp_n=18;rx_resp_b=275;rx_resp_n=11;entries_tx=0;entries_rx=0;in_sync=101;anti_entropy=11;learned=0;dht=12;peers=7;fanout=2
+1797610591711,GOSSIP_TRAFFIC,51800.0000,window_ms=61507;rounds=30;tx_bloom_b=10234;tx_bloom_n=60;rx_bloom_b=16030;rx_bloom_n=94;tx_req_b=10719;tx_req_n=9;rx_req_b=14292;rx_req_n=12;tx_resp_b=300;tx_resp_n=12;rx_resp_b=225;rx_resp_n=9;entries_tx=0;entries_rx=0;in_sync=85;anti_entropy=9;learned=0;dht=12;peers=7;fanout=2
+1797610653767,GOSSIP_TRAFFIC,68768.0000,window_ms=62052;rounds=30;tx_bloom_b=10226;tx_bloom_n=60;rx_bloom_b=18414;rx_bloom_n=108;tx_req_b=13101;tx_req_n=11;rx_req_b=26202;rx_req_n=22;tx_resp_b=550;tx_resp_n=22;rx_resp_b=275;rx_resp_n=11;entries_tx=0;entries_rx=0;in_sync=97;anti_entropy=11;learned=0;dht=12;peers=7;fanout=2
+1797610713928,GOSSIP_TRAFFIC,65164.0000,window_ms=60156;rounds=29;tx_bloom_b=9888;tx_bloom_n=58;rx_bloom_b=24876;rx_bloom_n=146;tx_req_b=17865;tx_req_n=15;rx_req_b=11910;rx_req_n=10;tx_resp_b=250;tx_resp_n=10;rx_resp_b=375;rx_resp_n=15;entries_tx=0;entries_rx=0;in_sync=129;anti_entropy=15;learned=0;dht=12;peers=7;fanout=2
+1797610775759,GOSSIP_TRAFFIC,68002.0000,window_ms=61824;rounds=30;tx_bloom_b=10230;tx_bloom_n=60;rx_bloom_b=22508;rx_bloom_n=132;tx_req_b=15483;tx_req_n=13;rx_req_b=19056;rx_req_n=16;tx_resp_b=400;tx_resp_n=16;rx_resp_b=325;rx_resp_n=13;entries_tx=0;entries_rx=0;in_sync=121;anti_entropy=13;learned=0;dht=12;peers=7;fanout=2
+1797610837485,GOSSIP_TRAFFIC,66428.0000,window_ms=61720;rounds=30;tx_bloom_b=10228;tx_bloom_n=60;rx_bloom_b=22152;rx_bloom_n=130;tx_req_b=14292;tx_req_n=12;rx_req_b=19056;rx_req_n=16;tx_resp_b=400;tx_resp_n=16;rx_resp_b=300;rx_resp_n=12;entries_tx=0;entries_rx=0;in_sync=117;anti_entropy=13;learned=0;dht=12;peers=7;fanout=2
+1797610897915,GOSSIP_TRAFFIC,65522.0000,window_ms=60425;rounds=29;tx_bloom_b=9892;tx_bloom_n=58;rx_bloom_b=25230;rx_bloom_n=148;tx_req_b=17865;tx_req_n=15;rx_req_b=11910;rx_req_n=10;tx_resp_b=250;tx_resp_n=10;rx_resp_b=375;rx_resp_n=15;entries_tx=0;entries_rx=0;in_sync=133;anti_entropy=15;learned=0;dht=12;peers=7;fanout=2
+1797610959670,GOSSIP_TRAFFIC,58608.0000,window_ms=61751;rounds=30;tx_bloom_b=10226;tx_bloom_n=60;rx_bloom_b=22846;rx_bloom_n=134;tx_req_b=15483;tx_req_n=13;rx_req_b=9528;rx_req_n=8;tx_resp_b=200;tx_resp_n=8;rx_resp_b=325;rx_resp_n=13;entries_tx=0;entries_rx=0;in_sync=121;anti_entropy=13;learned=0;dht=12;peers=7;fanout=2
+1797611021405,GOSSIP_TRAFFIC,51904.0000,window_ms=61729;rounds=30;tx_bloom_b=10230;tx_bloom_n=60;rx_bloom_b=19786;rx_bloom_n=116;tx_req_b=14292;tx_req_n=12;rx_req_b=7146;rx_req_n=6;tx_resp_b=150;tx_resp_n=6;rx_resp_b=300;rx_resp_n=12;entries_tx=0;entries_rx=0;in_sync=104;anti_entropy=12;learned=0;dht=12;peers=7;fanout=2
+1797611083150,GOSSIP_TRAFFIC,65262.0000,window_ms=61740;rounds=30;tx_bloom_b=10228;tx_bloom_n=60;rx_bloom_b=19770;rx_bloom_n=116;tx_req_b=13101;tx_req_n=11;rx_req_b=21438;rx_req_n=18;tx_resp_b=450;tx_resp_n=18;rx_resp_b=275;rx_resp_n=11;entries_tx=0;entries_rx=0;in_sync=105;anti_entropy=11;learned=0;dht=12;peers=7;fanout=2
+1797611144793,GOSSIP_TRAFFIC,59344.0000,window_ms=61640;rounds=30;tx_bloom_b=10234;tx_bloom_n=60;rx_bloom_b=21142;rx_bloom_n=124;tx_req_b=15483;tx_req_n=13;rx_req_b=11910;rx_req_n=10;tx_resp_b=250;tx_resp_n=10;rx_resp_b=325;rx_resp_n=13;entries_tx=0;entries_rx=0;in_sync=111;anti_entropy=13;learned=0;dht=12;peers=7;fanout=2
+1797611301849,GOSSIP_TRAFFIC,66147.0000,window_ms=157052;rounds=5;tx_bloom_b=1706;tx_bloom_n=10;rx_bloom_b=36473;rx_bloom_n=214;tx_req_b=25011;tx_req_n=21;rx_req_b=2382;rx_req_n=2;tx_resp_b=50;tx_resp_n=2;rx_resp_b=525;rx_resp_n=21;entries_tx=0;entries_rx=0;in_sync=193;anti_entropy=21;learned=0;dht=12;peers=6;fanout=2
+1797611363921,GOSSIP_TRAFFIC,91609.0000,window_ms=62066;rounds=30;tx_bloom_b=10230;tx_bloom_n=60;rx_bloom_b=32739;rx_bloom_n=192;tx_req_b=22629;tx_req_n=19;rx_req_b=25011;rx_req_n=21;tx_resp_b=525;tx_resp_n=21;rx_resp_b=475;rx_resp_n=19;entries_tx=0;entries_rx=0;in_sync=173;anti_entropy=19;learned=0;dht=12;peers=7;fanout=2
+1797611374887,PEER_INACTIVE,1.0000,cc2cf6a2
+1797611380347,REPAIR_REGEN_FAILED,0.0000,e362fc308733cb84 1/4 fragments joignables
+1797611380358,REPAIR_REGEN_FAILED,0.0000,de4ced60a1586ff6 0/4 fragments joignables
+1797611425595,GOSSIP_TRAFFIC,89188.0000,window_ms=61667;rounds=30;tx_bloom_b=10232;tx_bloom_n=60;rx_bloom_b=33240;rx_bloom_n=195;tx_req_b=24434;tx_req_n=21;rx_req_b=18912;rx_req_n=21;tx_resp_b=1845;tx_resp_n=21;rx_resp_b=525;rx_resp_n=21;entries_tx=16;entries_rx=0;in_sync=170;anti_entropy=20;learned=0;dht=12;peers=6;fanout=2
+1797611440954,REPAIR_REGEN_FAILED,0.0000,e362fc308733cb84 1/4 fragments joignables
+1797611440984,REPAIR_REGEN_FAILED,0.0000,de4ced60a1586ff6 0/4 fragments joignables
+1797611487433,GOSSIP_TRAFFIC,103072.0000,window_ms=61833;rounds=30;tx_bloom_b=10230;tx_bloom_n=60;rx_bloom_b=33258;rx_bloom_n=195;tx_req_b=22629;tx_req_n=19;rx_req_b=35730;rx_req_n=30;tx_resp_b=750;tx_resp_n=30;rx_resp_b=475;rx_resp_n=19;entries_tx=0;entries_rx=0;in_sync=176;anti_entropy=19;learned=0;dht=12;peers=7;fanout=2
+1797611548962,GOSSIP_TRAFFIC,91358.0000,window_ms=61525;rounds=30;tx_bloom_b=10230;tx_bloom_n=60;rx_bloom_b=27624;rx_bloom_n=162;tx_req_b=20247;tx_req_n=17;rx_req_b=32157;rx_req_n=27;tx_resp_b=675;tx_resp_n=27;rx_resp_b=425;rx_resp_n=17;entries_tx=0;entries_rx=0;in_sync=145;anti_entropy=17;learned=0;dht=12;peers=7;fanout=2
+1797611610341,GOSSIP_TRAFFIC,94794.0000,window_ms=61373;rounds=30;tx_bloom_b=10232;tx_bloom_n=60;rx_bloom_b=28626;rx_bloom_n=168;tx_req_b=19056;tx_req_n=16;rx_req_b=35730;rx_req_n=30;tx_resp_b=750;tx_resp_n=30;rx_resp_b=400;rx_resp_n=16;entries_tx=0;entries_rx=0;in_sync=152;anti_entropy=16;learned=0;dht=12;peers=7;fanout=2
+1797611671839,GOSSIP_TRAFFIC,77263.0000,window_ms=61497;rounds=30;tx_bloom_b=10220;tx_bloom_n=60;rx_bloom_b=28131;rx_bloom_n=165;tx_req_b=20247;tx_req_n=17;rx_req_b=17865;rx_req_n=15;tx_resp_b=375;tx_resp_n=15;rx_resp_b=425;rx_resp_n=17;entries_tx=0;entries_rx=0;in_sync=145;anti_entropy=17;learned=0;dht=12;peers=7;fanout=2
+1797611733325,GOSSIP_TRAFFIC,92784.0000,window_ms=61484;rounds=30;tx_bloom_b=10232;tx_bloom_n=60;rx_bloom_b=26616;rx_bloom_n=156;tx_req_b=19056;tx_req_n=16;rx_req_b=35730;rx_req_n=30;tx_resp_b=750;tx_resp_n=30;rx_resp_b=400;rx_resp_n=16;entries_tx=0;entries_rx=0;in_sync=143;anti_entropy=16;learned=0;dht=12;peers=7;fanout=2
+1797611794709,GOSSIP_TRAFFIC,79143.0000,window_ms=61381;rounds=30;tx_bloom_b=10236;tx_bloom_n=60;rx_bloom_b=21483;rx_bloom_n=126;tx_req_b=14292;tx_req_n=12;rx_req_b=32157;rx_req_n=27;tx_resp_b=675;tx_resp_n=27;rx_resp_b=300;rx_resp_n=12;entries_tx=0;entries_rx=0;in_sync=114;anti_entropy=12;learned=0;dht=12;peers=7;fanout=2
+1797611856340,GOSSIP_TRAFFIC,74512.0000,window_ms=61624;rounds=30;tx_bloom_b=10224;tx_bloom_n=60;rx_bloom_b=26592;rx_bloom_n=156;tx_req_b=19056;tx_req_n=16;rx_req_b=17865;rx_req_n=15;tx_resp_b=375;tx_resp_n=15;rx_resp_b=400;rx_resp_n=16;entries_tx=0;entries_rx=0;in_sync=140;anti_entropy=16;learned=0;dht=12;peers=7;fanout=2
+1797611918179,GOSSIP_TRAFFIC,97151.0000,window_ms=61834;rounds=30;tx_bloom_b=10232;tx_bloom_n=60;rx_bloom_b=32199;rx_bloom_n=189;tx_req_b=21438;tx_req_n=18;rx_req_b=32157;rx_req_n=27;tx_resp_b=675;tx_resp_n=27;rx_resp_b=450;rx_resp_n=18;entries_tx=0;entries_rx=0;in_sync=170;anti_entropy=19;learned=0;dht=12;peers=7;fanout=2
+1797611979755,GOSSIP_TRAFFIC,93217.0000,window_ms=61572;rounds=30;tx_bloom_b=10236;tx_bloom_n=60;rx_bloom_b=30693;rx_bloom_n=180;tx_req_b=22629;tx_req_n=19;rx_req_b=28584;rx_req_n=24;tx_resp_b=600;tx_resp_n=24;rx_resp_b=475;rx_resp_n=19;entries_tx=0;entries_rx=0;in_sync=162;anti_entropy=18;learned=0;dht=12;peers=7;fanout=2
+1797612041010,GOSSIP_TRAFFIC,104786.0000,window_ms=61251;rounds=30;tx_bloom_b=10230;tx_bloom_n=60;rx_bloom_b=29154;rx_bloom_n=171;tx_req_b=20247;tx_req_n=17;rx_req_b=39828;rx_req_n=36;tx_resp_b=4902;tx_resp_n=36;rx_resp_b=425;rx_resp_n=17;entries_tx=36;entries_rx=0;in_sync=154;anti_entropy=17;learned=0;dht=12;peers=8;fanout=2
+1797612102298,GOSSIP_TRAFFIC,76053.0000,window_ms=61283;rounds=30;tx_bloom_b=10232;tx_bloom_n=60;rx_bloom_b=28125;rx_bloom_n=165;tx_req_b=19056;tx_req_n=16;rx_req_b=17865;rx_req_n=15;tx_resp_b=375;tx_resp_n=15;rx_resp_b=400;rx_resp_n=16;entries_tx=0;entries_rx=0;in_sync=149;anti_entropy=16;learned=0;dht=12;peers=8;fanout=2
+1797612163655,GOSSIP_TRAFFIC,84198.0000,window_ms=61353;rounds=30;tx_bloom_b=10236;tx_bloom_n=60;rx_bloom_b=30186;rx_bloom_n=177;tx_req_b=21438;tx_req_n=18;rx_req_b=21438;rx_req_n=18;tx_resp_b=450;tx_resp_n=18;rx_resp_b=450;rx_resp_n=18;entries_tx=0;entries_rx=0;in_sync=159;anti_entropy=18;learned=0;dht=12;peers=8;fanout=2
+1797612224841,GOSSIP_TRAFFIC,61731.0000,window_ms=61183;rounds=30;tx_bloom_b=10228;tx_bloom_n=60;rx_bloom_b=23535;rx_bloom_n=138;tx_req_b=16674;tx_req_n=14;rx_req_b=10719;rx_req_n=9;tx_resp_b=225;tx_resp_n=9;rx_resp_b=350;rx_resp_n=14;entries_tx=0;entries_rx=0;in_sync=124;anti_entropy=14;learned=0;dht=12;peers=8;fanout=2
+1797612230405,PEER_INACTIVE,1.0000,7e2b3e71
+1797612285954,GOSSIP_TRAFFIC,86556.0000,window_ms=61107;rounds=30;tx_bloom_b=10234;tx_bloom_n=60;rx_bloom_b=33762;rx_bloom_n=198;tx_req_b=23820;tx_req_n=20;rx_req_b=17865;rx_req_n=15;tx_resp_b=375;tx_resp_n=15;rx_resp_b=500;rx_resp_n=20;entries_tx=0;entries_rx=0;in_sync=178;anti_entropy=20;learned=0;dht=12;peers=7;fanout=2
+1797612347352,GOSSIP_TRAFFIC,96143.0000,window_ms=61391;rounds=30;tx_bloom_b=10226;tx_bloom_n=60;rx_bloom_b=31197;rx_bloom_n=183;tx_req_b=21438;tx_req_n=18;rx_req_b=32157;rx_req_n=27;tx_resp_b=675;tx_resp_n=27;rx_resp_b=450;rx_resp_n=18;entries_tx=0;entries_rx=0;in_sync=165;anti_entropy=18;learned=0;dht=12;peers=7;fanout=2
+1797612408632,GOSSIP_TRAFFIC,72665.0000,window_ms=61274;rounds=30;tx_bloom_b=10230;tx_bloom_n=60;rx_bloom_b=23523;rx_bloom_n=138;tx_req_b=16674;tx_req_n=14;rx_req_b=21438;rx_req_n=18;tx_resp_b=450;tx_resp_n=18;rx_resp_b=350;rx_resp_n=14;entries_tx=0;entries_rx=0;in_sync=124;anti_entropy=14;learned=0;dht=12;peers=7;fanout=2
+1797612469963,GOSSIP_TRAFFIC,85196.0000,window_ms=61328;rounds=30;tx_bloom_b=10226;tx_bloom_n=60;rx_bloom_b=31194;rx_bloom_n=183;tx_req_b=21438;tx_req_n=18;rx_req_b=21438;rx_req_n=18;tx_resp_b=450;tx_resp_n=18;rx_resp_b=450;rx_resp_n=18;entries_tx=0;entries_rx=0;in_sync=165;anti_entropy=18;learned=0;dht=12;peers=7;fanout=2
+1797612477711,DHT_ENTRY_CREATED,0.0000,block=cae468d1a686197402df76d2a97ff69bed21f143dee12e32a2f4ada1fe259edf;ts=1797612477706;node=cc2cf6a2
+1797612477713,DHT_ENTRY_CREATED,0.0000,block=cae468d1a686197402df76d2a97ff69bed21f143dee12e32a2f4ada1fe259edf;ts=1797612477709;node=cc2cf6a2
+1797612477728,DHT_ENTRY_CREATED,0.0000,block=cae468d1a686197402df76d2a97ff69bed21f143dee12e32a2f4ada1fe259edf;ts=1797612477723;node=cc2cf6a2
+1797612531336,GOSSIP_TRAFFIC,96047.0000,window_ms=61369;rounds=33;tx_bloom_b=11254;tx_bloom_n=66;rx_bloom_b=27630;rx_bloom_n=162;tx_req_b=19340;tx_req_n=17;rx_req_b=34038;rx_req_n=42;tx_resp_b=3360;tx_resp_n=42;rx_resp_b=425;rx_resp_n=17;entries_tx=22;entries_rx=21;in_sync=143;anti_entropy=16;learned=0;dht=12;peers=7;fanout=2
+1797612592946,GOSSIP_TRAFFIC,91396.0000,window_ms=61605;rounds=30;tx_bloom_b=10220;tx_bloom_n=60;rx_bloom_b=24024;rx_bloom_n=141;tx_req_b=16674;tx_req_n=14;rx_req_b=39303;rx_req_n=33;tx_resp_b=825;tx_resp_n=33;rx_resp_b=350;rx_resp_n=14;entries_tx=0;entries_rx=0;in_sync=127;anti_entropy=14;learned=0;dht=12;peers=8;fanout=2
+1797612654471,GOSSIP_TRAFFIC,81359.0000,window_ms=61523;rounds=30;tx_bloom_b=10218;tx_bloom_n=60;rx_bloom_b=20967;rx_bloom_n=123;tx_req_b=16992;tx_req_n=14;rx_req_b=32157;rx_req_n=27;tx_resp_b=675;tx_resp_n=27;rx_resp_b=350;rx_resp_n=14;entries_tx=12;entries_rx=0;in_sync=107;anti_entropy=13;learned=0;dht=12;peers=8;fanout=2
+1797612695952,PEER_INACTIVE,1.0000,6fcf882c
+1797612714828,GOSSIP_TRAFFIC,60421.0000,window_ms=60354;rounds=29;tx_bloom_b=9884;tx_bloom_n=58;rx_bloom_b=18921;rx_bloom_n=111;tx_req_b=13101;tx_req_n=11;rx_req_b=17865;rx_req_n=15;tx_resp_b=375;tx_resp_n=15;rx_resp_b=275;rx_resp_n=11;entries_tx=0;entries_rx=0;in_sync=100;anti_entropy=11;learned=0;dht=12;peers=7;fanout=2
+1797612770986,PEER_INACTIVE,1.0000,cc2cf6a2
+1797612774633,REPAIR_REGEN_FAILED,0.0000,e362fc308733cb84 0/4 fragments joignables
+1797612774647,REPAIR_REGEN_FAILED,0.0000,de4ced60a1586ff6 0/4 fragments joignables
+1797612774663,REPAIR_REGEN_FAILED,0.0000,cae468d1a6861974 0/4 fragments joignables
+1797612776173,GOSSIP_TRAFFIC,67799.0000,window_ms=61342;rounds=30;tx_bloom_b=10234;tx_bloom_n=60;rx_bloom_b=23517;rx_bloom_n=138;tx_req_b=15483;tx_req_n=13;rx_req_b=17865;rx_req_n=15;tx_resp_b=375;tx_resp_n=15;rx_resp_b=325;rx_resp_n=13;entries_tx=0;entries_rx=0;in_sync=125;anti_entropy=13;learned=0;dht=12;peers=6;fanout=2
+1797612816022,PEER_INACTIVE,1.0000,f794d5e7
+1797612836473,GOSSIP_TRAFFIC,106254.0000,window_ms=60295;rounds=29;tx_bloom_b=9894;tx_bloom_n=58;rx_bloom_b=30696;rx_bloom_n=180;tx_req_b=21438;tx_req_n=18;rx_req_b=42876;rx_req_n=36;tx_resp_b=900;tx_resp_n=36;rx_resp_b=450;rx_resp_n=18;entries_tx=0;entries_rx=0;in_sync=162;anti_entropy=18;learned=0;dht=12;peers=6;fanout=2
+1797612897707,GOSSIP_TRAFFIC,97504.0000,window_ms=61228;rounds=30;tx_bloom_b=10232;tx_bloom_n=60;rx_bloom_b=33768;rx_bloom_n=198;tx_req_b=23820;tx_req_n=20;rx_req_b=28584;rx_req_n=24;tx_resp_b=600;tx_resp_n=24;rx_resp_b=500;rx_resp_n=20;entries_tx=0;entries_rx=0;in_sync=178;anti_entropy=20;learned=0;dht=12;peers=6;fanout=2
+1797612959052,GOSSIP_TRAFFIC,90174.0000,window_ms=61340;rounds=30;tx_bloom_b=10228;tx_bloom_n=60;rx_bloom_b=33738;rx_bloom_n=198;tx_req_b=23820;tx_req_n=20;rx_req_b=21438;rx_req_n=18;tx_resp_b=450;tx_resp_n=18;rx_resp_b=500;rx_resp_n=20;entries_tx=0;entries_rx=0;in_sync=178;anti_entropy=20;learned=0;dht=12;peers=6;fanout=2
+1797612986988,DHT_ENTRY_LEARNED,407.0000,block=95aff4fdfff2af6f6ebee58878138443a9f28f0d189411b40e02529e7e1f163e;ts=1797612986580;node=1e01f2e7;from=6fcf882c
+1797612987007,DHT_ENTRY_LEARNED,433.0000,block=4e8c469fa9fdc2fa7c112a9fd597fa86debab36383578a560599c169bd464aa9;ts=1797612986574;node=cc2cf6a2;from=6fcf882c
+1797612987024,DHT_ENTRY_LEARNED,457.0000,block=7fb717989d9f51b34215e61b7ad944f2782614281304dba563db8078b2f45c1c;ts=1797612986566;node=4f70a565;from=6fcf882c
+1797612987034,DHT_ENTRY_LEARNED,478.0000,block=958057fbaa46d73f8977ecec59d7f45bc024ddff45616fe36df7f8cd407c51cb;ts=1797612986556;node=43a7edd8;from=6fcf882c
+1797612987040,DHT_ENTRY_LEARNED,501.0000,block=47a379b2a1a4824bd82f0992f6fff0a68b06c8f6c041a99746077bdd3570fc54;ts=1797612986539;node=8311cced;from=6fcf882c
+1797612987045,DHT_ENTRY_LEARNED,518.0000,block=b41662e766eb82e6da0eecd8bc4352a8ba1fbc29a8ea1992fec12950b115087a;ts=1797612986527;node=b4ace246;from=6fcf882c
+1797613020307,GOSSIP_TRAFFIC,91175.0000,window_ms=61251;rounds=30;tx_bloom_b=10240;tx_bloom_n=60;rx_bloom_b=31209;rx_bloom_n=183;tx_req_b=26851;tx_req_n=19;rx_req_b=21357;rx_req_n=15;tx_resp_b=375;tx_resp_n=15;rx_resp_b=1143;rx_resp_n=19;entries_tx=0;entries_rx=6;in_sync=162;anti_entropy=18;learned=6;dht=18;peers=7;fanout=2
+1797613082177,GOSSIP_TRAFFIC,123409.0000,window_ms=61866;rounds=30;tx_bloom_b=10238;tx_bloom_n=60;rx_bloom_b=28665;rx_bloom_n=168;tx_req_b=30141;tx_req_n=17;rx_req_b=53190;rx_req_n=30;tx_resp_b=750;tx_resp_n=30;rx_resp_b=425;rx_resp_n=17;entries_tx=0;entries_rx=0;in_sync=151;anti_entropy=17;learned=0;dht=18;peers=7;fanout=2
+1797613144129,GOSSIP_TRAFFIC,127984.0000,window_ms=61947;rounds=30;tx_bloom_b=10232;tx_bloom_n=60;rx_bloom_b=33246;rx_bloom_n=195;tx_req_b=35460;tx_req_n=20;rx_req_b=47871;rx_req_n=27;tx_resp_b=675;tx_resp_n=27;rx_resp_b=500;rx_resp_n=20;entries_tx=0;entries_rx=0;in_sync=175;anti_entropy=20;learned=0;dht=18;peers=7;fanout=2
+1797613146232,PEER_INACTIVE,1.0000,cc2cf6a2
+1797613155960,REPAIR_REGEN_FAILED,0.0000,e362fc308733cb84 0/4 fragments joignables
+1797613155972,REPAIR_REGEN_FAILED,0.0000,de4ced60a1586ff6 0/4 fragments joignables
+1797613155987,REPAIR_REGEN_FAILED,0.0000,cae468d1a6861974 0/4 fragments joignables
+1797613164511,DHT_ENTRY_LEARNED,744.0000,block=86aa1210575f5d9d557f92915bed6c1393c5d44f1d1034fdb639e89104504b62;ts=1797613163767;node=6fcf882c;from=1e01f2e7
+1797613164514,DHT_ENTRY_LEARNED,754.0000,block=1ba63a23e33c8169db72edd560352504b24407cdd1ef05f83488354576ba7c92;ts=1797613163760;node=6fcf882c;from=1e01f2e7
+1797613164517,DHT_ENTRY_LEARNED,764.0000,block=9968d992ac16bd8e036ab3974be98a03a809b26c2ffcf44765f7ebd0eef6af6a;ts=1797613163753;node=8311cced;from=1e01f2e7
+1797613164520,DHT_ENTRY_LEARNED,777.0000,block=a862ffcd155075705be2ef7f1a6bfdba81c7df69e2201f37ab249e1776b8d965;ts=1797613163743;node=6fcf882c;from=1e01f2e7
+1797613164524,DHT_ENTRY_LEARNED,807.0000,block=60301cba942c4457902835b1b2167bef12d97b539fb8302c720f1ffc6442da36;ts=1797613163717;node=6fcf882c;from=1e01f2e7
+1797613171406,DHT_ENTRY_LEARNED,1115.0000,block=29495232ff66846781577170334df04545aae5f808bd95150c692c9354e6832b;ts=1797613170291;node=4f70a565;from=4f70a565
+1797613171419,DHT_ENTRY_LEARNED,1136.0000,block=7b1239296876329db9d6af6312aee8a94d84c1949677470dd1107a88b4278ecb;ts=1797613170282;node=8311cced;from=4f70a565
+1797613171432,DHT_ENTRY_LEARNED,1158.0000,block=c4b8dd5526f7da967b02715129e27a79f889cf2a33ff978fedf1091ca429514e;ts=1797613170274;node=8311cced;from=4f70a565
+1797613171442,DHT_ENTRY_LEARNED,1176.0000,block=657bcf1458c365f8887e90cbf4030f291dddcec38b90970b0ee1d6f3c7802744;ts=1797613170266;node=8311cced;from=4f70a565
+1797613171452,DHT_ENTRY_LEARNED,1193.0000,block=5cbd6ed746ea959ea788bb4e29539f37661a4f16c810903e2b9489ee1cb57255;ts=1797613170258;node=8311cced;from=4f70a565
+1797613172162,DHT_ENTRY_CREATED,0.0000,block=4e8c469fa9fdc2fa7c112a9fd597fa86debab36383578a560599c169bd464aa9;ts=1797613172155;node=6fcf882c
+1797613172164,REPAIR_REGENERATED,1.0000,4e8c469fa9fdc2fa
+1797613178311,DHT_ENTRY_LEARNED,1418.0000,block=5e0638d3b02ac4ea07d7f1aeb6244d2f14e11ac3157118b7862f47c29e348778;ts=1797613176893;node=43a7edd8;from=1e01f2e7
+1797613178319,DHT_ENTRY_LEARNED,1428.0000,block=b0328a1f1c1392c791904956d25c8058947bf592e98f008e1df663bf984af7f1;ts=1797613176891;node=43a7edd8;from=1e01f2e7
+1797613178326,DHT_ENTRY_LEARNED,1437.0000,block=23439422d1083060bad18101181b672bd4fd073eef82cc7ccc4d06dd7c71eb4a;ts=1797613176888;node=6fcf882c;from=1e01f2e7
+1797613178336,DHT_ENTRY_LEARNED,1451.0000,block=03952457e1b23b4f0613ef4fbd4ce36a0a3961b5d2e0b258cb0f53a0b22b64de;ts=1797613176885;node=43a7edd8;from=1e01f2e7
+1797613178346,DHT_ENTRY_LEARNED,1464.0000,block=44b60da71b6128cd2789d5c200c9255c3c2f34f3ad6d2384b1ae871b18986d77;ts=1797613176882;node=43a7edd8;from=1e01f2e7
+1797613184754,DHT_ENTRY_LEARNED,1145.0000,block=16e6cd98e431ceeaa3d5162310251cdf08277c6f82b7239dea50ca98ac1d7fe2;ts=1797613183608;node=43a7edd8;from=1e01f2e7
+1797613184762,DHT_ENTRY_LEARNED,1163.0000,block=1aa466ad12c20737d0b6a1711d5af75eb2cf01eb2e515ff69684b3e5ac44da44;ts=1797613183599;node=43a7edd8;from=1e01f2e7
+1797613184768,DHT_ENTRY_LEARNED,1179.0000,block=e395eb231141f200e01e05b53d2b8e1c18751eb3325867bde0aa975173eae168;ts=1797613183589;node=4f70a565;from=1e01f2e7
+1797613184778,DHT_ENTRY_LEARNED,1198.0000,block=b64892eff41f00bf4dfa8e9739c707d1a548e3932a9aaf7e6d61e0f520550702;ts=1797613183580;node=43a7edd8;from=1e01f2e7
+1797613184785,DHT_ENTRY_LEARNED,1214.0000,block=a1bae8883173d0b8da7cbf2e8df5859527abdf848cf2a2ae2ce42d4a4bd0087a;ts=1797613183571;node=43a7edd8;from=1e01f2e7
+1797613191340,DHT_ENTRY_LEARNED,1305.0000,block=938f01e87affbeaa4a6d27d07621fd99b9c1ffc0ea9f0652fa094be1c3ded377;ts=1797613190035;node=8311cced;from=4f70a565
+1797613191351,DHT_ENTRY_LEARNED,1316.0000,block=938f01e87affbeaa4a6d27d07621fd99b9c1ffc0ea9f0652fa094be1c3ded377;ts=1797613190035;node=8311cced;from=4f70a565
+1797613191352,DHT_ENTRY_LEARNED,1317.0000,block=938f01e87affbeaa4a6d27d07621fd99b9c1ffc0ea9f0652fa094be1c3ded377;ts=1797613190035;node=8311cced;from=4f70a565
+1797613191363,DHT_ENTRY_LEARNED,1333.0000,block=4e9db8d5c0717170e44b83fbb5f526b2bcebc93fbb0ef392434eff077dd8cbb3;ts=1797613190030;node=b4ace246;from=4f70a565
+1797613191367,DHT_ENTRY_LEARNED,1337.0000,block=4e9db8d5c0717170e44b83fbb5f526b2bcebc93fbb0ef392434eff077dd8cbb3;ts=1797613190030;node=b4ace246;from=4f70a565
+1797613191369,DHT_ENTRY_LEARNED,1339.0000,block=4e9db8d5c0717170e44b83fbb5f526b2bcebc93fbb0ef392434eff077dd8cbb3;ts=1797613190030;node=b4ace246;from=4f70a565
+1797613191374,DHT_ENTRY_LEARNED,1349.0000,block=deddf786ab556a3d90ed74aa8e07f9308a090df88eee7648d34b725bb66fc032;ts=1797613190025;node=b4ace246;from=4f70a565
+1797613191375,DHT_ENTRY_LEARNED,1349.0000,block=deddf786ab556a3d90ed74aa8e07f9308a090df88eee7648d34b725bb66fc032;ts=1797613190025;node=b4ace246;from=4f70a565
+1797613191379,DHT_ENTRY_LEARNED,1354.0000,block=deddf786ab556a3d90ed74aa8e07f9308a090df88eee7648d34b725bb66fc032;ts=1797613190025;node=b4ace246;from=4f70a565
+1797613191383,DHT_ENTRY_LEARNED,1363.0000,block=f2845f03a3904b7cf6508e6b59ab83f4ce738253aff8a03a3532b000a9dea0a6;ts=1797613190019;node=b4ace246;from=4f70a565
+1797613191384,DHT_ENTRY_LEARNED,1365.0000,block=f2845f03a3904b7cf6508e6b59ab83f4ce738253aff8a03a3532b000a9dea0a6;ts=1797613190019;node=b4ace246;from=4f70a565
+1797613191385,DHT_ENTRY_LEARNED,1366.0000,block=f2845f03a3904b7cf6508e6b59ab83f4ce738253aff8a03a3532b000a9dea0a6;ts=1797613190019;node=b4ace246;from=4f70a565
+1797613191390,DHT_ENTRY_LEARNED,1380.0000,block=cdff8d67f57c600519fcc38ae2d7107a84d730cae8c17cd7b75b431f60e2c8e6;ts=1797613190010;node=b4ace246;from=4f70a565
+1797613191394,DHT_ENTRY_LEARNED,1384.0000,block=cdff8d67f57c600519fcc38ae2d7107a84d730cae8c17cd7b75b431f60e2c8e6;ts=1797613190010;node=b4ace246;from=4f70a565
+1797613191399,DHT_ENTRY_LEARNED,1389.0000,block=cdff8d67f57c600519fcc38ae2d7107a84d730cae8c17cd7b75b431f60e2c8e6;ts=1797613190010;node=b4ace246;from=4f70a565
+1797613197040,DHT_ENTRY_LEARNED,921.0000,block=0c5928c41aff00cd792b1c28ae171cfc3f3726b2d0e7a23229843e7b52586918;ts=1797613196119;node=b4ace246;from=1e01f2e7
+1797613197046,DHT_ENTRY_LEARNED,941.0000,block=a4c6ed7a85c7d869cf9b0d90b3c718040cc85b38e1461f1785ed9d948e6b4f22;ts=1797613196105;node=4f70a565;from=1e01f2e7
+1797613197054,DHT_ENTRY_LEARNED,959.0000,block=fdc943332f7d17e3be104a89ec786fa095944fc7cc732cf617ebd0693aa86259;ts=1797613196095;node=b4ace246;from=1e01f2e7
+1797613197062,DHT_ENTRY_LEARNED,977.0000,block=199d693a6fd745dd0a77fde28644514fbd9b662dd01f511628fe67f10d546ab5;ts=1797613196084;node=b4ace246;from=1e01f2e7
+1797613197067,DHT_ENTRY_LEARNED,1005.0000,block=a3bccc4cf7a9f3131f1765ef55b905acc0f631f54be29ec17ef5dd15f852ccf7;ts=1797613196062;node=b4ace246;from=1e01f2e7
+1797613205274,GOSSIP_TRAFFIC,165463.0000,window_ms=61138;rounds=31;tx_bloom_b=10566;tx_bloom_n=62;rx_bloom_b=37341;rx_bloom_n=219;tx_req_b=58997;tx_req_n=32;rx_req_b=51327;rx_req_n=30;tx_resp_b=3090;tx_resp_n=30;rx_resp_b=4142;rx_resp_n=32;entries_tx=65;entries_rx=51;in_sync=157;anti_entropy=22;learned=40;dht=48;peers=6;fanout=2
+1797613205563,DHT_ENTRY_LEARNED,2964.0000,block=43ffaad24866da3754a47d3ff4ed36c114e0dd1267519033afc145029cbcb4c8;ts=1797613202598;node=6fcf882c;from=8311cced
+1797613205563,DHT_ENTRY_LEARNED,2965.0000,block=43ffaad24866da3754a47d3ff4ed36c114e0dd1267519033afc145029cbcb4c8;ts=1797613202598;node=6fcf882c;from=8311cced
+1797613205564,DHT_ENTRY_LEARNED,2966.0000,block=43ffaad24866da3754a47d3ff4ed36c114e0dd1267519033afc145029cbcb4c8;ts=1797613202598;node=6fcf882c;from=8311cced
+1797613205568,DHT_ENTRY_LEARNED,2986.0000,block=7e7a3a8122ad78aa7df50a06eb293538d2081e341c10a7dd44bd87767abe1489;ts=1797613202582;node=6fcf882c;from=8311cced
+1797613205568,DHT_ENTRY_LEARNED,2986.0000,block=7e7a3a8122ad78aa7df50a06eb293538d2081e341c10a7dd44bd87767abe1489;ts=1797613202582;node=6fcf882c;from=8311cced
+1797613205568,DHT_ENTRY_LEARNED,2986.0000,block=7e7a3a8122ad78aa7df50a06eb293538d2081e341c10a7dd44bd87767abe1489;ts=1797613202582;node=6fcf882c;from=8311cced
+1797613205574,DHT_ENTRY_LEARNED,2997.0000,block=9638a5eb47d4035c754f09d9ae844389acc49277a0c4ddb5861445c14e047290;ts=1797613202577;node=6fcf882c;from=8311cced
+1797613205576,DHT_ENTRY_LEARNED,2999.0000,block=9638a5eb47d4035c754f09d9ae844389acc49277a0c4ddb5861445c14e047290;ts=1797613202577;node=6fcf882c;from=8311cced
+1797613205581,DHT_ENTRY_LEARNED,3004.0000,block=9638a5eb47d4035c754f09d9ae844389acc49277a0c4ddb5861445c14e047290;ts=1797613202577;node=6fcf882c;from=8311cced
+1797613205583,DHT_ENTRY_LEARNED,3015.0000,block=75632ae7aa24f50392f471966836c27a93fce79a799510914eb585162f9dca9c;ts=1797613202568;node=8311cced;from=8311cced
+1797613205585,DHT_ENTRY_LEARNED,3016.0000,block=75632ae7aa24f50392f471966836c27a93fce79a799510914eb585162f9dca9c;ts=1797613202568;node=8311cced;from=8311cced
+1797613205585,DHT_ENTRY_LEARNED,3017.0000,block=75632ae7aa24f50392f471966836c27a93fce79a799510914eb585162f9dca9c;ts=1797613202568;node=8311cced;from=8311cced
+1797613205589,DHT_ENTRY_LEARNED,3039.0000,block=ebfb2057bd99f5b51b609bbfce225d3d9dc726a513f95ab4594e5e6ea6fa9ff5;ts=1797613202550;node=6fcf882c;from=8311cced
+1797613205589,DHT_ENTRY_LEARNED,3039.0000,block=ebfb2057bd99f5b51b609bbfce225d3d9dc726a513f95ab4594e5e6ea6fa9ff5;ts=1797613202550;node=6fcf882c;from=8311cced
+1797613205590,DHT_ENTRY_LEARNED,3040.0000,block=ebfb2057bd99f5b51b609bbfce225d3d9dc726a513f95ab4594e5e6ea6fa9ff5;ts=1797613202550;node=6fcf882c;from=8311cced
+1797613211609,DHT_ENTRY_LEARNED,2839.0000,block=d3a1d3e224ce1ca46319a7cf1f07ce2028c7ed199a6000b99e9b08b6a91f8b8f;ts=1797613208770;node=8311cced;from=6fcf882c
+1797613211610,DHT_ENTRY_LEARNED,2840.0000,block=d3a1d3e224ce1ca46319a7cf1f07ce2028c7ed199a6000b99e9b08b6a91f8b8f;ts=1797613208770;node=8311cced;from=6fcf882c
+1797613211613,DHT_ENTRY_LEARNED,2843.0000,block=d3a1d3e224ce1ca46319a7cf1f07ce2028c7ed199a6000b99e9b08b6a91f8b8f;ts=1797613208770;node=8311cced;from=6fcf882c
+1797613211620,DHT_ENTRY_LEARNED,2855.0000,block=145ae69b9dba8283e55a03031955819e5a05896c10c22cf05e00cfca321eea69;ts=1797613208765;node=43a7edd8;from=6fcf882c
+1797613211622,DHT_ENTRY_LEARNED,2857.0000,block=145ae69b9dba8283e55a03031955819e5a05896c10c22cf05e00cfca321eea69;ts=1797613208765;node=43a7edd8;from=6fcf882c
+1797613211623,DHT_ENTRY_LEARNED,2858.0000,block=145ae69b9dba8283e55a03031955819e5a05896c10c22cf05e00cfca321eea69;ts=1797613208765;node=43a7edd8;from=6fcf882c
+1797613211624,DHT_ENTRY_LEARNED,2862.0000,block=d821df694d324acc6b4175f34783c8ebab648b3204a3ff2f813d5621747ed605;ts=1797613208762;node=8311cced;from=6fcf882c
+1797613211625,DHT_ENTRY_LEARNED,2863.0000,block=d821df694d324acc6b4175f34783c8ebab648b3204a3ff2f813d5621747ed605;ts=1797613208762;node=8311cced;from=6fcf882c
+1797613211627,DHT_ENTRY_LEARNED,2865.0000,block=d821df694d324acc6b4175f34783c8ebab648b3204a3ff2f813d5621747ed605;ts=1797613208762;node=8311cced;from=6fcf882c
+1797613211628,DHT_ENTRY_LEARNED,2868.0000,block=cafc54a1798ae7493486137df3b50b8dbb5fdf4cd5f6f66ae44ef2d766d1297f;ts=1797613208760;node=8311cced;from=6fcf882c
+1797613211630,DHT_ENTRY_LEARNED,2870.0000,block=cafc54a1798ae7493486137df3b50b8dbb5fdf4cd5f6f66ae44ef2d766d1297f;ts=1797613208760;node=8311cced;from=6fcf882c
+1797613211632,DHT_ENTRY_LEARNED,2872.0000,block=cafc54a1798ae7493486137df3b50b8dbb5fdf4cd5f6f66ae44ef2d766d1297f;ts=1797613208760;node=8311cced;from=6fcf882c
+1797613211634,DHT_ENTRY_LEARNED,2877.0000,block=d611a9d974459f80ae0ed5b5d3acd1ab2fca512039632dfaddf0114b5a1c0278;ts=1797613208757;node=8311cced;from=6fcf882c
+1797613211635,DHT_ENTRY_LEARNED,2878.0000,block=d611a9d974459f80ae0ed5b5d3acd1ab2fca512039632dfaddf0114b5a1c0278;ts=1797613208757;node=8311cced;from=6fcf882c
+1797613211636,DHT_ENTRY_LEARNED,2879.0000,block=d611a9d974459f80ae0ed5b5d3acd1ab2fca512039632dfaddf0114b5a1c0278;ts=1797613208757;node=8311cced;from=6fcf882c
+1797613216575,DHT_ENTRY_LEARNED,1485.0000,block=11b66cf03eab8d947c8b085e6a94dc2513ca3ad91bdc144cb1a1f5276a8c984f;ts=1797613215090;node=b4ace246;from=8311cced
+1797613216589,DHT_ENTRY_LEARNED,1504.0000,block=e03310edbdd3ce5d482b0af570fb485b0acecccb6bd8c6a58e44bebb80337c82;ts=1797613215085;node=4f70a565;from=8311cced
+1797613216595,DHT_ENTRY_LEARNED,1526.0000,block=0e2e08666b8889a377cf89d148938cf4a65770f2eb71e1f2837d2a84a2f2509a;ts=1797613215068;node=4f70a565;from=8311cced
+1797613216599,DHT_ENTRY_LEARNED,1540.0000,block=721d1eaa7187a61796609c8fadac16af8d023dbb36f458937b2cce9f8bb0f468;ts=1797613215059;node=4f70a565;from=8311cced
+1797613216605,DHT_ENTRY_LEARNED,1552.0000,block=6eae36cada160305edc2e168604aeddfce07b7d900d1f090375ff2331b08cd3d;ts=1797613215053;node=4f70a565;from=8311cced
+1797613221822,DHT_ENTRY_LEARNED,838.0000,block=5738819491bbac3ed6342c7b60b28add19092acdda4a15bd0c7ec47da454bf84;ts=1797613220984;node=4f70a565;from=1e01f2e7
+1797613221829,DHT_ENTRY_LEARNED,849.0000,block=e0d40ff17c56b6e76d53a798584fd05b7e173ffa7cd8a7b6888d456245c462df;ts=1797613220980;node=4f70a565;from=1e01f2e7
+1797613221833,DHT_ENTRY_LEARNED,853.0000,block=e0d40ff17c56b6e76d53a798584fd05b7e173ffa7cd8a7b6888d456245c462df;ts=1797613220980;node=4f70a565;from=1e01f2e7
+1797613221835,DHT_ENTRY_LEARNED,855.0000,block=e0d40ff17c56b6e76d53a798584fd05b7e173ffa7cd8a7b6888d456245c462df;ts=1797613220980;node=4f70a565;from=1e01f2e7
+1797613221839,DHT_ENTRY_LEARNED,869.0000,block=56e16dfabfa500aed1deed664265d6fbb2592e4b54e3610a82ee7e430e8cab1b;ts=1797613220970;node=4f70a565;from=1e01f2e7
+1797613221842,DHT_ENTRY_LEARNED,872.0000,block=56e16dfabfa500aed1deed664265d6fbb2592e4b54e3610a82ee7e430e8cab1b;ts=1797613220970;node=4f70a565;from=1e01f2e7
+1797613221843,DHT_ENTRY_LEARNED,873.0000,block=56e16dfabfa500aed1deed664265d6fbb2592e4b54e3610a82ee7e430e8cab1b;ts=1797613220970;node=4f70a565;from=1e01f2e7
+1797613221849,DHT_ENTRY_LEARNED,888.0000,block=a01fa088b2c6bb8ea43f7a5b387462c81d2431046dc3b03862693ea4ddee7197;ts=1797613220961;node=4f70a565;from=1e01f2e7
+1797613221849,DHT_ENTRY_LEARNED,888.0000,block=a01fa088b2c6bb8ea43f7a5b387462c81d2431046dc3b03862693ea4ddee7197;ts=1797613220961;node=4f70a565;from=1e01f2e7
+1797613221850,DHT_ENTRY_LEARNED,889.0000,block=a01fa088b2c6bb8ea43f7a5b387462c81d2431046dc3b03862693ea4ddee7197;ts=1797613220961;node=4f70a565;from=1e01f2e7
+1797613221854,DHT_ENTRY_LEARNED,899.0000,block=9e432e60946d7fb1223ad20674b2acd2ac095698265200b693d75ac3295ace84;ts=1797613220955;node=43a7edd8;from=1e01f2e7
+1797613221853,DHT_ENTRY_LEARNED,898.0000,block=9e432e60946d7fb1223ad20674b2acd2ac095698265200b693d75ac3295ace84;ts=1797613220955;node=43a7edd8;from=1e01f2e7
+1797613221854,DHT_ENTRY_LEARNED,899.0000,block=9e432e60946d7fb1223ad20674b2acd2ac095698265200b693d75ac3295ace84;ts=1797613220955;node=43a7edd8;from=1e01f2e7
+1797613222360,REPAIR_REGEN_FAILED,0.0000,e362fc308733cb84 0/4 fragments joignables
+1797613222374,REPAIR_REGEN_FAILED,0.0000,de4ced60a1586ff6 0/4 fragments joignables
+1797613222386,REPAIR_REGEN_FAILED,0.0000,cae468d1a6861974 0/4 fragments joignables
+1797613266583,GOSSIP_TRAFFIC,452511.0000,window_ms=61307;rounds=30;tx_bloom_b=10226;tx_bloom_n=60;rx_bloom_b=38337;rx_bloom_n=225;tx_req_b=136289;tx_req_n=28;rx_req_b=260127;rx_req_n=60;tx_resp_b=5160;tx_resp_n=60;rx_resp_b=2372;rx_resp_n=28;entries_tx=45;entries_rx=90;in_sync=177;anti_entropy=22;learned=48;dht=68;peers=6;fanout=2
+1797613282583,REPAIR_REGEN_FAILED,0.0000,e362fc308733cb84 0/4 fragments joignables
+1797613282590,REPAIR_REGEN_FAILED,0.0000,de4ced60a1586ff6 0/4 fragments joignables
+1797613282603,REPAIR_REGEN_FAILED,0.0000,cae468d1a6861974 0/4 fragments joignables
+1797613327923,GOSSIP_TRAFFIC,251832.0000,window_ms=61337;rounds=30;tx_bloom_b=10228;tx_bloom_n=60;rx_bloom_b=39405;rx_bloom_n=231;tx_req_b=141717;tx_req_n=26;rx_req_b=59607;rx_req_n=9;tx_resp_b=225;tx_resp_n=9;rx_resp_b=650;rx_resp_n=26;entries_tx=16;entries_rx=0;in_sync=195;anti_entropy=23;learned=0;dht=68;peers=6;fanout=2
+1797613330920,DHT_ENTRY_LEARNED,2320.0000,block=27456af4e2f1bb8a5df1064883031be7987ba0f18a5c1c3252be1ce9fd0842a4;ts=1797613328600;node=4f70a565;from=1e01f2e7
+1797613330937,DHT_ENTRY_LEARNED,2342.0000,block=ad98bdf87d5ce92f2252805958d36f4d264256ad9cb427bcc426e6488712be66;ts=1797613328594;node=b4ace246;from=1e01f2e7
+1797613330952,DHT_ENTRY_LEARNED,2365.0000,block=2777f08044a10fe0610b8e0d5efded94b2c66181b33cd54c6d5a810a6982357b;ts=1797613328587;node=4f70a565;from=1e01f2e7
+1797613330966,DHT_ENTRY_LEARNED,2387.0000,block=d7429ca6cbeb0b82dcedbeb4e178ce0f4bbe14a192223ac9416ade564bfe2a3b;ts=1797613328579;node=4f70a565;from=1e01f2e7
+1797613330980,DHT_ENTRY_LEARNED,2408.0000,block=9b22d3c9179509e07936ad8985872552243a7a922aa9bb170fb7add8363414da;ts=1797613328571;node=4f70a565;from=1e01f2e7
+1797613341686,DHT_ENTRY_LEARNED,3813.0000,block=173a713749595d69426c9626b366c00c56c0790f130a32522670c208e2cfdfd5;ts=1797613337873;node=43a7edd8;from=4f70a565
+1797613341701,DHT_ENTRY_LEARNED,3834.0000,block=15a52611a0c388c00989c217acdb4b9fca53467e43e25c012fc979c5f54ca84a;ts=1797613337867;node=b4ace246;from=4f70a565
+1797613341713,DHT_ENTRY_LEARNED,3853.0000,block=697212feac8bcd84fedb253c27a26a8b7a7aabd42a946348692f168683a43098;ts=1797613337860;node=b4ace246;from=4f70a565
+1797613341730,DHT_ENTRY_LEARNED,3876.0000,block=9849fd36530e53cf4f17314e4e8d87d00ffd25ab28c87ad38db22f31683a34d9;ts=1797613337854;node=b4ace246;from=4f70a565
+1797613341740,DHT_ENTRY_LEARNED,3894.0000,block=9910690b405657d458d0f2a0cfbaf6ab7458f843e7696b467c435ad531834542;ts=1797613337846;node=b4ace246;from=4f70a565
+1797613341755,DHT_ENTRY_LEARNED,3909.0000,block=9910690b405657d458d0f2a0cfbaf6ab7458f843e7696b467c435ad531834542;ts=1797613337846;node=b4ace246;from=4f70a565
+1797613341756,DHT_ENTRY_LEARNED,3910.0000,block=9910690b405657d458d0f2a0cfbaf6ab7458f843e7696b467c435ad531834542;ts=1797613337846;node=b4ace246;from=4f70a565
+1797613341756,DHT_ENTRY_LEARNED,3910.0000,block=9910690b405657d458d0f2a0cfbaf6ab7458f843e7696b467c435ad531834542;ts=1797613337846;node=b4ace246;from=4f70a565
+1797613342869,REPAIR_REGEN_FAILED,0.0000,e362fc308733cb84 0/4 fragments joignables
+1797613342887,REPAIR_REGEN_FAILED,0.0000,de4ced60a1586ff6 0/4 fragments joignables
+1797613342905,REPAIR_REGEN_FAILED,0.0000,cae468d1a6861974 0/4 fragments joignables
+1797613351418,DHT_ENTRY_LEARNED,2244.0000,block=37af049dca2202de3c0af4fa618e1a981ddcdc67f17b07d37f051ce218ef3883;ts=1797613349174;node=b4ace246;from=1e01f2e7
+1797613351424,DHT_ENTRY_LEARNED,2250.0000,block=37af049dca2202de3c0af4fa618e1a981ddcdc67f17b07d37f051ce218ef3883;ts=1797613349174;node=b4ace246;from=1e01f2e7
+1797613351428,DHT_ENTRY_LEARNED,2254.0000,block=37af049dca2202de3c0af4fa618e1a981ddcdc67f17b07d37f051ce218ef3883;ts=1797613349174;node=b4ace246;from=1e01f2e7
+1797613351433,DHT_ENTRY_LEARNED,2268.0000,block=941da55563d32b2cca3ab028ef68a8750409cabcf88c3601d234a14a50680f94;ts=1797613349165;node=6fcf882c;from=1e01f2e7
+1797613351434,DHT_ENTRY_LEARNED,2269.0000,block=941da55563d32b2cca3ab028ef68a8750409cabcf88c3601d234a14a50680f94;ts=1797613349165;node=6fcf882c;from=1e01f2e7
+1797613351435,DHT_ENTRY_LEARNED,2270.0000,block=941da55563d32b2cca3ab028ef68a8750409cabcf88c3601d234a14a50680f94;ts=1797613349165;node=6fcf882c;from=1e01f2e7
+1797613351439,DHT_ENTRY_LEARNED,2286.0000,block=7fd768c59a3f473c3f47be8541cb3637e5b9482a5267a53d46d7eba10533d9fa;ts=1797613349153;node=b4ace246;from=1e01f2e7
+1797613351439,DHT_ENTRY_LEARNED,2286.0000,block=7fd768c59a3f473c3f47be8541cb3637e5b9482a5267a53d46d7eba10533d9fa;ts=1797613349153;node=b4ace246;from=1e01f2e7
+1797613351444,DHT_ENTRY_LEARNED,2291.0000,block=7fd768c59a3f473c3f47be8541cb3637e5b9482a5267a53d46d7eba10533d9fa;ts=1797613349153;node=b4ace246;from=1e01f2e7
+1797613351447,DHT_ENTRY_LEARNED,2300.0000,block=526c5a7647b130988ca2a4acb45cdfc0727b6c84a58b662a3c7cfefc1770e7c1;ts=1797613349147;node=b4ace246;from=1e01f2e7
+1797613351448,DHT_ENTRY_LEARNED,2301.0000,block=526c5a7647b130988ca2a4acb45cdfc0727b6c84a58b662a3c7cfefc1770e7c1;ts=1797613349147;node=b4ace246;from=1e01f2e7
+1797613351450,DHT_ENTRY_LEARNED,2303.0000,block=526c5a7647b130988ca2a4acb45cdfc0727b6c84a58b662a3c7cfefc1770e7c1;ts=1797613349147;node=b4ace246;from=1e01f2e7
+1797613351455,DHT_ENTRY_LEARNED,2312.0000,block=7735cfe08e741b80053bbb5b27f3a2384e5b300d67d82e9aef96d7d7a8e93987;ts=1797613349142;node=b4ace246;from=1e01f2e7
+1797613351455,DHT_ENTRY_LEARNED,2313.0000,block=7735cfe08e741b80053bbb5b27f3a2384e5b300d67d82e9aef96d7d7a8e93987;ts=1797613349142;node=b4ace246;from=1e01f2e7
+1797613351457,DHT_ENTRY_LEARNED,2315.0000,block=7735cfe08e741b80053bbb5b27f3a2384e5b300d67d82e9aef96d7d7a8e93987;ts=1797613349142;node=b4ace246;from=1e01f2e7
+1797613363100,DHT_ENTRY_LEARNED,2341.0000,block=bb2bfcea93d9d07b08ef8be0cb970aed6f68a5e3207c2332f2ae5fa038b7bb6b;ts=1797613360759;node=43a7edd8;from=b4ace246
+1797613363106,DHT_ENTRY_LEARNED,2347.0000,block=bb2bfcea93d9d07b08ef8be0cb970aed6f68a5e3207c2332f2ae5fa038b7bb6b;ts=1797613360759;node=43a7edd8;from=b4ace246
+1797613363109,DHT_ENTRY_LEARNED,2358.0000,block=b2c77f819a41ef822daf292945e1f5986c6a6ff6efb213c8704b92e6a255a66a;ts=1797613360751;node=b4ace246;from=b4ace246
+1797613363109,DHT_ENTRY_LEARNED,2358.0000,block=b2c77f819a41ef822daf292945e1f5986c6a6ff6efb213c8704b92e6a255a66a;ts=1797613360751;node=b4ace246;from=b4ace246
+1797613363110,DHT_ENTRY_LEARNED,2351.0000,block=bb2bfcea93d9d07b08ef8be0cb970aed6f68a5e3207c2332f2ae5fa038b7bb6b;ts=1797613360759;node=43a7edd8;from=b4ace246
+1797613363112,DHT_ENTRY_LEARNED,2369.0000,block=35923815c36305666118e7d40ae0e368e4281aee92c3a6b4d076fb6c66b90ad0;ts=1797613360743;node=43a7edd8;from=b4ace246
+1797613363112,DHT_ENTRY_LEARNED,2361.0000,block=b2c77f819a41ef822daf292945e1f5986c6a6ff6efb213c8704b92e6a255a66a;ts=1797613360751;node=b4ace246;from=b4ace246
+1797613363117,DHT_ENTRY_LEARNED,2374.0000,block=35923815c36305666118e7d40ae0e368e4281aee92c3a6b4d076fb6c66b90ad0;ts=1797613360743;node=43a7edd8;from=b4ace246
+1797613363117,DHT_ENTRY_LEARNED,2374.0000,block=35923815c36305666118e7d40ae0e368e4281aee92c3a6b4d076fb6c66b90ad0;ts=1797613360743;node=43a7edd8;from=b4ace246
+1797613363117,DHT_ENTRY_LEARNED,2380.0000,block=4dcbd4dfa07c58bdd923f018c4f708eed5c07eafe3716e051509b574d320e23c;ts=1797613360737;node=43a7edd8;from=b4ace246
+1797613363132,DHT_ENTRY_LEARNED,2395.0000,block=4dcbd4dfa07c58bdd923f018c4f708eed5c07eafe3716e051509b574d320e23c;ts=1797613360737;node=43a7edd8;from=b4ace246
+1797613363132,DHT_ENTRY_LEARNED,2395.0000,block=4dcbd4dfa07c58bdd923f018c4f708eed5c07eafe3716e051509b574d320e23c;ts=1797613360737;node=43a7edd8;from=b4ace246
+1797613363133,DHT_ENTRY_LEARNED,2402.0000,block=237f26f8feb6c5bd9d5a9b2f422f6d60437e33d1cccaa4e158ae05e077dcb84f;ts=1797613360731;node=43a7edd8;from=b4ace246
+1797613363137,DHT_ENTRY_LEARNED,2406.0000,block=237f26f8feb6c5bd9d5a9b2f422f6d60437e33d1cccaa4e158ae05e077dcb84f;ts=1797613360731;node=43a7edd8;from=b4ace246
+1797613363139,DHT_ENTRY_LEARNED,2408.0000,block=237f26f8feb6c5bd9d5a9b2f422f6d60437e33d1cccaa4e158ae05e077dcb84f;ts=1797613360731;node=43a7edd8;from=b4ace246
+1797613372732,DHT_ENTRY_LEARNED,833.0000,block=3cfb456f92517f91a0af35c3d93f3c95333262dbcad491fd2b9f2be2e7cb618b;ts=1797613371899;node=4f70a565;from=1e01f2e7
+1797613372747,DHT_ENTRY_LEARNED,853.0000,block=0b5fa567bc9ddca0634064f63f57ed3461ed1db27bb3fe442fc12f806921f8a0;ts=1797613371893;node=4f70a565;from=1e01f2e7
+1797613372760,DHT_ENTRY_LEARNED,873.0000,block=856ebe73d9d6ea6db82308abfba94b49860cddb35d4d2ecd740235e4759060a9;ts=1797613371887;node=6fcf882c;from=1e01f2e7
+1797613372768,DHT_ENTRY_LEARNED,888.0000,block=a5c1db762055382bbc55cf42412340d9eb76eff49e4ab450deddd1ada5b5b246;ts=1797613371880;node=4f70a565;from=1e01f2e7
+1797613372775,DHT_ENTRY_LEARNED,903.0000,block=3a6e7d9a9febf2aa094c5e1274efc125ec3ef0213e28ab1f99308b6761e756af;ts=1797613371872;node=4f70a565;from=1e01f2e7
+1797613382901,DHT_ENTRY_LEARNED,2482.0000,block=851066ee14a7d5d260208f97ad80618acb033c450acd6d7d2ec15686257efede;ts=1797613380419;node=43a7edd8;from=1e01f2e7
+1797613382904,DHT_ENTRY_LEARNED,2490.0000,block=13d30a2d83e479eb042c1134dc5a82c73f950506593da14fc9469d26bd5d8ee6;ts=1797613380414;node=43a7edd8;from=1e01f2e7
+1797613382906,DHT_ENTRY_LEARNED,2497.0000,block=d1f2005480f59d509c72de2a2cf2d2c4fb762a7d3c903e6b76d2c58a2b5d06aa;ts=1797613380409;node=43a7edd8;from=1e01f2e7
+1797613382909,DHT_ENTRY_LEARNED,2507.0000,block=732da0afd93d7b2a43d06f9ed451cf8b536bbc51d1b6ee11623defa9d0304c4a;ts=1797613380402;node=43a7edd8;from=1e01f2e7
+1797613382912,DHT_ENTRY_LEARNED,2520.0000,block=d38a4b2dfb099922f0cc1cd5dd4fced8d360dec86a3c064e6fadb625b261503d;ts=1797613380392;node=b4ace246;from=1e01f2e7
+1797613389089,GOSSIP_TRAFFIC,427890.0000,window_ms=61162;rounds=30;tx_bloom_b=10234;tx_bloom_n=60;rx_bloom_b=39390;rx_bloom_n=231;tx_req_b=158713;tx_req_n=34;rx_req_b=210906;rx_req_n=39;tx_resp_b=3097;tx_resp_n=39;rx_resp_b=5550;rx_resp_n=34;entries_tx=47;entries_rx=102;in_sync=161;anti_entropy=23;learned=53;dht=98;peers=6;fanout=2
+1797613393374,DHT_ENTRY_LEARNED,1943.0000,block=331be0bd2b44d48f163eabd86498294b1e94b828df595fe25558045a2676426f;ts=1797613391431;node=8311cced;from=b4ace246
+1797613393379,DHT_ENTRY_LEARNED,1948.0000,block=331be0bd2b44d48f163eabd86498294b1e94b828df595fe25558045a2676426f;ts=1797613391431;node=8311cced;from=b4ace246
+1797613393384,DHT_ENTRY_LEARNED,1953.0000,block=331be0bd2b44d48f163eabd86498294b1e94b828df595fe25558045a2676426f;ts=1797613391431;node=8311cced;from=b4ace246
+1797613393387,DHT_ENTRY_LEARNED,1972.0000,block=f76660db7c133b0f8a1d01fa90bfe7d85c64b3274117f634677daf1c32de66ec;ts=1797613391415;node=8311cced;from=b4ace246
+1797613393387,DHT_ENTRY_LEARNED,1972.0000,block=f76660db7c133b0f8a1d01fa90bfe7d85c64b3274117f634677daf1c32de66ec;ts=1797613391415;node=8311cced;from=b4ace246
+1797613393389,DHT_ENTRY_LEARNED,1974.0000,block=f76660db7c133b0f8a1d01fa90bfe7d85c64b3274117f634677daf1c32de66ec;ts=1797613391415;node=8311cced;from=b4ace246
+1797613393392,DHT_ENTRY_LEARNED,1984.0000,block=a05d6fd44f5714170d490365b2210d7018caa7ca3fe00df24145fb76f0060abb;ts=1797613391408;node=b4ace246;from=b4ace246
+1797613393394,DHT_ENTRY_LEARNED,1985.0000,block=a05d6fd44f5714170d490365b2210d7018caa7ca3fe00df24145fb76f0060abb;ts=1797613391408;node=b4ace246;from=b4ace246
+1797613393395,DHT_ENTRY_LEARNED,1987.0000,block=a05d6fd44f5714170d490365b2210d7018caa7ca3fe00df24145fb76f0060abb;ts=1797613391408;node=b4ace246;from=b4ace246
+1797613393397,DHT_ENTRY_LEARNED,1997.0000,block=2b5df9ca5e6225170d6244df3de307de04a5c7d1e6e50a358c9fc4ee7501e70b;ts=1797613391400;node=8311cced;from=b4ace246
+1797613393398,DHT_ENTRY_LEARNED,1998.0000,block=2b5df9ca5e6225170d6244df3de307de04a5c7d1e6e50a358c9fc4ee7501e70b;ts=1797613391400;node=8311cced;from=b4ace246
+1797613393399,DHT_ENTRY_LEARNED,1999.0000,block=2b5df9ca5e6225170d6244df3de307de04a5c7d1e6e50a358c9fc4ee7501e70b;ts=1797613391400;node=8311cced;from=b4ace246
+1797613393401,DHT_ENTRY_LEARNED,2007.0000,block=50e4499bb07547b8cdfb3baaaeace8ecdc83f5c3f827823bbd2a7395cf365c2b;ts=1797613391394;node=8311cced;from=b4ace246
+1797613393402,DHT_ENTRY_LEARNED,2008.0000,block=50e4499bb07547b8cdfb3baaaeace8ecdc83f5c3f827823bbd2a7395cf365c2b;ts=1797613391394;node=8311cced;from=b4ace246
+1797613393403,DHT_ENTRY_LEARNED,2009.0000,block=50e4499bb07547b8cdfb3baaaeace8ecdc83f5c3f827823bbd2a7395cf365c2b;ts=1797613391394;node=8311cced;from=b4ace246
+1797613402586,DHT_ENTRY_LEARNED,2534.0000,block=f2ceae33f1f87ff2209376ab0613ef928063f64f8d7a4a0fe008068bc2357fac;ts=1797613400052;node=43a7edd8;from=1e01f2e7
+1797613402594,DHT_ENTRY_LEARNED,2542.0000,block=f2ceae33f1f87ff2209376ab0613ef928063f64f8d7a4a0fe008068bc2357fac;ts=1797613400052;node=43a7edd8;from=1e01f2e7
+1797613402606,DHT_ENTRY_LEARNED,2564.0000,block=7b52395e7498caa821d3907285b5eacbf82c1442c791d2f1f08f0088b35f77ac;ts=1797613400042;node=43a7edd8;from=1e01f2e7
+1797613402608,DHT_ENTRY_LEARNED,2566.0000,block=7b52395e7498caa821d3907285b5eacbf82c1442c791d2f1f08f0088b35f77ac;ts=1797613400042;node=43a7edd8;from=1e01f2e7
+1797613402608,DHT_ENTRY_LEARNED,2566.0000,block=7b52395e7498caa821d3907285b5eacbf82c1442c791d2f1f08f0088b35f77ac;ts=1797613400042;node=43a7edd8;from=1e01f2e7
+1797613402610,DHT_ENTRY_LEARNED,2579.0000,block=5e171217a36313d01410ec2e4766845a428eeb84b919386b86e777e77a77da6e;ts=1797613400030;node=43a7edd8;from=1e01f2e7
+1797613402611,DHT_ENTRY_LEARNED,2581.0000,block=5e171217a36313d01410ec2e4766845a428eeb84b919386b86e777e77a77da6e;ts=1797613400030;node=43a7edd8;from=1e01f2e7
+1797613402610,DHT_ENTRY_LEARNED,2580.0000,block=5e171217a36313d01410ec2e4766845a428eeb84b919386b86e777e77a77da6e;ts=1797613400030;node=43a7edd8;from=1e01f2e7
+1797613402613,DHT_ENTRY_LEARNED,2594.0000,block=68ba4381643b1f4ae8daaf93f1729fa789c011981917ee8b4dd8af4b39721c29;ts=1797613400019;node=43a7edd8;from=1e01f2e7
+1797613402613,DHT_ENTRY_LEARNED,2594.0000,block=68ba4381643b1f4ae8daaf93f1729fa789c011981917ee8b4dd8af4b39721c29;ts=1797613400019;node=43a7edd8;from=1e01f2e7
+1797613402614,DHT_ENTRY_LEARNED,2595.0000,block=68ba4381643b1f4ae8daaf93f1729fa789c011981917ee8b4dd8af4b39721c29;ts=1797613400019;node=43a7edd8;from=1e01f2e7
+1797613402615,DHT_ENTRY_LEARNED,2616.0000,block=fc7fc683021796763eb9a02a42dcdaa2126c062eeff86be729f0242e36739a4b;ts=1797613399999;node=6fcf882c;from=1e01f2e7
+1797613402615,DHT_ENTRY_LEARNED,2616.0000,block=fc7fc683021796763eb9a02a42dcdaa2126c062eeff86be729f0242e36739a4b;ts=1797613399999;node=6fcf882c;from=1e01f2e7
+1797613402616,DHT_ENTRY_LEARNED,2617.0000,block=fc7fc683021796763eb9a02a42dcdaa2126c062eeff86be729f0242e36739a4b;ts=1797613399999;node=6fcf882c;from=1e01f2e7
+1797613403050,REPAIR_REGEN_FAILED,0.0000,e362fc308733cb84 0/4 fragments joignables
+1797613403052,REPAIR_REGEN_FAILED,0.0000,de4ced60a1586ff6 0/4 fragments joignables
+1797613403055,REPAIR_REGEN_FAILED,0.0000,cae468d1a6861974 0/4 fragments joignables
+1797613412630,DHT_ENTRY_LEARNED,1176.0000,block=8d8726317434e0351fe389b9d6dc51e296f8a68045cf9cf793e7e7adabff9ec8;ts=1797613411453;node=6fcf882c;from=1e01f2e7
+1797613412648,DHT_ENTRY_LEARNED,1201.0000,block=e206c823b78c2d954bd81f71f21a51c766e866fe56f572b8bf5492179c38dd6f;ts=1797613411447;node=b4ace246;from=1e01f2e7
+1797613412667,DHT_ENTRY_LEARNED,1226.0000,block=c5f6aff14f8b6b138ea8ece522d64d376324f070f29697eebc2841bcd8a3e203;ts=1797613411441;node=6fcf882c;from=1e01f2e7
+1797613412678,DHT_ENTRY_LEARNED,1243.0000,block=783d64a73228e52d7ca93a98679bbb5b1d4bc91234e974892ca343e25f362662;ts=1797613411435;node=6fcf882c;from=1e01f2e7
+1797613412688,DHT_ENTRY_LEARNED,1263.0000,block=9ce319984ad227698fbfebe78e7170894280e6a01a9f74531189312f873708f1;ts=1797613411425;node=6fcf882c;from=1e01f2e7
+1797613423303,DHT_ENTRY_LEARNED,1718.0000,block=84cef4cbd48fe028793133189b2eaa5487b828c26a5055bea25a0306cf411bc4;ts=1797613421584;node=4f70a565;from=4f70a565
+1797613423317,DHT_ENTRY_LEARNED,1738.0000,block=6ae03a8e54453d3765fba10f1a0513f44f57f18b68fdcc09edcbbc27c4e7009d;ts=1797613421579;node=4f70a565;from=4f70a565
+1797613423330,DHT_ENTRY_LEARNED,1758.0000,block=b58d89cc4987275b6e50b9c83729689bdf7ebb58153bd583a1f15374bd0102e6;ts=1797613421572;node=b4ace246;from=4f70a565
+1797613423341,DHT_ENTRY_LEARNED,1776.0000,block=d9f051b03f3370fe1b38f07bda5f81f467a246f4761ce89f130a4dab55446d79;ts=1797613421565;node=4f70a565;from=4f70a565
+1797613423354,DHT_ENTRY_LEARNED,1798.0000,block=048f83aee4985a5117f005aae3400720d69e693677ccaabb23e593b7a3a2b662;ts=1797613421556;node=4f70a565;from=4f70a565
+1797613450499,GOSSIP_TRAFFIC,697137.0000,window_ms=61410;rounds=30;tx_bloom_b=10944;tx_bloom_n=60;rx_bloom_b=36552;rx_bloom_n=201;tx_req_b=202075;tx_req_n=29;rx_req_b=439389;rx_req_n=54;tx_resp_b=4662;tx_resp_n=54;rx_resp_b=3515;rx_resp_n=29;entries_tx=64;entries_rx=85;in_sync=150;anti_entropy=20;learned=39;dht=118;peers=7;fanout=2
+1797613511871,GOSSIP_TRAFFIC,413547.0000,window_ms=61370;rounds=30;tx_bloom_b=11382;tx_bloom_n=60;rx_bloom_b=22731;rx_bloom_n=120;tx_req_b=137676;tx_req_n=12;rx_req_b=240933;rx_req_n=21;tx_resp_b=525;tx_resp_n=21;rx_resp_b=300;rx_resp_n=12;entries_tx=0;entries_rx=0;in_sync=108;anti_entropy=12;learned=0;dht=118;peers=7;fanout=2
+1797613573225,GOSSIP_TRAFFIC,740117.0000,window_ms=61351;rounds=30;tx_bloom_b=10994;tx_bloom_n=58;rx_bloom_b=39243;rx_bloom_n=207;tx_req_b=240933;tx_req_n=21;rx_req_b=447447;rx_req_n=39;tx_resp_b=975;tx_resp_n=39;rx_resp_b=525;rx_resp_n=21;entries_tx=0;entries_rx=0;in_sync=186;anti_entropy=21;learned=0;dht=118;peers=7;fanout=2
+1797613634575,GOSSIP_TRAFFIC,441095.0000,window_ms=61349;rounds=30;tx_bloom_b=11368;tx_bloom_n=60;rx_bloom_b=27297;rx_bloom_n=144;tx_req_b=160622;tx_req_n=14;rx_req_b=240933;rx_req_n=21;tx_resp_b=525;tx_resp_n=21;rx_resp_b=350;rx_resp_n=14;entries_tx=0;entries_rx=0;in_sync=130;anti_entropy=14;learned=0;dht=118;peers=7;fanout=2
+1797613695703,GOSSIP_TRAFFIC,519183.0000,window_ms=61126;rounds=30;tx_bloom_b=11366;tx_bloom_n=60;rx_bloom_b=36399;rx_bloom_n=192;tx_req_b=229460;tx_req_n=20;rx_req_b=240933;rx_req_n=21;tx_resp_b=525;tx_resp_n=21;rx_resp_b=500;rx_resp_n=20;entries_tx=0;entries_rx=0;in_sync=172;anti_entropy=20;learned=0;dht=118;peers=7;fanout=2
+1797613757126,GOSSIP_TRAFFIC,546035.0000,window_ms=61421;rounds=30;tx_bloom_b=11366;tx_bloom_n=60;rx_bloom_b=34626;rx_bloom_n=183;tx_req_b=185511;tx_req_n=18;rx_req_b=310320;rx_req_n=30;tx_resp_b=3762;tx_resp_n=30;rx_resp_b=450;rx_resp_n=18;entries_tx=41;entries_rx=0;in_sync=161;anti_entropy=18;learned=0;dht=118;peers=7;fanout=2
+1797613818449,GOSSIP_TRAFFIC,482490.0000,window_ms=61322;rounds=30;tx_bloom_b=11368;tx_bloom_n=60;rx_bloom_b=32355;rx_bloom_n=171;tx_req_b=185957;tx_req_n=18;rx_req_b=242574;rx_req_n=30;tx_resp_b=9786;tx_resp_n=30;rx_resp_b=450;rx_resp_n=18;entries_tx=99;entries_rx=0;in_sync=149;anti_entropy=17;learned=0;dht=118;peers=8;fanout=2
+1797613879779,GOSSIP_TRAFFIC,335926.0000,window_ms=61329;rounds=30;tx_bloom_b=11376;tx_bloom_n=60;rx_bloom_b=25602;rx_bloom_n=135;tx_req_b=160622;tx_req_n=14;rx_req_b=137676;rx_req_n=12;tx_resp_b=300;tx_resp_n=12;rx_resp_b=350;rx_resp_n=14;entries_tx=0;entries_rx=0;in_sync=121;anti_entropy=14;learned=0;dht=118;peers=8;fanout=2
+1797613941034,GOSSIP_TRAFFIC,332493.0000,window_ms=61252;rounds=30;tx_bloom_b=11372;tx_bloom_n=60;rx_bloom_b=22173;rx_bloom_n=117;tx_req_b=126203;tx_req_n=11;rx_req_b=172095;rx_req_n=15;tx_resp_b=375;tx_resp_n=15;rx_resp_b=275;rx_resp_n=11;entries_tx=0;entries_rx=0;in_sync=106;anti_entropy=11;learned=0;dht=118;peers=8;fanout=2
+1797613956699,PEER_INACTIVE,1.0000,8311cced
+1797613995318,REPAIR_REGEN_FAILED,0.0000,47a379b2a1a4824b 3/4 fragments joignables
+1797614002436,GOSSIP_TRAFFIC,494592.0000,window_ms=61400;rounds=30;tx_bloom_b=11372;tx_bloom_n=60;rx_bloom_b=26982;rx_bloom_n=144;tx_req_b=179836;tx_req_n=18;rx_req_b=275352;rx_req_n=24;tx_resp_b=600;tx_resp_n=24;rx_resp_b=450;rx_resp_n=18;entries_tx=64;entries_rx=0;in_sync=115;anti_entropy=15;learned=0;dht=118;peers=8;fanout=2
+1797614046767,PEER_INACTIVE,2.0000,cc2cf6a2 6fcf882c
+1797614055354,REPAIR_REGEN_FAILED,0.0000,9968d992ac16bd8e 0/4 fragments joignables
+1797614055417,REPAIR_EMITTED,0.0000,938f01e87affbeaa
+1797614055424,DHT_ENTRY_CREATED,0.0000,block=938f01e87affbeaa4a6d27d07621fd99b9c1ffc0ea9f0652fa094be1c3ded377;ts=1797614055418;node=b4ace246
+1797614063807,GOSSIP_TRAFFIC,402723.0000,window_ms=61369;rounds=30;tx_bloom_b=11368;tx_bloom_n=60;rx_bloom_b=32007;rx_bloom_n=171;tx_req_b=211165;tx_req_n=25;rx_req_b=140910;rx_req_n=24;tx_resp_b=6648;tx_resp_n=24;rx_resp_b=625;rx_resp_n=25;entries_tx=185;entries_rx=9;in_sync=126;anti_entropy=17;learned=0;dht=118;peers=7;fanout=2
+1797614115457,REPAIR_REGEN_FAILED,0.0000,75632ae7aa24f503 0/4 fragments joignables
