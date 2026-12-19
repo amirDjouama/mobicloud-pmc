@@ -447,7 +447,9 @@ class LargeScaleNetworkSimulationTest {
 
         assertTrue("Distribution minimale k=2 n=1 doit réussir", result.isSuccess)
         assertEquals("3 fragments doivent être placés", 3, result.getOrThrow().fragmentLocations.size)
-        coVerify(exactly = 3) { blockSender.sendBlock(any(), any(), any()) }
+        // n = 1 : chaque fragment reçoit aussi une réplique secondaire best-effort sur un autre
+        // hôte (DistributeEncryptedBlocksUseCase), soit 3 envois primaires + 3 secondaires.
+        coVerify(exactly = 6) { blockSender.sendBlock(any(), any(), any()) }
     }
 
     /**

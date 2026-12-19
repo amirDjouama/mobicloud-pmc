@@ -257,8 +257,9 @@ class DistributeEncryptedBlocksUseCase @Inject constructor(
                             // N'affecte jamais le succès global de l'upload — best-effort uniquement.
                             // Limité au placement local (pas de secondaire inter-cluster en MVP).
                             //
-                            // Coût : ne se déclenche QUE si params.n <= 1 (palier de parité le plus faible,
-                            // ex. RS(2,1) sur petit cluster cold-start). Dès que SelectOptimalPeersUseCase
+                            // Coût : ne se déclenche QUE si params.n <= 1. Depuis le plancher m >= 2 de
+                            // ParityPolicy (19/12/2026), cela n'arrive plus que s'il manque des hôtes
+                            // (moins de k + 2 pairs capables, ex. petit cluster au démarrage). Dès que SelectOptimalPeersUseCase
                             // relève dynamicN à 2+ (cluster assez grand / réseau jugé instable), la tolérance
                             // aux pertes vient déjà de vrais fragments de parité erasure-coding — moins cher
                             // en octets ET en bande passante relay qu'une duplication brute, et permanente

@@ -132,7 +132,7 @@ class AvailabilityOverrideTest {
     // ── Bout en bout : paliers de parité sur le banc (1 émetteur, 6 hôtes, k = 2) ──
 
     @Test
-    fun `les valeurs forcées font parcourir les paliers m = 1 à 4`() = runTest {
+    fun `les valeurs forcées font parcourir les paliers m = 2 à 4`() = runTest {
         val repo = mockk<PeerRepository>()
         every { repo.peers } returns MutableStateFlow(hostIds.map(::peer))
         val select = SelectOptimalPeersUseCase(repo, estimator).apply {
@@ -140,7 +140,8 @@ class AvailabilityOverrideTest {
             clockMs = { now }
         }
 
-        val expected = listOf(0.99 to 1, 0.95 to 2, 0.90 to 3, 0.80 to 4)
+        // 0.99 suffirait avec m = 1, mais le plancher ParityPolicy.DEFAULT_MIN_PARITY impose m = 2.
+        val expected = listOf(0.99 to 2, 0.95 to 2, 0.90 to 3, 0.80 to 4)
         for ((p, m) in expected) {
             estimator.forceAvailability(AvailabilityOverride(default = p))
             val r = select(fileSizeBytes = 1_000_000L, baseK = 2).getOrThrow()

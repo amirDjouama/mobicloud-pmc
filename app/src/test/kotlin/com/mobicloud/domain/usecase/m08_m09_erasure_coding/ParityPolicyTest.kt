@@ -84,11 +84,27 @@ class ParityPolicyTest {
     }
 
     @Test
-    fun `very reliable hosts need a single parity fragment`() {
+    fun `very reliable hosts would need a single parity fragment without the floor`() {
         // p = 0.999, k = 4 : A(1) = 1 − P(≥ 2 pannes sur 5) ≈ 0.99999
-        val d = ParityPolicy.minimalParity(List(10) { 0.999 }, k = 4)
+        val d = ParityPolicy.minimalParity(List(10) { 0.999 }, k = 4, minParity = 1)
         assertEquals(1, d.parity)
         assertTrue(d.targetMet)
+    }
+
+    @Test
+    fun `very reliable hosts get the minimum parity of two`() {
+        // Sans plancher m = 1, que l'upload dupliquait sur un second hôte : ×2,5 au lieu de ×1,5.
+        val d = ParityPolicy.minimalParity(List(10) { 0.999 }, k = 4)
+        assertEquals(ParityPolicy.DEFAULT_MIN_PARITY, d.parity)
+        assertEquals(2, d.parity)
+        assertTrue(d.targetMet)
+        assertEquals(ParityPolicy.availability(List(6) { 0.999 }, 4), d.estimatedAvailability, 1e-12)
+    }
+
+    @Test
+    fun `the floor gives way when there are fewer than k plus two hosts`() {
+        val d = ParityPolicy.minimalParity(List(5) { 0.999 }, k = 4)
+        assertEquals(1, d.parity)
     }
 
     @Test

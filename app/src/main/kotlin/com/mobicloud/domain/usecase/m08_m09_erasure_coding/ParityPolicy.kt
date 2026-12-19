@@ -14,7 +14,7 @@ package com.mobicloud.domain.usecase.m08_m09_erasure_coding
  *     A(k, m) = P( X ≥ k ),   X = Σ_{i=1..k+m} Bernoulli(p_i)
  *
  * (qui se réduit à Σ_{j≥k} C(n, j) pʲ (1−p)ⁿ⁻ʲ quand tous les scores valent p).
- * On retient le plus petit `m ≥ 1` tel que `A(k, m) ≥ cible`. `A` est croissante en `m`
+ * On retient le plus petit `m ≥ 2` ([DEFAULT_MIN_PARITY]) tel que `A(k, m) ≥ cible`. `A` est croissante en `m`
  * (ajouter un hôte ne peut pas diminuer P(X ≥ k)), donc le premier `m` qui atteint la cible
  * est le minimum.
  *
@@ -34,6 +34,15 @@ object ParityPolicy {
 
     /** Disponibilité cible par défaut : « trois neuf ». */
     const val DEFAULT_TARGET_AVAILABILITY = 0.999
+
+    /**
+     * Parité minimale par défaut. Avec m = 1, DistributeEncryptedBlocksUseCase double chaque
+     * fragment sur un second hôte : le stockage passe à 2(k+1)/k, soit ×2,5 pour k = 4, autant
+     * qu'une réplication. Or m = 1 est ce que la politique choisissait sur un cluster sain
+     * (campagne du 18/12/2026). RS(k, 2) coûte (k+2)/k (×1,5 pour k = 4) et tolère deux pertes :
+     * c'est le plancher retenu. On ne descend à m = 1 que s'il n'y a pas k + 2 hôtes.
+     */
+    const val DEFAULT_MIN_PARITY = 2
 
     /** Plafond par défaut : surcoût de stockage au plus égal à une réplication ×3. */
     fun defaultMaxParity(k: Int): Int = 2 * k
@@ -70,17 +79,20 @@ object ParityPolicy {
     }
 
     /**
-     * Plus petit `m` dans `[1, maxParity]` tel que les `k + m` premiers scores de [rankedScores]
-     * (triés du plus fiable au moins fiable) atteignent [target].
+     * Plus petit `m` dans `[minParity, maxParity]` tel que les `k + m` premiers scores de
+     * [rankedScores] (triés du plus fiable au moins fiable) atteignent [target].
      *
      * @param rankedScores scores des hôtes candidats dans l'ordre où ils seront choisis ;
      *   il en faut au moins `k + 1`.
+     * @param minParity plancher (voir [DEFAULT_MIN_PARITY]) ; abaissé au nombre d'hôtes
+     *   disponibles au-delà de k s'il n'y en a pas assez.
      */
     fun minimalParity(
         rankedScores: List<Double>,
         k: Int,
         target: Double = DEFAULT_TARGET_AVAILABILITY,
-        maxParity: Int = defaultMaxParity(k)
+        maxParity: Int = defaultMaxParity(k),
+        minParity: Int = DEFAULT_MIN_PARITY
     ): Decision {
         require(k >= 1) { "k doit être >= 1, reçu : $k" }
         require(target in 0.0..1.0) { "la cible doit être dans [0, 1], reçu : $target" }
@@ -88,8 +100,9 @@ object ParityPolicy {
             "il faut au moins k + 1 = ${k + 1} hôtes, reçu : ${rankedScores.size}"
         }
         val upper = minOf(maxParity.coerceAtLeast(1), rankedScores.size - k)
-        var best = Decision(parity = 1, estimatedAvailability = 0.0, targetMet = false)
-        for (m in 1..upper) {
+        val lower = minParity.coerceIn(1, upper)
+        var best = Decision(parity = lower, estimatedAvailability = 0.0, targetMet = false)
+        for (m in lower..upper) {
             val a = availability(rankedScores.subList(0, k + m), k)
             best = Decision(parity = m, estimatedAvailability = a, targetMet = a >= target)
             if (best.targetMet) return best
