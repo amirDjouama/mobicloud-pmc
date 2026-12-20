@@ -1,0 +1,23 @@
+run,cycle,event,block,s_after_cut,s_after_detection,host_back,file_created_by,new_host,reason
+scenarioB_rep1_20261220-213006,1,REGENERATED,218b49836513c646,263.3,21.3,no,super-peer,dde0af51,
+scenarioB_rep1_20261220-213006,1,REGENERATED,8a98611ff58f0185,280.9,38.8,no,super-peer,dde0af51,
+scenarioB_rep1_20261220-213006,1,REGENERATED,d5e88dd9367cdbe2,300.7,58.7,no,super-peer,dde0af51,
+scenarioB_rep2_20261220-215114,1,REGENERATED,930a4a15f331b6c1,264.9,30.4,no,other member,35aefef8,
+scenarioB_rep2_20261220-215114,1,REGENERATED,5c4ea5adc3356483,301.0,66.5,no,other member,5b9a860a,
+scenarioB_rep2_20261220-215114,1,REGENERATED,ba04bbf41b00ad8c,320.3,85.8,no,other member,dde0af51,
+scenarioB_rep2_20261220-215114,1,REGENERATED,c67a37646c59a27a,345.8,111.3,no,other member,20a8e870,
+scenarioB_rep2_20261220-215114,1,REGEN_FAILED,a92f0249801efc7d,420.9,186.4,yes,other member,,0/4 fragments joignables
+scenarioB_rep2_20261220-215114,1,REGENERATED,9d72499a80863a17,455.8,221.2,yes,other member,20a8e870,
+scenarioB_rep2_20261220-215114,1,REGENERATED,f846aa6a440ddb71,485.5,250.9,yes,other member,20a8e870,
+scenarioB_rep2_20261220-215114,1,REGENERATED,e0bb5715030eb404,519.3,284.7,yes,other member,20a8e870,
+scenarioB_rep2_20261220-215114,1,REGENERATED,2f25c78e3454f987,538.7,304.2,yes,other member,35aefef8,
+scenarioB_rep2_20261220-215114,1,REGENERATED,6557afa0e760c1f7,573.7,339.2,yes,other member,20a8e870,
+scenarioB_rep2_20261220-215114,1,REGENERATED,cb460f3d43d2dd5d,586.7,352.2,yes,other member,20a8e870,
+scenarioB_rep2_20261220-215114,1,REGENERATED,401d0593114f3492,604.8,370.3,yes,other member,20a8e870,
+scenarioB_rep2_20261220-215114,1,REGENERATED,2b2f0cedf900a497,631.7,397.2,yes,super-peer,dde0af51,
+scenarioB_rep2_20261220-215114,1,REGENERATED,e702bf7f1de6e049,656.8,422.3,yes,super-peer,dde0af51,
+scenarioB_rep2_20261220-215114,1,REGENERATED,6ef888aa7546c337,681.9,447.3,yes,super-peer,dde0af51,
+scenarioB_rep3_20261220-220105,1,REGEN_FAILED,a92f0249801efc7d,325.5,82.5,no,other member,,0/4 fragments joignables
+scenarioB_rep3_20261220-220105,1,REGENERATED,c6fbe423723784f4,384.0,141.0,no,super-peer,dde0af51,
+scenarioB_rep3_20261220-220105,1,REGENERATED,b142a388d45e1457,409.1,166.2,no,super-peer,dde0af51,
+scenarioB_rep3_20261220-220105,1,REGENERATED,46a32f4d39c458b9,441.3,198.4,yes,super-peer,dde0af51,

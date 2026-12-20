@@ -1,0 +1,37 @@
+run,cycle,event,block,s_after_cut,s_after_detection,host_back,file_created_by,new_host,reason
+scenarioA_before_fix_20261220-221228,1,REGEN_FAILED,a92f0249801efc7d,304.1,84.6,no,other member,,0/4 fragments joignables
+scenarioA_before_fix_20261220-221228,1,REGEN_FAILED,b4711c800e6d31d0,354.5,135.1,yes,super-peer,,3/4 fragments joignables
+scenarioA_before_fix_20261220-221228,1,REGENERATED,1b45a1f1d13b4b47,372.7,153.2,yes,super-peer,5b9a860a,
+scenarioA_before_fix_20261220-221228,1,REGENERATED,ec4cc96b67e35790,393.6,174.1,yes,super-peer,5b9a860a,
+scenarioA_before_fix_20261220-221228,2,REGENERATED,6e4e3ea963bf5400,250.1,30.1,no,super-peer,7b7f59ad,
+scenarioA_before_fix_20261220-221228,2,REGEN_FAILED,5b82f46391962458,292.3,72.4,no,super-peer,,2/4 fragments joignables
+scenarioA_before_fix_20261220-221228,2,REGEN_FAILED,43251b1adbcf2586,333.5,113.6,yes,super-peer,,2/4 fragments joignables
+scenarioA_before_fix_20261220-221228,2,REGEN_FAILED,7021d434e1c9597a,360.7,140.8,yes,other member,,3/4 fragments joignables
+scenarioA_before_fix_20261220-221228,2,REGEN_FAILED,c39cbdf645aea6fd,397.7,177.8,yes,other member,,2/4 fragments joignables
+scenarioA_before_fix_20261220-221228,2,REGEN_FAILED,70d18afdd2a35bd2,416.3,196.4,yes,other member,,3/4 fragments joignables
+scenarioA_before_fix_20261220-221228,2,REGEN_FAILED,2012e54cb6badcf6,438.1,218.2,yes,other member,,3/4 fragments joignables
+scenarioA_before_fix_20261220-221228,2,REGEN_FAILED,d021bd92ac4a27b0,513.2,293.3,yes,other member,,0/4 fragments joignables
+scenarioA_before_fix_20261220-221228,2,REGEN_FAILED,cb074624d6b2ba56,547.5,327.6,yes,other member,,2/4 fragments joignables
+scenarioA_before_fix_20261220-221228,2,REGEN_FAILED,67a64e41eef65ca7,575.1,355.2,yes,other member,,3/4 fragments joignables
+scenarioA_before_fix_20261220-221228,2,REGEN_FAILED,3aefb00db82ebf93,603.8,383.9,yes,other member,,3/4 fragments joignables
+scenarioA_before_fix_20261220-221228,2,REGEN_FAILED,ecffa1bbb368bafc,620.2,400.3,yes,other member,,3/4 fragments joignables
+scenarioA_before_fix_20261220-221228,2,REGEN_FAILED,e5bf923c36da02c8,644.8,424.9,yes,other member,,3/4 fragments joignables
+scenarioA_before_fix_20261220-221228,2,REGEN_FAILED,a8f504f86215e42d,673.0,453.1,yes,other member,,3/4 fragments joignables
+scenarioA_before_fix_20261220-221228,2,REGEN_FAILED,ac794304c9a3c2ab,690.6,470.7,yes,other member,,3/4 fragments joignables
+scenarioA_before_fix_20261220-221228,2,REGENERATED,8d93b41de16847d5,708.1,488.2,yes,super-peer,7b7f59ad,
+scenarioA_before_fix_20261220-221228,2,REGENERATED,a49515f910cf3b14,728.2,508.3,yes,super-peer,7b7f59ad,
+scenarioA_before_fix_20261220-221228,2,REGENERATED,b8fd76992e65818c,745.8,525.9,yes,super-peer,7b7f59ad,
+scenarioA_before_fix_20261220-221228,2,REGEN_FAILED,5c4ea5adc3356483,779.0,559.1,yes,super-peer,,3/4 fragments joignables
+scenarioA_before_fix_20261220-221228,2,REGENERATED,1fdc2b2bff8c83dc,795.4,575.5,yes,super-peer,7b7f59ad,
+scenarioA_before_fix_20261220-221228,3,REGENERATED,12815899eea80c20,227.6,7.3,no,super-peer,7b7f59ad,
+scenarioA_before_fix_20261220-221228,3,REGENERATED,e8b3e67ffc934dc9,244.7,24.4,no,super-peer,7b7f59ad,
+scenarioA_before_fix_20261220-221228,3,REGEN_FAILED,5041db7e4480a149,276.4,56.1,no,super-peer,,3/4 fragments joignables
+scenarioA_before_fix_20261220-221228,3,REGEN_FAILED,da6a218a03e7d0e3,291.2,70.9,no,super-peer,,3/4 fragments joignables
+scenarioA_before_fix_20261220-221228,3,REGEN_FAILED,c3f5880f13a181aa,306.5,86.2,no,super-peer,,3/4 fragments joignables
+scenarioA_before_fix_20261220-221228,3,REGEN_FAILED,1b45a1f1d13b4b47,319.6,99.3,no,super-peer,,3/4 fragments joignables
+scenarioA_before_fix_20261220-221228,3,REGEN_FAILED,ec4cc96b67e35790,330.8,110.5,no,super-peer,,3/4 fragments joignables
+scenarioA_before_fix_20261220-221228,3,REGENERATED,a2d12d57d1716dbb,351.5,131.1,yes,super-peer,7b7f59ad,
+scenarioA_before_fix_20261220-221228,3,REGENERATED,8f96c663ccfca9eb,367.0,146.7,yes,super-peer,7b7f59ad,
+scenarioA_before_fix_20261220-221228,3,REGEN_FAILED,0fffed0c1b44d09b,395.4,175.1,yes,super-peer,,3/4 fragments joignables
+scenarioA_before_fix_20261220-221228,3,REGEN_FAILED,0e2366fe6f0b7d55,455.0,234.6,yes,other member,,1/4 fragments joignables
+scenarioA_before_fix_20261220-221228,3,REGEN_FAILED,f5d61bad28d3c638,515.0,294.7,yes,other member,,0/4 fragments joignables

@@ -1,0 +1,51 @@
+=== scenarioB_rep1_20261220-213006
+cycle | observer | detect_s | open_s | close_after_restore_s | emitted | buffered | dropped | drained | regenerated | regen_failed
+1 | 10ADBG1K6X000QD | 244.5 | - | - | 0 | 0 | 0 | 0 | 0 | 0
+1 | 5d82270c | 244.2 | - | - | 0 | 0 | 0 | 0 | 0 | 0
+1 | R5CY82XSS4B | 241.0 | - | - | 0 | 0 | 0 | 0 | 3 | 0
+
+Synthèse par observateur (médianes sur les cycles)
+  10ADBG1K6X000QD : circuit ouvert 0/1 cycles · détection 244.5 s · ouverture - s · fermeture après retour - s · réparations émises 0, retenues 0, abandonnées 0, régénérées sans clé 0 (échecs 0) · fausses alertes avant injection 0
+  5d82270c : circuit ouvert 0/1 cycles · détection 244.2 s · ouverture - s · fermeture après retour - s · réparations émises 0, retenues 0, abandonnées 0, régénérées sans clé 0 (échecs 0) · fausses alertes avant injection 0
+  R5CY82XSS4B : circuit ouvert 0/1 cycles · détection 241.0 s · ouverture - s · fermeture après retour - s · réparations émises 0, retenues 0, abandonnées 0, régénérées sans clé 3 (échecs 0) · fausses alertes avant injection 1
+
+=== scenarioB_rep2_20261220-215114
+cycle | observer | detect_s | open_s | close_after_restore_s | emitted | buffered | dropped | drained | regenerated | regen_failed
+1 | 10ADBG1K6X000QD | 222.1 | - | - | 0 | 0 | 0 | 0 | 0 | 0
+1 | 5d82270c | 237.0 | - | - | 0 | 0 | 0 | 0 | 0 | 0
+1 | R5CY82XSS4B | 234.5 | - | - | 0 | 0 | 0 | 0 | 8 | 1
+
+Synthèse par observateur (médianes sur les cycles)
+  10ADBG1K6X000QD : circuit ouvert 0/1 cycles · détection 222.1 s · ouverture - s · fermeture après retour - s · réparations émises 0, retenues 0, abandonnées 0, régénérées sans clé 0 (échecs 0) · fausses alertes avant injection 0
+  5d82270c : circuit ouvert 0/1 cycles · détection 237.0 s · ouverture - s · fermeture après retour - s · réparations émises 0, retenues 0, abandonnées 0, régénérées sans clé 0 (échecs 0) · fausses alertes avant injection 0
+  R5CY82XSS4B : circuit ouvert 0/1 cycles · détection 234.5 s · ouverture - s · fermeture après retour - s · réparations émises 0, retenues 0, abandonnées 0, régénérées sans clé 8 (échecs 1) · fausses alertes avant injection 1
+
+=== scenarioB_rep3_20261220-220105
+cycle | observer | detect_s | open_s | close_after_restore_s | emitted | buffered | dropped | drained | regenerated | regen_failed
+1 | 10ADBG1K6X000QD | 244.4 | - | - | 0 | 0 | 0 | 0 | 0 | 0
+1 | 5d82270c | 245.9 | - | - | 0 | 0 | 0 | 0 | 0 | 0
+1 | R5CY82XSS4B | 243.0 | - | - | 0 | 0 | 0 | 0 | 7 | 1
+
+Synthèse par observateur (médianes sur les cycles)
+  10ADBG1K6X000QD : circuit ouvert 0/1 cycles · détection 244.4 s · ouverture - s · fermeture après retour - s · réparations émises 0, retenues 0, abandonnées 0, régénérées sans clé 0 (échecs 0) · fausses alertes avant injection 0
+  5d82270c : circuit ouvert 0/1 cycles · détection 245.9 s · ouverture - s · fermeture après retour - s · réparations émises 0, retenues 0, abandonnées 0, régénérées sans clé 0 (échecs 0) · fausses alertes avant injection 0
+  R5CY82XSS4B : circuit ouvert 0/1 cycles · détection 243.0 s · ouverture - s · fermeture après retour - s · réparations émises 0, retenues 0, abandonnées 0, régénérées sans clé 7 (échecs 1) · fausses alertes avant injection 1
+
+=== scenarioA_before_fix_20261220-221228
+cycle | observer | detect_s | open_s | close_after_restore_s | emitted | buffered | dropped | drained | regenerated | regen_failed
+1 | R5CY82XSS4B | 219.5 | - | - | 0 | 0 | 0 | 0 | 2 | 2
+2 | R5CY82XSS4B | 219.9 | - | - | 0 | 0 | 0 | 0 | 1 | 9
+3 | R5CY82XSS4B | 220.3 | - | - | 0 | 0 | 0 | 0 | 8 | 14
+
+Synthèse par observateur (médianes sur les cycles)
+  R5CY82XSS4B : circuit ouvert 0/3 cycles · détection 219.9 s · ouverture - s · fermeture après retour - s · réparations émises 0, retenues 0, abandonnées 0, régénérées sans clé 11 (échecs 25) · fausses alertes avant injection 1
+
+=== scenarioA_20261220-231839
+cycle | observer | detect_s | open_s | close_after_restore_s | emitted | buffered | dropped | drained | regenerated | regen_failed
+1 | R5CY82XSS4B | 216.8 | 231.8 | 49.8 | 0 | 9 | 0 | 0 | 0 | 1
+2 | R5CY82XSS4B | 217.1 | 247.2 | 66.2 | 0 | 9 | 0 | 0 | 0 | 1
+3 | R5CY82XSS4B | 218.6 | 233.6 | 51.6 | 0 | 9 | 0 | 0 | 0 | 1
+
+Synthèse par observateur (médianes sur les cycles)
+  R5CY82XSS4B : circuit ouvert 3/3 cycles · détection 217.1 s · ouverture 233.6 s · fermeture après retour 51.6 s · réparations émises 0, retenues 27, abandonnées 0, régénérées sans clé 0 (échecs 3) · fausses alertes avant injection 1
+

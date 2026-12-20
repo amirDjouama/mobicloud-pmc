@@ -1,0 +1,8 @@
+serial,model,android_api,site,node_id_scenarioB,node_id_scenarioA,role_in_campaign
+R5CY82XSS4B,samsung SM-S721B (Galaxy S24 FE),37,site 1 (USB),,,super-peer in every run; source of the preparation uploads
+5b2be201,Xiaomi M2007J20CG (POCO X3 NFC),31,site 1 (USB),7b7f59ad,35e3b694,victim in scenarios B and A
+5d82270c,realme RMX3840 (realme 12 Pro+),36,site 1 (USB),5b9a860a,a387c7a8,victim in scenario A
+10ADBG1K6X000QD,vivo Y27s,unknown,site 1 (USB),35aefef8,144adba5,victim in scenario A
+(not on adb),not recorded,unknown,site 2 (remote; reached through the relay),dde0af51,one of 45d7801e / 6abe2368 / ca375f2f,member
+(not on adb),not recorded,unknown,site 2 (remote; reached through the relay),20a8e870,one of 45d7801e / 6abe2368 / ca375f2f,member
+(not on adb),not recorded,unknown,site 2 (remote; reached through the relay),2b12602f,one of 45d7801e / 6abe2368 / ca375f2f,member

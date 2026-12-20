@@ -1,0 +1,12 @@
+scenarioB_rep1_20261220-213006 cycle 1: détection 242 s après la coupure, retour à 421 s · régénérés 3 (dont après le retour 0, fichiers du super-peer 3) · échecs 0 · différés 0
+scenarioB_rep2_20261220-215114 cycle 1: détection 235 s après la coupure, retour à 420 s · régénérés 14 (dont après le retour 10, fichiers du super-peer 3) · échecs 1 · différés 0
+scenarioB_rep3_20261220-220105 cycle 1: détection 243 s après la coupure, retour à 421 s · régénérés 3 (dont après le retour 1, fichiers du super-peer 3) · échecs 1 · différés 0
+Détail : experiments/campagne-2026-12-20/analysis/regenerations_scenarioB.csv
+scenarioA_20261220-231839 cycle 1: détection 217 s après la coupure, retour à 302 s · régénérés 0 (dont après le retour 0, fichiers du super-peer 0) · échecs 1 · différés 9
+scenarioA_20261220-231839 cycle 2: détection 217 s après la coupure, retour à 301 s · régénérés 0 (dont après le retour 0, fichiers du super-peer 0) · échecs 1 · différés 9
+scenarioA_20261220-231839 cycle 3: détection 219 s après la coupure, retour à 302 s · régénérés 0 (dont après le retour 0, fichiers du super-peer 0) · échecs 1 · différés 9
+Détail : experiments/campagne-2026-12-20/analysis/regenerations_scenarioA.csv
+scenarioA_before_fix_20261220-221228 cycle 1: détection 219 s après la coupure, retour à 332 s · régénérés 2 (dont après le retour 2, fichiers du super-peer 2) · échecs 2 · différés 0
+scenarioA_before_fix_20261220-221228 cycle 2: détection 220 s après la coupure, retour à 332 s · régénérés 5 (dont après le retour 4, fichiers du super-peer 5) · échecs 15 · différés 0
+scenarioA_before_fix_20261220-221228 cycle 3: détection 220 s après la coupure, retour à 331 s · régénérés 4 (dont après le retour 2, fichiers du super-peer 4) · échecs 8 · différés 0
+Détail : experiments/campagne-2026-12-20/analysis/regenerations_scenarioA_before_fix.csv

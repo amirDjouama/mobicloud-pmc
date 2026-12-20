@@ -1,6 +1,9 @@
 # MobiCloud Android testbed: campaign of 18 December 2026
 
-These are the measurements from seven Android phones forming one MobiCloud cluster (one super-peer and six members, cluster size capped at 7).
+These are the measurements from Android phones forming one MobiCloud cluster (one super-peer and members, cluster size capped at 7).
+
+- **Membership.** In the afternoon (before about 19:40) the membership changed: the super-peer counted between 4 and 8 active peers, and some identities left and others joined. At about 19:40 the phones were reinstalled. From then on the cluster was stable, with seven phones, including during the night series S2.
+- **Fault scenarios superseded.** The fault scenarios in `faults/` could not show any repair and were run again on 20 December 2026. See `../campagne-2026-12-20/`, whose README explains why.
 
 - Application and scripts: tag `banc-pmc-2026-12-18` of https://github.com/tareknaoui/MOBICLOUD.
 - The night series (S2) used the same code plus commit `bdefd67`, which fixes the measurement of downloads.
@@ -33,7 +36,7 @@ These are the most useful columns.
 - **Times in ms:**
   - `select_ms`: peer selection for an upload, fragment lookup for a download.
   - `encrypt_ms` and `encode_ms`: upload processing.
-  - `transfer_ms`: from the end of encoding to the last acknowledged fragment for an upload, or until the last valid fragment for a download.
+  - `transfer_ms`: for an upload, from the end of encoding until the relay has accepted the last fragment. The relay forwards each fragment at once, or keeps it for 180 s if the host is offline; the host's own storage is not acknowledged. For a download, until the last valid fragment, fetched directly from members in the cluster table and through the relay otherwise.
   - `assemble_ms`: decoding and decryption.
   - `total_ms`: end-to-end time.
 - **Throughput:** `goodput_mbps`.
@@ -48,7 +51,11 @@ These are the most useful columns.
 - **10 MB cellular downloads (S2).** Six failed with "only 3/4 (or 2/4) valid blocks". These are genuine failures and are kept.
 - **Idle member window.** The `idle_cluster` window of the member lasted 410 s instead of 120 s, because the measurement timer was suspended. The mean current is not affected.
 - **Uploads with m = 1.** Each fragment is also stored on a second host, so `wire_bytes` is twice the fragment total.
-- **Fault scenarios.** The script turned off WiFi only. Victims with mobile data enabled may have stayed reachable over cellular.
+- **Parity levels.** They were measured with the code of the tag, where the policy could choose m = 1. Since commit `cbdac64`, the policy never chooses fewer than two parity fragments when there are at least k + 2 hosts. The 0.99 level would now give m = 2 instead of 1; the other levels are unchanged.
+- **Fault scenarios.** Superseded by the runs of 20 December (see the top of this file). These runs had three problems:
+  - **No file to repair.** No file was uploaded after the reinstallation at 19:40, so the victims held nothing to repair.
+  - **Cuts too short.** The cuts (90 s and 180 s) were shorter than the time the super-peer needs to detect a departure through the relay (217–247 s, measured on 20 December).
+  - **WiFi only.** The script turned off WiFi only, so victims with mobile data may have stayed reachable over cellular.
 
 ## What was cleaned
 

@@ -1,0 +1,4 @@
+cycle,observer,detect_s,open_s,close_after_restore_s,emitted,buffered,dropped,drained,regenerated,regen_failed
+1,R5CY82XSS4B,219.47,,,0,0,0,0,2,2
+2,R5CY82XSS4B,219.903,,,0,0,0,0,1,9
+3,R5CY82XSS4B,220.33,,,0,0,0,0,8,14
