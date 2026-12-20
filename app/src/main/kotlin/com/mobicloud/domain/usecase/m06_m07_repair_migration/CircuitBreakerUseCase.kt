@@ -35,7 +35,8 @@ class CircuitBreakerUseCase @Inject constructor(
 
     // P4 — Mutex protégeant toutes les structures mutables partagées entre coroutines
     private val mutex = Mutex()
-    private val churnHistory = mutableListOf<Long>()
+    /** Départs récents (horodatage, nodeId) dans la fenêtre [CHURN_WINDOW_MS]. */
+    private val churnHistory = mutableListOf<Pair<Long, String>>()
     private var previousPeersList: List<Peer> = emptyList()
 
     // P5 — Un seul Job de réévaluation actif à la fois
@@ -90,15 +91,21 @@ class CircuitBreakerUseCase @Inject constructor(
                 )
             }
 
-            repeat(newlyInactiveCount) { churnHistory.add(currentTime) }
+            newlyInactive.forEach { churnHistory.add(currentTime to it.identity.nodeId) }
 
             // Nettoyer les événements hors-fenêtre (> 5 min)
             val windowStart = currentTime - CHURN_WINDOW_MS
-            churnHistory.removeAll { it < windowStart }
+            churnHistory.removeAll { it.first < windowStart }
 
             previousPeersList = currentPeers
 
-            val totalPeers = currentPeers.size
+            // Dénominateur = pairs présents au début de la fenêtre : les actifs + ceux partis
+            // dans la fenêtre. Les lignes INACTIVE plus anciennes (identités d'avant une
+            // réinstallation, pairs partis depuis longtemps) restent dans la table mais ne
+            // comptent plus : avant, 3 départs sur un groupe de 7 avec 5 vieilles lignes
+            // donnaient 3/12 = 25 % et le circuit ne s'ouvrait pas (campagne du 2026-12-20).
+            val totalPeers = (currentPeers.filter { it.isActive }.map { it.identity.nodeId } +
+                churnHistory.map { it.second }).toSet().size
             // P1 — Pas d'activation sur un micro-cluster (< 3 nœuds)
             if (totalPeers < MIN_CLUSTER_SIZE) return@withLock
 
@@ -143,7 +150,7 @@ class CircuitBreakerUseCase @Inject constructor(
 
         mutex.withLock {
             val windowStart = currentTime - CHURN_WINDOW_MS
-            churnHistory.removeAll { it < windowStart }
+            churnHistory.removeAll { it.first < windowStart }
 
             // P2 — Utiliser les pairs actifs comme dénominateur (capacité réelle du réseau)
             val totalActivePeers = previousPeersList.count { it.isActive }

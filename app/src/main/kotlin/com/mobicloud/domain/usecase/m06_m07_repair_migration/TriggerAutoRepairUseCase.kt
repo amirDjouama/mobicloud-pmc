@@ -91,6 +91,9 @@ class TriggerAutoRepairUseCase @Inject constructor(
 
         val circuitOpen = circuitBreakerUseCase.isCircuitOpen.value
         if (!circuitOpen) regenDeferred.clear()
+        // Relu avant chaque réparation : un scan lancé circuit fermé (1er départ détecté) ne
+        // doit plus dépenser de réparation une fois le circuit ouvert par les départs suivants.
+        val circuitNowOpen = { circuitOpen || circuitBreakerUseCase.isCircuitOpen.value }
         if (circuitOpen) {
             networkEventRepository.pushEvent("[REPAIR] Circuit-Breaker OPEN — directives enfilées dans LocalRepairBuffer")
         }
@@ -125,7 +128,7 @@ class TriggerAutoRepairUseCase @Inject constructor(
                         )
                         continue
                     }
-                    if (circuitOpen) {
+                    if (circuitNowOpen()) {
                         // Churn massif : régénération différée, DHT préservée ; si l'hôte revient
                         // avant la fermeture du circuit, aucune réparation n'aura été dépensée.
                         if (regenDeferred.add(entry.blockId)) {
@@ -200,7 +203,7 @@ class TriggerAutoRepairUseCase @Inject constructor(
                     destinationPublicKeyBytes = destination.identity.publicKeyBytes
                 )
 
-                if (circuitOpen) {
+                if (circuitNowOpen()) {
                     // AC#3 — Circuit ouvert : enfiler au lieu d'émettre
                     val dropped = localRepairBuffer.enqueue(
                         RepairRequest(
@@ -287,7 +290,7 @@ class TriggerAutoRepairUseCase @Inject constructor(
             // AC#4 — purge des entrées du nœud INACTIVE uniquement hors churn storm.
             // Sous circuit OPEN, on préserve l'info locator : les directives sont bufferisées
             // et la purge se fera naturellement au prochain scan une fois le circuit fermé.
-            if (!circuitOpen && !retryPending) {
+            if (!circuitNowOpen() && !retryPending) {
                 dhtRepository.deleteByNodeId(inactive.identity.nodeId)
                     .onSuccess { mutationHappened = true }
                     .onFailure {

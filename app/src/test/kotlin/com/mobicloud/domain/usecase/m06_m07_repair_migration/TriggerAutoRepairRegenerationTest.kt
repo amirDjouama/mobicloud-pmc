@@ -100,6 +100,31 @@ class TriggerAutoRepairRegenerationTest {
         assertEquals(ProtocolEventType.REPAIR_REGENERATED, events.last())
     }
 
+    /**
+     * Scénario A du 2026-12-20 : le 1er départ est vu circuit fermé, les 2 suivants ouvrent le
+     * circuit pendant que le scan tourne. Les blocs restants doivent être différés, pas réparés.
+     */
+    @Test
+    fun `a circuit opened during the scan defers the remaining blocks and keeps the DHT`() = runTest {
+        val second = "b".repeat(64)
+        coEvery { dht.findByNodeId(gone.nodeId) } returns Result.success(listOf(
+            DhtEntry(lostBlock, gone.nodeId, "10.0.0.2", 9000, 1L),
+            DhtEntry(second, gone.nodeId, "10.0.0.2", 9000, 1L)
+        ))
+        coEvery { dht.findHostNodeIdsByBlockId(second) } returns Result.success(listOf(gone.nodeId))
+        every { regenerator.knows(second) } returns true
+        coEvery { regenerator.regenerate(lostBlock, any(), self.nodeId) } coAnswers {
+            circuitOpen.value = true
+            RegenerationOutcome.Failed("3/4 fragments joignables")
+        }
+
+        useCase.scanAndRepair()
+
+        coVerify(exactly = 0) { regenerator.regenerate(second, any(), any()) }
+        assertEquals(listOf(ProtocolEventType.REPAIR_REGEN_FAILED, ProtocolEventType.REPAIR_BUFFERED), events)
+        coVerify(exactly = 0) { dht.deleteByNodeId(any()) }
+    }
+
     @Test
     fun `a transient failure keeps the DHT entries and retries after the backoff`() = runTest {
         coEvery { regenerator.regenerate(lostBlock, any(), self.nodeId) } returns RegenerationOutcome.Failed("3/4 fragments joignables")

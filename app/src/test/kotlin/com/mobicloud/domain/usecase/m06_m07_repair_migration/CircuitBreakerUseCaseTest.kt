@@ -119,6 +119,56 @@ class CircuitBreakerUseCaseTest {
         verify { networkEventRepository.pushEvent(match { it.contains("WARNING") }) }
     }
 
+    /**
+     * Campagne du 2026-12-20 : groupe de 7 et 5 vieilles lignes INACTIVE (identités d'avant une
+     * réinstallation). 3 départs = 3/7 = 43 % ; compter les vieilles lignes donnait 3/12 = 25 %.
+     */
+    @Test
+    fun `old inactive rows do not dilute the churn rate`() = runTest {
+        val useCase = CircuitBreakerUseCase(
+            peerRepository = peerRepository,
+            networkEventRepository = networkEventRepository,
+            applicationScope = backgroundScope
+        )
+        useCase.currentTimeProvider = { testScheduler.currentTime }
+        useCase.startupTimeMs = -CircuitBreakerUseCase.STARTUP_GRACE_MS - 1L
+
+        val group = createPeers(7, true)
+        val oldRows = (1..5).map { i ->
+            Peer(identity = NodeIdentity("old$i", ByteArray(0)), lastSeenTimestampMs = 1000L, isActive = false)
+        }
+        peersFlow.value = group + oldRows
+        advanceTimeBy(1000)
+
+        peersFlow.value = group.mapIndexed { i, p -> if (i < 3) p.copy(isActive = false) else p } + oldRows
+        advanceTimeBy(1000)
+
+        assertTrue("3 départs sur un groupe de 7 doivent ouvrir le circuit", useCase.isCircuitOpen.value)
+    }
+
+    @Test
+    fun `a single departure from a group of 7 with old rows keeps the circuit closed`() = runTest {
+        val useCase = CircuitBreakerUseCase(
+            peerRepository = peerRepository,
+            networkEventRepository = networkEventRepository,
+            applicationScope = backgroundScope
+        )
+        useCase.currentTimeProvider = { testScheduler.currentTime }
+        useCase.startupTimeMs = -CircuitBreakerUseCase.STARTUP_GRACE_MS - 1L
+
+        val group = createPeers(7, true)
+        val oldRows = (1..5).map { i ->
+            Peer(identity = NodeIdentity("old$i", ByteArray(0)), lastSeenTimestampMs = 1000L, isActive = false)
+        }
+        peersFlow.value = group + oldRows
+        advanceTimeBy(1000)
+
+        peersFlow.value = group.mapIndexed { i, p -> if (i == 0) p.copy(isActive = false) else p } + oldRows
+        advanceTimeBy(1000)
+
+        assertFalse("1 départ sur 7 (14 %) ne doit pas ouvrir le circuit", useCase.isCircuitOpen.value)
+    }
+
     @Test
     fun `does not activate circuit breaker on cluster smaller than MIN_CLUSTER_SIZE`() = runTest {
         val useCase = CircuitBreakerUseCase(
