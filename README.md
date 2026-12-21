@@ -1,4 +1,4 @@
-# MobiCloud — artefacts for the *Pervasive and Mobile Computing* revision
+# MobiCloud - artefacts for the *Pervasive and Mobile Computing* revision
 
 Cooperative storage on commodity Android smartphones: a cluster of
 phones stores a user's files as encrypted erasure-coded fragments,
@@ -10,12 +10,12 @@ the corresponding author's account so that the artefact outlives the
 project. It holds the application, the simulation code and the raw
 measurements behind every quantity reported in the paper.
 
-> **Paper** — *MobiCloud: Reliability-Aware Coordination and Adaptive
+> **Paper** - *MobiCloud: Reliability-Aware Coordination and Adaptive
 > Erasure Coding for Minimal-Infrastructure Smartphone Storage
 > Clusters*, A. Djouama, Y. Nemiri, T. A. Naoui. Under revision at
 > *Pervasive and Mobile Computing*.
 >
-> **Archive** — `doi:10.5281/zenodo.25466743`
+> **Archive** - `doi:10.5281/zenodo.25466743`
 
 ---
 
@@ -50,12 +50,12 @@ touched the measurement path only, not the application.
 Every quantity in the paper is labelled **measured**, **analytical**
 or **simulated**, and each label corresponds to one place here.
 
-- **Measured** — the hardware campaign of 18 December 2026:
+- **Measured** - the hardware campaign of 18 December 2026:
   `experiments/` and `scripts/experiments/`.
-- **Simulated** — the PeerSim campaigns and the election and placement
+- **Simulated** - the PeerSim campaigns and the election and placement
   models: `simulation/peersim-mobicloud/`, and the evaluation
   framework archived separately at `doi:10.5281/zenodo.22134319`.
-- **Analytical** — closed forms re-derivable by hand, in the same
+- **Analytical** - closed forms re-derivable by hand, in the same
   evaluation framework.
 
 Nothing in this repository should be reported as a hardware
@@ -85,10 +85,10 @@ shows the successes is not an artefact.
 
 ## Related
 
-- `github.com/amirDjouama/mobiCloud` — the evaluation framework as
+- `github.com/amirDjouama/mobiCloud` - the evaluation framework as
   submitted in August 2026, archived at
   `doi:10.5281/zenodo.22134319`. It predates this revision.
 
 ## Licence
 
-Apache-2.0 — see `LICENSE`.
+Apache-2.0 - see `LICENSE`.
